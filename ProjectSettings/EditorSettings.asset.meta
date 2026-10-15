@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 0000000000000000c000000000000000
+LibraryAssetImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 8
+  packageName: Character Customization
+  packageVersion: 1.01
+  assetPath: ProjectSettings/EditorSettings.asset
+  uploadId: 24420

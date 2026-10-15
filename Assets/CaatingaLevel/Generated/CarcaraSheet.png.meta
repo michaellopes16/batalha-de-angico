@@ -1,0 +1,1467 @@
+fileFormatVersion: 2
+guid: 6c0fdbab291c7f44bbcc80da5c4c2842
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6878822763771948451
+    second: CarcaraSheet_0
+  - first:
+      213: -6827093039563869732
+    second: CarcaraSheet_1
+  - first:
+      213: -4338418586385406720
+    second: CarcaraSheet_2
+  - first:
+      213: 1057280222373816500
+    second: CarcaraSheet_3
+  - first:
+      213: -1083389933740512403
+    second: CarcaraSheet_4
+  - first:
+      213: 3609989386369935516
+    second: CarcaraSheet_5
+  - first:
+      213: 7555191978711057554
+    second: CarcaraSheet_6
+  - first:
+      213: 2374969225901787885
+    second: CarcaraSheet_7
+  - first:
+      213: 3243496502951207851
+    second: CarcaraSheet_8
+  - first:
+      213: 753104747268758135
+    second: CarcaraSheet_9
+  - first:
+      213: -5214704348504811262
+    second: CarcaraSheet_10
+  - first:
+      213: -6675910496946639849
+    second: CarcaraSheet_11
+  - first:
+      213: 4336495489339178814
+    second: CarcaraSheet_12
+  - first:
+      213: 3959543145333478252
+    second: CarcaraSheet_13
+  - first:
+      213: 6537924035882347534
+    second: CarcaraSheet_14
+  - first:
+      213: -1632527482061071750
+    second: CarcaraSheet_15
+  - first:
+      213: 1740928835170319086
+    second: CarcaraSheet_16
+  - first:
+      213: -1798612941967104620
+    second: CarcaraSheet_17
+  - first:
+      213: 1062871732121970544
+    second: CarcaraSheet_18
+  - first:
+      213: 7672567425965926557
+    second: CarcaraSheet_19
+  - first:
+      213: -6133807894034168721
+    second: CarcaraSheet_20
+  - first:
+      213: 5193361087525871453
+    second: CarcaraSheet_21
+  - first:
+      213: -6407644568771558233
+    second: CarcaraSheet_22
+  - first:
+      213: -3421113414522917808
+    second: CarcaraSheet_23
+  - first:
+      213: -2977619977739651748
+    second: CarcaraSheet_24
+  - first:
+      213: 4128127874031127733
+    second: CarcaraSheet_25
+  - first:
+      213: -9211101785679576626
+    second: CarcaraSheet_26
+  - first:
+      213: -2746969101732472427
+    second: CarcaraSheet_27
+  - first:
+      213: -474401448774105878
+    second: CarcaraSheet_28
+  - first:
+      213: -5788451051232471557
+    second: CarcaraSheet_29
+  - first:
+      213: 5452169677270028383
+    second: CarcaraSheet_30
+  - first:
+      213: -7002378918497669583
+    second: CarcaraSheet_31
+  - first:
+      213: 8165219037474639700
+    second: CarcaraSheet_32
+  - first:
+      213: -7366038204360698491
+    second: CarcaraSheet_33
+  - first:
+      213: -7243164566807775582
+    second: CarcaraSheet_34
+  - first:
+      213: 8376907640229511889
+    second: CarcaraSheet_35
+  - first:
+      213: 977978281231290321
+    second: CarcaraSheet_36
+  - first:
+      213: 1658999582354152307
+    second: CarcaraSheet_37
+  - first:
+      213: 8053369446623374460
+    second: CarcaraSheet_38
+  - first:
+      213: 8798226693384393931
+    second: CarcaraSheet_39
+  - first:
+      213: -5219553766962690729
+    second: CarcaraSheet_40
+  - first:
+      213: -470015004534642305
+    second: CarcaraSheet_41
+  - first:
+      213: 2206918203743870902
+    second: CarcaraSheet_42
+  - first:
+      213: -3021183469245260261
+    second: CarcaraSheet_43
+  - first:
+      213: -5247660104401575347
+    second: CarcaraSheet_44
+  - first:
+      213: 1653222330630493961
+    second: CarcaraSheet_45
+  - first:
+      213: -5929574558863789793
+    second: CarcaraSheet_46
+  - first:
+      213: -8555099215863214787
+    second: CarcaraSheet_47
+  - first:
+      213: 7435102327127558558
+    second: CarcaraSheet_48
+  - first:
+      213: -4620523401939230986
+    second: CarcaraSheet_49
+  - first:
+      213: 6433109185083625482
+    second: CarcaraSheet_50
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: CarcaraSheet_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 868
+        width: 935
+        height: 259
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ad6f7babdc767f50800000000000000
+      internalID: 6878822763771948451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CarcaraSheet_1
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 886
+        width: 223
+        height: 230
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd1f0405d0b4141a0800000000000000
+      internalID: -6827093039563869732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CarcaraSheet_2
+      rect:
+        serializedVersion: 2
+        x: 1115
+        y: 917
+        width: 52
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 005ab871847dac3c0800000000000000
+      internalID: -4338418586385406720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CarcaraSheet_3
+      rect:
+        serializedVersion: 2
+        x: 1154
+        y: 900
+        width: 220
+        height: 213
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b823a2b2c63cae00800000000000000
+      internalID: 1057280222373816500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CarcaraSheet_4
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 653
+        width: 223
+        height: 236
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6ba926689607f0f0800000000000000
+      internalID: -1083389933740512403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CarcaraSheet_5
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 886
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c98a2896832491230800000000000000
+      internalID: 3609989386369935516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CarcaraSheet_6
+      rect:
+        serializedVersion: 2
+        x: 638
+        y: 878
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29404f4531f69d860800000000000000
+      internalID: 7555191978711057554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CarcaraSheet_7
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 886
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dea4c568de595f020800000000000000
+      internalID: 2374969225901787885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CarcaraSheet_8
+      rect:
+        serializedVersion: 2
+        x: 1162
+        y: 876
+        width: 25
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba3e0a872e6330d20800000000000000
+      internalID: 3243496502951207851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CarcaraSheet_9
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 690
+        width: 202
+        height: 212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77a5d9b07c0937a00800000000000000
+      internalID: 753104747268758135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CarcaraSheet_10
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 645
+        width: 239
+        height: 224
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2099fa21606a1a7b0800000000000000
+      internalID: -5214704348504811262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CarcaraSheet_11
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 640
+        width: 690
+        height: 233
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71ca13506c66a53a0800000000000000
+      internalID: -6675910496946639849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CarcaraSheet_12
+      rect:
+        serializedVersion: 2
+        x: 638
+        y: 856
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3f352cfba35e2c30800000000000000
+      internalID: 4336495489339178814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CarcaraSheet_13
+      rect:
+        serializedVersion: 2
+        x: 978
+        y: 858
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c635f6a138f13f630800000000000000
+      internalID: 3959543145333478252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CarcaraSheet_14
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 846
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0c614f654f5bba50800000000000000
+      internalID: 6537924035882347534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CarcaraSheet_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 438
+        width: 235
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7adfa197e81859e0800000000000000
+      internalID: -1632527482061071750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CarcaraSheet_16
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 646
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eeabf8f3d85092810800000000000000
+      internalID: 1740928835170319086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CarcaraSheet_17
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 654
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49561a90f0b0a07e0800000000000000
+      internalID: -1798612941967104620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CarcaraSheet_18
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 444
+        width: 199
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0772fe2853410ce00800000000000000
+      internalID: 1062871732121970544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CarcaraSheet_19
+      rect:
+        serializedVersion: 2
+        x: 935
+        y: 652
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d98aee34c6f6a7a60800000000000000
+      internalID: 7672567425965926557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CarcaraSheet_20
+      rect:
+        serializedVersion: 2
+        x: 1131
+        y: 408
+        width: 234
+        height: 263
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f644b9bf73650eaa0800000000000000
+      internalID: -6133807894034168721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CarcaraSheet_21
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 164
+        width: 684
+        height: 271
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5fd05cb466821840800000000000000
+      internalID: 5193361087525871453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CarcaraSheet_22
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 434
+        width: 205
+        height: 213
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a4096fb6397317a0800000000000000
+      internalID: -6407644568771558233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CarcaraSheet_23
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 440
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05ca90fa973c580d0800000000000000
+      internalID: -3421113414522917808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CarcaraSheet_24
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 441
+        width: 21
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c55b8b6086e5da6d0800000000000000
+      internalID: -2977619977739651748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CarcaraSheet_25
+      rect:
+        serializedVersion: 2
+        x: 628
+        y: 418
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bc830ffd6e0a4930800000000000000
+      internalID: 4128127874031127733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CarcaraSheet_26
+      rect:
+        serializedVersion: 2
+        x: 689
+        y: 434
+        width: 207
+        height: 201
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec14a9a7ab79b2080800000000000000
+      internalID: -9211101785679576626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CarcaraSheet_27
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 390
+        width: 209
+        height: 263
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5991342f72ec0e9d0800000000000000
+      internalID: -2746969101732472427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CarcaraSheet_28
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 217
+        width: 260
+        height: 212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae483e455669a69f0800000000000000
+      internalID: -474401448774105878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CarcaraSheet_29
+      rect:
+        serializedVersion: 2
+        x: 596
+        y: 420
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf55d8bff6a4bafa0800000000000000
+      internalID: -5788451051232471557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CarcaraSheet_30
+      rect:
+        serializedVersion: 2
+        x: 1148
+        y: 148
+        width: 226
+        height: 275
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5016d44f6ff9ab40800000000000000
+      internalID: 5452169677270028383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CarcaraSheet_31
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 31
+        width: 196
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13e234c497d82de90800000000000000
+      internalID: -7002378918497669583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CarcaraSheet_32
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 44
+        width: 220
+        height: 184
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45fcee1147fa05170800000000000000
+      internalID: 8165219037474639700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CarcaraSheet_33
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 0
+        width: 199
+        height: 196
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 585df13b74396c990800000000000000
+      internalID: -7366038204360698491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CarcaraSheet_34
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 208
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a6f9b1d33c1b7b90800000000000000
+      internalID: -7243164566807775582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CarcaraSheet_35
+      rect:
+        serializedVersion: 2
+        x: 691
+        y: 0
+        width: 221
+        height: 163
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d2c224bd11c04470800000000000000
+      internalID: 8376907640229511889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CarcaraSheet_36
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 184
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1df86d2b01a729d00800000000000000
+      internalID: 977978281231290321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CarcaraSheet_37
+      rect:
+        serializedVersion: 2
+        x: 915
+        y: 188
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37b9db49453f50710800000000000000
+      internalID: 1658999582354152307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CarcaraSheet_38
+      rect:
+        serializedVersion: 2
+        x: 915
+        y: 0
+        width: 454
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7c68f6d7d053cf60800000000000000
+      internalID: 8053369446623374460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CarcaraSheet_39
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 186
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc459880094991a70800000000000000
+      internalID: 8798226693384393931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CarcaraSheet_40
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 140
+        width: 216
+        height: 243
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 755032ad08b6097b0800000000000000
+      internalID: -5219553766962690729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CarcaraSheet_41
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 148
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f79eb97f7db2a79f0800000000000000
+      internalID: -470015004534642305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CarcaraSheet_42
+      rect:
+        serializedVersion: 2
+        x: 1022
+        y: 135
+        width: 22
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bf1f7ed96c80ae10800000000000000
+      internalID: 2206918203743870902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CarcaraSheet_43
+      rect:
+        serializedVersion: 2
+        x: 1028
+        y: 203
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1e9a5244a99216d0800000000000000
+      internalID: -3021183469245260261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CarcaraSheet_44
+      rect:
+        serializedVersion: 2
+        x: 1030
+        y: 160
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d42a72730f09c27b0800000000000000
+      internalID: -5247660104401575347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CarcaraSheet_45
+      rect:
+        serializedVersion: 2
+        x: 1049
+        y: 192
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90759f753fc61f610800000000000000
+      internalID: 1653222330630493961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CarcaraSheet_46
+      rect:
+        serializedVersion: 2
+        x: 1063
+        y: 160
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f11fabdda5be5bda0800000000000000
+      internalID: -5929574558863789793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CarcaraSheet_47
+      rect:
+        serializedVersion: 2
+        x: 1109
+        y: 168
+        width: 40
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3d004c079e264980800000000000000
+      internalID: -8555099215863214787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CarcaraSheet_48
+      rect:
+        serializedVersion: 2
+        x: 1321
+        y: 190
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e994e157c2ace2760800000000000000
+      internalID: 7435102327127558558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CarcaraSheet_49
+      rect:
+        serializedVersion: 2
+        x: 1327
+        y: 188
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fe580f427a90efb0800000000000000
+      internalID: -4620523401939230986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CarcaraSheet_50
+      rect:
+        serializedVersion: 2
+        x: 1140
+        y: 15
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a00563248bef64950800000000000000
+      internalID: 6433109185083625482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      CarcaraSheet_0: 6878822763771948451
+      CarcaraSheet_1: -6827093039563869732
+      CarcaraSheet_10: -5214704348504811262
+      CarcaraSheet_11: -6675910496946639849
+      CarcaraSheet_12: 4336495489339178814
+      CarcaraSheet_13: 3959543145333478252
+      CarcaraSheet_14: 6537924035882347534
+      CarcaraSheet_15: -1632527482061071750
+      CarcaraSheet_16: 1740928835170319086
+      CarcaraSheet_17: -1798612941967104620
+      CarcaraSheet_18: 1062871732121970544
+      CarcaraSheet_19: 7672567425965926557
+      CarcaraSheet_2: -4338418586385406720
+      CarcaraSheet_20: -6133807894034168721
+      CarcaraSheet_21: 5193361087525871453
+      CarcaraSheet_22: -6407644568771558233
+      CarcaraSheet_23: -3421113414522917808
+      CarcaraSheet_24: -2977619977739651748
+      CarcaraSheet_25: 4128127874031127733
+      CarcaraSheet_26: -9211101785679576626
+      CarcaraSheet_27: -2746969101732472427
+      CarcaraSheet_28: -474401448774105878
+      CarcaraSheet_29: -5788451051232471557
+      CarcaraSheet_3: 1057280222373816500
+      CarcaraSheet_30: 5452169677270028383
+      CarcaraSheet_31: -7002378918497669583
+      CarcaraSheet_32: 8165219037474639700
+      CarcaraSheet_33: -7366038204360698491
+      CarcaraSheet_34: -7243164566807775582
+      CarcaraSheet_35: 8376907640229511889
+      CarcaraSheet_36: 977978281231290321
+      CarcaraSheet_37: 1658999582354152307
+      CarcaraSheet_38: 8053369446623374460
+      CarcaraSheet_39: 8798226693384393931
+      CarcaraSheet_4: -1083389933740512403
+      CarcaraSheet_40: -5219553766962690729
+      CarcaraSheet_41: -470015004534642305
+      CarcaraSheet_42: 2206918203743870902
+      CarcaraSheet_43: -3021183469245260261
+      CarcaraSheet_44: -5247660104401575347
+      CarcaraSheet_45: 1653222330630493961
+      CarcaraSheet_46: -5929574558863789793
+      CarcaraSheet_47: -8555099215863214787
+      CarcaraSheet_48: 7435102327127558558
+      CarcaraSheet_49: -4620523401939230986
+      CarcaraSheet_5: 3609989386369935516
+      CarcaraSheet_50: 6433109185083625482
+      CarcaraSheet_6: 7555191978711057554
+      CarcaraSheet_7: 2374969225901787885
+      CarcaraSheet_8: 3243496502951207851
+      CarcaraSheet_9: 753104747268758135
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

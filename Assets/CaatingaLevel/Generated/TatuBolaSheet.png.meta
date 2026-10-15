@@ -1,0 +1,4145 @@
+fileFormatVersion: 2
+guid: e22947e8dad962946bc52d4318263665
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1698784532014971977
+    second: TatuBolaSheet_0
+  - first:
+      213: 2580901503687877953
+    second: TatuBolaSheet_1
+  - first:
+      213: -2392790264799479943
+    second: TatuBolaSheet_2
+  - first:
+      213: 3046895872800912877
+    second: TatuBolaSheet_3
+  - first:
+      213: -8325544837586111618
+    second: TatuBolaSheet_4
+  - first:
+      213: -3601933488685016148
+    second: TatuBolaSheet_5
+  - first:
+      213: 5362166880406726574
+    second: TatuBolaSheet_6
+  - first:
+      213: 4139656587533509808
+    second: TatuBolaSheet_7
+  - first:
+      213: -1936163942116042465
+    second: TatuBolaSheet_8
+  - first:
+      213: -2965652931909048910
+    second: TatuBolaSheet_9
+  - first:
+      213: 8449685764862792194
+    second: TatuBolaSheet_10
+  - first:
+      213: 8544757749047259266
+    second: TatuBolaSheet_11
+  - first:
+      213: 8761411534605693663
+    second: TatuBolaSheet_12
+  - first:
+      213: 8192292160492346508
+    second: TatuBolaSheet_13
+  - first:
+      213: -7736593797313383900
+    second: TatuBolaSheet_14
+  - first:
+      213: 3425292224941127021
+    second: TatuBolaSheet_15
+  - first:
+      213: -7433015074449329876
+    second: TatuBolaSheet_16
+  - first:
+      213: 5955969918753819023
+    second: TatuBolaSheet_17
+  - first:
+      213: 3066066411247951458
+    second: TatuBolaSheet_18
+  - first:
+      213: 467331897826725020
+    second: TatuBolaSheet_19
+  - first:
+      213: 5205697967395959468
+    second: TatuBolaSheet_20
+  - first:
+      213: 8999963663214499573
+    second: TatuBolaSheet_21
+  - first:
+      213: 2532674741165264818
+    second: TatuBolaSheet_22
+  - first:
+      213: 3131406048713457750
+    second: TatuBolaSheet_23
+  - first:
+      213: -6984186633239797025
+    second: TatuBolaSheet_24
+  - first:
+      213: 6082939957967329053
+    second: TatuBolaSheet_25
+  - first:
+      213: -7739936741247839579
+    second: TatuBolaSheet_26
+  - first:
+      213: -1605302306830625919
+    second: TatuBolaSheet_27
+  - first:
+      213: 9170395629369592117
+    second: TatuBolaSheet_28
+  - first:
+      213: -1228385676617645424
+    second: TatuBolaSheet_29
+  - first:
+      213: -881218248651084105
+    second: TatuBolaSheet_30
+  - first:
+      213: -135575346534667642
+    second: TatuBolaSheet_31
+  - first:
+      213: -762597288528859039
+    second: TatuBolaSheet_32
+  - first:
+      213: 4631379405735409512
+    second: TatuBolaSheet_33
+  - first:
+      213: 7746413527304029775
+    second: TatuBolaSheet_34
+  - first:
+      213: -2108648361756560323
+    second: TatuBolaSheet_35
+  - first:
+      213: -3382379991253732536
+    second: TatuBolaSheet_36
+  - first:
+      213: 70494898353522161
+    second: TatuBolaSheet_37
+  - first:
+      213: 391463091929933778
+    second: TatuBolaSheet_38
+  - first:
+      213: 6245168099066596477
+    second: TatuBolaSheet_39
+  - first:
+      213: -1027438167294407410
+    second: TatuBolaSheet_40
+  - first:
+      213: 6358568404851199995
+    second: TatuBolaSheet_41
+  - first:
+      213: -8807381186400090266
+    second: TatuBolaSheet_42
+  - first:
+      213: -1000165620815850785
+    second: TatuBolaSheet_43
+  - first:
+      213: 7629115850372311124
+    second: TatuBolaSheet_44
+  - first:
+      213: -6633230497151251662
+    second: TatuBolaSheet_45
+  - first:
+      213: 6972194492108665114
+    second: TatuBolaSheet_46
+  - first:
+      213: -3725095480202358503
+    second: TatuBolaSheet_47
+  - first:
+      213: 8085675192417971758
+    second: TatuBolaSheet_48
+  - first:
+      213: 556205159693396453
+    second: TatuBolaSheet_49
+  - first:
+      213: -3985171287404395699
+    second: TatuBolaSheet_50
+  - first:
+      213: -6135240939546237219
+    second: TatuBolaSheet_51
+  - first:
+      213: 7032745105739304991
+    second: TatuBolaSheet_52
+  - first:
+      213: -8375441035327864760
+    second: TatuBolaSheet_53
+  - first:
+      213: -1964226149582643912
+    second: TatuBolaSheet_54
+  - first:
+      213: 1922913071871908984
+    second: TatuBolaSheet_55
+  - first:
+      213: -7131159712292489263
+    second: TatuBolaSheet_56
+  - first:
+      213: 4297676174095910827
+    second: TatuBolaSheet_57
+  - first:
+      213: -8453084514727706003
+    second: TatuBolaSheet_58
+  - first:
+      213: -4316014770030307267
+    second: TatuBolaSheet_59
+  - first:
+      213: 5759829586571486066
+    second: TatuBolaSheet_60
+  - first:
+      213: 5292681226565403577
+    second: TatuBolaSheet_61
+  - first:
+      213: 1727466594850466660
+    second: TatuBolaSheet_62
+  - first:
+      213: 8959686077765777147
+    second: TatuBolaSheet_63
+  - first:
+      213: 6794106248835423072
+    second: TatuBolaSheet_64
+  - first:
+      213: -7710361669366819649
+    second: TatuBolaSheet_65
+  - first:
+      213: 2946066604143405243
+    second: TatuBolaSheet_66
+  - first:
+      213: -7293926973966221956
+    second: TatuBolaSheet_67
+  - first:
+      213: 7567406415131570228
+    second: TatuBolaSheet_68
+  - first:
+      213: -1645635192805722229
+    second: TatuBolaSheet_69
+  - first:
+      213: -2526212048094215418
+    second: TatuBolaSheet_70
+  - first:
+      213: -2164695988410557823
+    second: TatuBolaSheet_71
+  - first:
+      213: -5310804022933631059
+    second: TatuBolaSheet_72
+  - first:
+      213: 1080218643645957629
+    second: TatuBolaSheet_73
+  - first:
+      213: 3531824651884205674
+    second: TatuBolaSheet_74
+  - first:
+      213: 7085610878109388338
+    second: TatuBolaSheet_75
+  - first:
+      213: 4623537692736073754
+    second: TatuBolaSheet_76
+  - first:
+      213: 4789999404033408114
+    second: TatuBolaSheet_77
+  - first:
+      213: 1730519007503658806
+    second: TatuBolaSheet_78
+  - first:
+      213: 6571573948693865382
+    second: TatuBolaSheet_79
+  - first:
+      213: 7214693033766538811
+    second: TatuBolaSheet_80
+  - first:
+      213: -7475742341189350595
+    second: TatuBolaSheet_81
+  - first:
+      213: 6433554716211300816
+    second: TatuBolaSheet_82
+  - first:
+      213: 7151658039340269359
+    second: TatuBolaSheet_83
+  - first:
+      213: -7039024485421214336
+    second: TatuBolaSheet_84
+  - first:
+      213: -1273374808071529515
+    second: TatuBolaSheet_85
+  - first:
+      213: -3244145737724786633
+    second: TatuBolaSheet_86
+  - first:
+      213: 2070589448098051254
+    second: TatuBolaSheet_87
+  - first:
+      213: 1836739260593453391
+    second: TatuBolaSheet_88
+  - first:
+      213: -5696674135162198840
+    second: TatuBolaSheet_89
+  - first:
+      213: 246246362185852726
+    second: TatuBolaSheet_90
+  - first:
+      213: -1998951247338917876
+    second: TatuBolaSheet_91
+  - first:
+      213: 829579335048868978
+    second: TatuBolaSheet_92
+  - first:
+      213: -5004530007148924313
+    second: TatuBolaSheet_93
+  - first:
+      213: -5844078285629951181
+    second: TatuBolaSheet_94
+  - first:
+      213: -8261203694133906536
+    second: TatuBolaSheet_95
+  - first:
+      213: -3399156537807035065
+    second: TatuBolaSheet_96
+  - first:
+      213: 8331398305670629772
+    second: TatuBolaSheet_97
+  - first:
+      213: 3166803019786311719
+    second: TatuBolaSheet_98
+  - first:
+      213: 3331272567261455138
+    second: TatuBolaSheet_99
+  - first:
+      213: -4064345508678534483
+    second: TatuBolaSheet_100
+  - first:
+      213: 1149299866053195092
+    second: TatuBolaSheet_101
+  - first:
+      213: -1613125063815369372
+    second: TatuBolaSheet_102
+  - first:
+      213: 5973277080624452717
+    second: TatuBolaSheet_103
+  - first:
+      213: -5331937160914108053
+    second: TatuBolaSheet_104
+  - first:
+      213: -959140960183025500
+    second: TatuBolaSheet_105
+  - first:
+      213: -93896462252627718
+    second: TatuBolaSheet_106
+  - first:
+      213: 8141684653800392888
+    second: TatuBolaSheet_107
+  - first:
+      213: -6447483654504816707
+    second: TatuBolaSheet_108
+  - first:
+      213: 8434662638129603718
+    second: TatuBolaSheet_109
+  - first:
+      213: -1987556403488919036
+    second: TatuBolaSheet_110
+  - first:
+      213: 6329990405738364698
+    second: TatuBolaSheet_111
+  - first:
+      213: 6009717301665726637
+    second: TatuBolaSheet_112
+  - first:
+      213: 7797650741741225939
+    second: TatuBolaSheet_113
+  - first:
+      213: -3840893863114465568
+    second: TatuBolaSheet_114
+  - first:
+      213: 4788458491352948690
+    second: TatuBolaSheet_115
+  - first:
+      213: -980822778452717031
+    second: TatuBolaSheet_116
+  - first:
+      213: 7804848943594815992
+    second: TatuBolaSheet_117
+  - first:
+      213: 7437728354741660412
+    second: TatuBolaSheet_118
+  - first:
+      213: 501201530540448926
+    second: TatuBolaSheet_119
+  - first:
+      213: -5645589328550849772
+    second: TatuBolaSheet_120
+  - first:
+      213: 4137584447153709020
+    second: TatuBolaSheet_121
+  - first:
+      213: -8885567595931195555
+    second: TatuBolaSheet_122
+  - first:
+      213: -466852029904278691
+    second: TatuBolaSheet_123
+  - first:
+      213: -4488641841126064072
+    second: TatuBolaSheet_124
+  - first:
+      213: -1690820041043461520
+    second: TatuBolaSheet_125
+  - first:
+      213: 1911354642060060745
+    second: TatuBolaSheet_126
+  - first:
+      213: 5673164741820424834
+    second: TatuBolaSheet_127
+  - first:
+      213: -4233291830839639839
+    second: TatuBolaSheet_128
+  - first:
+      213: 6435530048376964694
+    second: TatuBolaSheet_129
+  - first:
+      213: 8814564665590436469
+    second: TatuBolaSheet_130
+  - first:
+      213: -4210701066510093636
+    second: TatuBolaSheet_131
+  - first:
+      213: -2050880463624576211
+    second: TatuBolaSheet_132
+  - first:
+      213: -3842327068228925499
+    second: TatuBolaSheet_133
+  - first:
+      213: 7175083647513335573
+    second: TatuBolaSheet_134
+  - first:
+      213: -811966913628624079
+    second: TatuBolaSheet_135
+  - first:
+      213: -4898375015489309105
+    second: TatuBolaSheet_136
+  - first:
+      213: 1157024293365267677
+    second: TatuBolaSheet_137
+  - first:
+      213: -7321823927447061311
+    second: TatuBolaSheet_138
+  - first:
+      213: -185252864617611263
+    second: TatuBolaSheet_139
+  - first:
+      213: 1392494263146922782
+    second: TatuBolaSheet_140
+  - first:
+      213: -5987248602826897247
+    second: TatuBolaSheet_141
+  - first:
+      213: 8593482311025672314
+    second: TatuBolaSheet_142
+  - first:
+      213: 1632728748461545958
+    second: TatuBolaSheet_143
+  - first:
+      213: 8669310883206213480
+    second: TatuBolaSheet_144
+  - first:
+      213: -318789658932406969
+    second: TatuBolaSheet_145
+  - first:
+      213: 6521664757647779314
+    second: TatuBolaSheet_146
+  - first:
+      213: 3278186633491322807
+    second: TatuBolaSheet_147
+  - first:
+      213: -9170358557334946568
+    second: TatuBolaSheet_148
+  - first:
+      213: 6167289781267327147
+    second: TatuBolaSheet_149
+  - first:
+      213: 5813366859178906254
+    second: TatuBolaSheet_150
+  - first:
+      213: -4700843697367477974
+    second: TatuBolaSheet_151
+  - first:
+      213: -5856325197263600349
+    second: TatuBolaSheet_152
+  - first:
+      213: 1789838906442779899
+    second: TatuBolaSheet_153
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 50
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: TatuBolaSheet_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 855
+        width: 403
+        height: 359
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94c3ea4088b439710800000000000000
+      internalID: 1698784532014971977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_1
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 1195
+        width: 54
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 145669f4e3431d320800000000000000
+      internalID: 2580901503687877953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_2
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 1187
+        width: 116
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9773d948ee91bced0800000000000000
+      internalID: -2392790264799479943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_3
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 1160
+        width: 46
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de5f6e537afb84a20800000000000000
+      internalID: 3046895872800912877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_4
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 851
+        width: 644
+        height: 385
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e73b712b419b57c80800000000000000
+      internalID: -8325544837586111618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_5
+      rect:
+        serializedVersion: 2
+        x: 689
+        y: 1164
+        width: 17
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cab985e639c530ec0800000000000000
+      internalID: -3601933488685016148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_6
+      rect:
+        serializedVersion: 2
+        x: 956
+        y: 1197
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea7e1052e5e3a6a40800000000000000
+      internalID: 5362166880406726574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_7
+      rect:
+        serializedVersion: 2
+        x: 1206
+        y: 1198
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b46a08cbb3037930800000000000000
+      internalID: 4139656587533509808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_8
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 1171
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f19d043272d5125e0800000000000000
+      internalID: -1936163942116042465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_9
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 1172
+        width: 11
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b527720f52e7d6d0800000000000000
+      internalID: -2965652931909048910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_10
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 1183
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 202525e4f60534570800000000000000
+      internalID: 8449685764862792194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_11
+      rect:
+        serializedVersion: 2
+        x: 1013
+        y: 1173
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2807ab396e3159670800000000000000
+      internalID: 8544757749047259266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_12
+      rect:
+        serializedVersion: 2
+        x: 1119
+        y: 1175
+        width: 22
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd2be2bee59c69970800000000000000
+      internalID: 8761411534605693663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_13
+      rect:
+        serializedVersion: 2
+        x: 1139
+        y: 1179
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8c1d5ab05ed0b170800000000000000
+      internalID: 8192292160492346508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_14
+      rect:
+        serializedVersion: 2
+        x: 645
+        y: 1167
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42235ab7ee812a490800000000000000
+      internalID: -7736593797313383900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_15
+      rect:
+        serializedVersion: 2
+        x: 965
+        y: 1158
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d65f58f6125198f20800000000000000
+      internalID: 3425292224941127021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_16
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 1164
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c21f25deb20a8d890800000000000000
+      internalID: -7433015074449329876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_17
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 1141
+        width: 19
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f89cb34c51bd7a250800000000000000
+      internalID: 5955969918753819023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_18
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 1158
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26ed034082bdc8a20800000000000000
+      internalID: 3066066411247951458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_19
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 1147
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9ccb2292eb4c7600800000000000000
+      internalID: 467331897826725020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_20
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 1148
+        width: 20
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca2fb9a68ba5e3840800000000000000
+      internalID: 5205697967395959468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_21
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 1158
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f6d251944b46ec70800000000000000
+      internalID: 8999963663214499573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_22
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 1145
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bf82c6224ed52320800000000000000
+      internalID: 2532674741165264818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_23
+      rect:
+        serializedVersion: 2
+        x: 733
+        y: 1142
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 650431dd53df47b20800000000000000
+      internalID: 3131406048713457750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_24
+      rect:
+        serializedVersion: 2
+        x: 1165
+        y: 1146
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd2e5b8c24f231f90800000000000000
+      internalID: -6984186633239797025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_25
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 878
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d171ca8b9a1fa6450800000000000000
+      internalID: 6082939957967329053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_26
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 869
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a29de1ba88369490800000000000000
+      internalID: -7739936741247839579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_27
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 877
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 183de34ae02d8b9e0800000000000000
+      internalID: -1605302306830625919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_28
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 883
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5398e52fc3ac34f70800000000000000
+      internalID: 9170395629369592117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_29
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 868
+        width: 33
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09207024cb5e3fee0800000000000000
+      internalID: -1228385676617645424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_30
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 875
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7be6f87fba845c3f0800000000000000
+      internalID: -881218248651084105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_31
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 919
+        width: 27
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68a208dc0f65e1ef0800000000000000
+      internalID: -135575346534667642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_32
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 915
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 160bf867ec5ba65f0800000000000000
+      internalID: -762597288528859039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_33
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 865
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8673bea0807f54040800000000000000
+      internalID: 4631379405735409512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_34
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 883
+        width: 311
+        height: 262
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f46cc329f0ac08b60800000000000000
+      internalID: 7746413527304029775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_35
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 889
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d347a41bc739cb2e0800000000000000
+      internalID: -2108648361756560323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_36
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 915
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 843beed815f5f01d0800000000000000
+      internalID: -3382379991253732536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_37
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 899
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f5c6de8cb27af000800000000000000
+      internalID: 70494898353522161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_38
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 857
+        width: 63
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d7e829ab91ce6500800000000000000
+      internalID: 391463091929933778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_39
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 853
+        width: 43
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7c477b3c4b4ba650800000000000000
+      internalID: 6245168099066596477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_40
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 905
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0d0db13e6ecdb1f0800000000000000
+      internalID: -1027438167294407410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_41
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 915
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bff8d2b664c2e3850800000000000000
+      internalID: 6358568404851199995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_42
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 903
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6670a277975e5c580800000000000000
+      internalID: -8807381186400090266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_43
+      rect:
+        serializedVersion: 2
+        x: 874
+        y: 877
+        width: 35
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd296bebaa2be12f0800000000000000
+      internalID: -1000165620815850785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_44
+      rect:
+        serializedVersion: 2
+        x: 878
+        y: 933
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4586eb3f17010e960800000000000000
+      internalID: 7629115850372311124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_45
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 861
+        width: 44
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23b0308d10802f3a0800000000000000
+      internalID: -6633230497151251662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_46
+      rect:
+        serializedVersion: 2
+        x: 906
+        y: 913
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a11721743f532c060800000000000000
+      internalID: 6972194492108665114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_47
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 889
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 911102ca56dcd4cc0800000000000000
+      internalID: -3725095480202358503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_48
+      rect:
+        serializedVersion: 2
+        x: 979
+        y: 600
+        width: 246
+        height: 288
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2ee24d6fb6163070800000000000000
+      internalID: 8085675192417971758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_49
+      rect:
+        serializedVersion: 2
+        x: 1131
+        y: 921
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e9a3c555a908b700800000000000000
+      internalID: 556205159693396453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_50
+      rect:
+        serializedVersion: 2
+        x: 1168
+        y: 887
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d43cc2514d3d1b8c0800000000000000
+      internalID: -3985171287404395699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_51
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 869
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd6a9e21fde3bdaa0800000000000000
+      internalID: -6135240939546237219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_52
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 867
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f10557f9964599160800000000000000
+      internalID: 7032745105739304991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_53
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 851
+        width: 30
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8408d0cd0c474cb80800000000000000
+      internalID: -8375441035327864760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_54
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 596
+        width: 300
+        height: 278
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83dd79f49baadb4e0800000000000000
+      internalID: -1964226149582643912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_55
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 604
+        width: 289
+        height: 270
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87c51e6304f8faa10800000000000000
+      internalID: 1922913071871908984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_56
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 859
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d7ba303608090d90800000000000000
+      internalID: -7131159712292489263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_57
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 594
+        width: 326
+        height: 266
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba785a4d5b964ab30800000000000000
+      internalID: 4297676174095910827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_58
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 809
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d62cc439b6c90ba80800000000000000
+      internalID: -8453084514727706003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_59
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 632
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3811031f6f6a14c0800000000000000
+      internalID: -4316014770030307267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_60
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 596
+        width: 67
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 273e06afd760fef40800000000000000
+      internalID: 5759829586571486066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_61
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 614
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b34fc2a881637940800000000000000
+      internalID: 5292681226565403577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_62
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 632
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46b6a6b27b139f710800000000000000
+      internalID: 1727466594850466660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_63
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 633
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf6fd3c6403375c70800000000000000
+      internalID: 8959686077765777147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_64
+      rect:
+        serializedVersion: 2
+        x: 731
+        y: 616
+        width: 24
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06bd818f2a3894e50800000000000000
+      internalID: 6794106248835423072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_65
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 626
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb45a97b9ea4ff490800000000000000
+      internalID: -7710361669366819649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_66
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 625
+        width: 9
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb8eb90b7f782e820800000000000000
+      internalID: 2946066604143405243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_67
+      rect:
+        serializedVersion: 2
+        x: 822
+        y: 626
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7d7a13ef04c6ca90800000000000000
+      internalID: -7293926973966221956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_68
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 630
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 430fdec6a04d40960800000000000000
+      internalID: 7567406415131570228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_69
+      rect:
+        serializedVersion: 2
+        x: 846
+        y: 594
+        width: 69
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b87fee6d2878929e0800000000000000
+      internalID: -1645635192805722229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_70
+      rect:
+        serializedVersion: 2
+        x: 1085
+        y: 620
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6034806d68711fcd0800000000000000
+      internalID: -2526212048094215418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_71
+      rect:
+        serializedVersion: 2
+        x: 1093
+        y: 618
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18a5314b77475f1e0800000000000000
+      internalID: -2164695988410557823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_72
+      rect:
+        serializedVersion: 2
+        x: 1141
+        y: 628
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daf435501eb3c46b0800000000000000
+      internalID: -5310804022933631059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_73
+      rect:
+        serializedVersion: 2
+        x: 1149
+        y: 561
+        width: 90
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df585461225bdfe00800000000000000
+      internalID: 1080218643645957629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_74
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 608
+        width: 25
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a669688fecf830130800000000000000
+      internalID: 3531824651884205674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_75
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 602
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23e8a5e6d85255260800000000000000
+      internalID: 7085610878109388338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_76
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 612
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a10b925f80b1a2040800000000000000
+      internalID: 4623537692736073754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_77
+      rect:
+        serializedVersion: 2
+        x: 677
+        y: 594
+        width: 43
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27c7eb7541f797240800000000000000
+      internalID: 4789999404033408114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_78
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 616
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63f215f5ed9040810800000000000000
+      internalID: 1730519007503658806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_79
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 621
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a3eb1b40bbe23b50800000000000000
+      internalID: 6571573948693865382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_80
+      rect:
+        serializedVersion: 2
+        x: 1011
+        y: 617
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3ec321d61dbf1460800000000000000
+      internalID: 7214693033766538811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_81
+      rect:
+        serializedVersion: 2
+        x: 1019
+        y: 602
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3bcf09e2f3d04890800000000000000
+      internalID: -7475742341189350595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_82
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 610
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d940de8de3984950800000000000000
+      internalID: 6433554716211300816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_83
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 594
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2f71fd781bcf3360800000000000000
+      internalID: 7151658039340269359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_84
+      rect:
+        serializedVersion: 2
+        x: 913
+        y: 590
+        width: 17
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 085113d568c505e90800000000000000
+      internalID: -7039024485421214336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_85
+      rect:
+        serializedVersion: 2
+        x: 1013
+        y: 596
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5db17f2db50145ee0800000000000000
+      internalID: -1273374808071529515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_86
+      rect:
+        serializedVersion: 2
+        x: 1141
+        y: 612
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7380157c3aa7af2d0800000000000000
+      internalID: -3244145737724786633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_87
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 584
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b47e81f1263cbc10800000000000000
+      internalID: 2070589448098051254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_88
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 588
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f49bfa440a86d7910800000000000000
+      internalID: 1836739260593453391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_89
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 324
+        width: 221
+        height: 273
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c4608c6e0951f0b0800000000000000
+      internalID: -5696674135162198840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_90
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 597
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 637e15103c7da6300800000000000000
+      internalID: 246246362185852726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_91
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 590
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c003a037e6c4244e0800000000000000
+      internalID: -1998951247338917876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_92
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 566
+        width: 45
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 274b79a8202438b00800000000000000
+      internalID: 829579335048868978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_93
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 246
+        width: 347
+        height: 353
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 762fa1049765c8ab0800000000000000
+      internalID: -5004530007148924313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_94
+      rect:
+        serializedVersion: 2
+        x: 906
+        y: 546
+        width: 57
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 333f37133c9a5eea0800000000000000
+      internalID: -5844078285629951181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_95
+      rect:
+        serializedVersion: 2
+        x: 971
+        y: 369
+        width: 254
+        height: 228
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 893f00a820f4a5d80800000000000000
+      internalID: -8261203694133906536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_96
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 324
+        width: 231
+        height: 266
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 745a01c6325c3d0d0800000000000000
+      internalID: -3399156537807035065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_97
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 550
+        width: 72
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c890acb0e921f9370800000000000000
+      internalID: 8331398305670629772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_98
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 572
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7285ffb619eb2fb20800000000000000
+      internalID: 3166803019786311719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_99
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 560
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2236f9500ce0b3e20800000000000000
+      internalID: 3331272567261455138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_100
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 521
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daaf2ce2b4b8897c0800000000000000
+      internalID: -4064345508678534483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_101
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 501
+        width: 17
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4553180932223ff00800000000000000
+      internalID: 1149299866053195092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_102
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 527
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46d61091d470d99e0800000000000000
+      internalID: -1613125063815369372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_103
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 493
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d645a976bd755e250800000000000000
+      internalID: 5973277080624452717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_104
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 485
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b618207e6672106b0800000000000000
+      internalID: -5331937160914108053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_105
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 447
+        width: 30
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a083c2e06270b2f0800000000000000
+      internalID: -959140960183025500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_106
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 353
+        width: 22
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af824c14aa962bef0800000000000000
+      internalID: -93896462252627718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_107
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 324
+        width: 26
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b8850f5e031df070800000000000000
+      internalID: 8141684653800392888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_108
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 322
+        width: 17
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbf5a16c6cfe586a0800000000000000
+      internalID: -6447483654504816707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_109
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 341
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68469f90bf0fd0570800000000000000
+      internalID: 8434662638129603718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_110
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 326
+        width: 14
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4027df64bf7ca64e0800000000000000
+      internalID: -1987556403488919036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_111
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 321
+        height: 326
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1f7aad7cb4a8d750800000000000000
+      internalID: 6329990405738364698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_112
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 324
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da00e468b0ec66350800000000000000
+      internalID: 6009717301665726637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_113
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 324
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d70c003902d63c60800000000000000
+      internalID: 7797650741741225939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_114
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 15
+        width: 285
+        height: 309
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ee9515a16762bac0800000000000000
+      internalID: -3840893863114465568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_115
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 302
+        width: 12
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2df9bc6a0a5047240800000000000000
+      internalID: 4788458491352948690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_116
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 226
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 912d6be21ea6362f0800000000000000
+      internalID: -980822778452717031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_117
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 307
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f14d8823c4605c60800000000000000
+      internalID: 7804848943594815992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_118
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 0
+        width: 317
+        height: 245
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfa2a38288e183760800000000000000
+      internalID: 7437728354741660412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_119
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 286
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9cdeb4f220a4f600800000000000000
+      internalID: 501201530540448926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_120
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 266
+        width: 29
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4139df3da66d6a1b0800000000000000
+      internalID: -5645589328550849772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_121
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 288
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdf17c00227ab6930800000000000000
+      internalID: 4137584447153709020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_122
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 280
+        width: 11
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d57acc8695f10b480800000000000000
+      internalID: -8885567595931195555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_123
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 279
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5ba2e26d886589f0800000000000000
+      internalID: -466852029904278691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_124
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 238
+        width: 69
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 830c9bff60425b1c0800000000000000
+      internalID: -4488641841126064072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_125
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 294
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07a3e7a81200988e0800000000000000
+      internalID: -1690820041043461520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_126
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 286
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 948a8cf8bee768a10800000000000000
+      internalID: 1911354642060060745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_127
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 0
+        width: 310
+        height: 240
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2822a7466412bbe40800000000000000
+      internalID: 5673164741820424834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_128
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 232
+        width: 90
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e08d3042835045c0800000000000000
+      internalID: -4233291830839639839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_129
+      rect:
+        serializedVersion: 2
+        x: 965
+        y: 232
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6568cda6b789f4950800000000000000
+      internalID: 6435530048376964694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_130
+      rect:
+        serializedVersion: 2
+        x: 1061
+        y: 250
+        width: 78
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5725a3e9cdf935a70800000000000000
+      internalID: 8814564665590436469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_131
+      rect:
+        serializedVersion: 2
+        x: 1129
+        y: 248
+        width: 32
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb2be4370b59095c0800000000000000
+      internalID: -4210701066510093636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_132
+      rect:
+        serializedVersion: 2
+        x: 1137
+        y: 291
+        width: 32
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d236ed8951fc983e0800000000000000
+      internalID: -2050880463624576211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_133
+      rect:
+        serializedVersion: 2
+        x: 1151
+        y: 284
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c7c85393ef4daac0800000000000000
+      internalID: -3842327068228925499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_134
+      rect:
+        serializedVersion: 2
+        x: 1151
+        y: 232
+        width: 36
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5171fbbef84039360800000000000000
+      internalID: 7175083647513335573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_135
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 259
+        width: 44
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13babcfd4605bb4f0800000000000000
+      internalID: -811966913628624079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_136
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 296
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f467c1940e9750cb0800000000000000
+      internalID: -4898375015489309105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_137
+      rect:
+        serializedVersion: 2
+        x: 1196
+        y: 240
+        width: 39
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddcb882f6739e0010800000000000000
+      internalID: 1157024293365267677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_138
+      rect:
+        serializedVersion: 2
+        x: 1208
+        y: 244
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ccff804ee7a36a90800000000000000
+      internalID: -7321823927447061311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_139
+      rect:
+        serializedVersion: 2
+        x: 1214
+        y: 232
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10008da4089dd6df0800000000000000
+      internalID: -185252864617611263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_140
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 107
+        width: 22
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1344a29722235310800000000000000
+      internalID: 1392494263146922782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_141
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 111
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a88c861e1509eca0800000000000000
+      internalID: -5987248602826897247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_142
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 39
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a70c944b1ae224770800000000000000
+      internalID: 8593482311025672314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_143
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 47
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e95e9a652e98a610800000000000000
+      internalID: 1632728748461545958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_144
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 47
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86f2fe8f0549f4870800000000000000
+      internalID: 8669310883206213480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_145
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 45
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74514458e7e639bf0800000000000000
+      internalID: -318789658932406969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_146
+      rect:
+        serializedVersion: 2
+        x: 908
+        y: 49
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f5a7c73b8b918a50800000000000000
+      internalID: 6521664757647779314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_147
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 53
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b71fa4ef557e7d20800000000000000
+      internalID: 3278186633491322807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_148
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 21
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fc361f8a775cb080800000000000000
+      internalID: -9170358557334946568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_149
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 23
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba8e55f516d969550800000000000000
+      internalID: 6167289781267327147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_150
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 17
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e82136e9b5a3da050800000000000000
+      internalID: 5813366859178906254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_151
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 18
+        width: 14
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2117c9309f33ceb0800000000000000
+      internalID: -4700843697367477974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_152
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 17
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3250fefd2472abea0800000000000000
+      internalID: -5856325197263600349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TatuBolaSheet_153
+      rect:
+        serializedVersion: 2
+        x: 731
+        y: 23
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfc02bf9009c6d810800000000000000
+      internalID: 1789838906442779899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      TatuBolaSheet_0: 1698784532014971977
+      TatuBolaSheet_1: 2580901503687877953
+      TatuBolaSheet_10: 8449685764862792194
+      TatuBolaSheet_100: -4064345508678534483
+      TatuBolaSheet_101: 1149299866053195092
+      TatuBolaSheet_102: -1613125063815369372
+      TatuBolaSheet_103: 5973277080624452717
+      TatuBolaSheet_104: -5331937160914108053
+      TatuBolaSheet_105: -959140960183025500
+      TatuBolaSheet_106: -93896462252627718
+      TatuBolaSheet_107: 8141684653800392888
+      TatuBolaSheet_108: -6447483654504816707
+      TatuBolaSheet_109: 8434662638129603718
+      TatuBolaSheet_11: 8544757749047259266
+      TatuBolaSheet_110: -1987556403488919036
+      TatuBolaSheet_111: 6329990405738364698
+      TatuBolaSheet_112: 6009717301665726637
+      TatuBolaSheet_113: 7797650741741225939
+      TatuBolaSheet_114: -3840893863114465568
+      TatuBolaSheet_115: 4788458491352948690
+      TatuBolaSheet_116: -980822778452717031
+      TatuBolaSheet_117: 7804848943594815992
+      TatuBolaSheet_118: 7437728354741660412
+      TatuBolaSheet_119: 501201530540448926
+      TatuBolaSheet_12: 8761411534605693663
+      TatuBolaSheet_120: -5645589328550849772
+      TatuBolaSheet_121: 4137584447153709020
+      TatuBolaSheet_122: -8885567595931195555
+      TatuBolaSheet_123: -466852029904278691
+      TatuBolaSheet_124: -4488641841126064072
+      TatuBolaSheet_125: -1690820041043461520
+      TatuBolaSheet_126: 1911354642060060745
+      TatuBolaSheet_127: 5673164741820424834
+      TatuBolaSheet_128: -4233291830839639839
+      TatuBolaSheet_129: 6435530048376964694
+      TatuBolaSheet_13: 8192292160492346508
+      TatuBolaSheet_130: 8814564665590436469
+      TatuBolaSheet_131: -4210701066510093636
+      TatuBolaSheet_132: -2050880463624576211
+      TatuBolaSheet_133: -3842327068228925499
+      TatuBolaSheet_134: 7175083647513335573
+      TatuBolaSheet_135: -811966913628624079
+      TatuBolaSheet_136: -4898375015489309105
+      TatuBolaSheet_137: 1157024293365267677
+      TatuBolaSheet_138: -7321823927447061311
+      TatuBolaSheet_139: -185252864617611263
+      TatuBolaSheet_14: -7736593797313383900
+      TatuBolaSheet_140: 1392494263146922782
+      TatuBolaSheet_141: -5987248602826897247
+      TatuBolaSheet_142: 8593482311025672314
+      TatuBolaSheet_143: 1632728748461545958
+      TatuBolaSheet_144: 8669310883206213480
+      TatuBolaSheet_145: -318789658932406969
+      TatuBolaSheet_146: 6521664757647779314
+      TatuBolaSheet_147: 3278186633491322807
+      TatuBolaSheet_148: -9170358557334946568
+      TatuBolaSheet_149: 6167289781267327147
+      TatuBolaSheet_15: 3425292224941127021
+      TatuBolaSheet_150: 5813366859178906254
+      TatuBolaSheet_151: -4700843697367477974
+      TatuBolaSheet_152: -5856325197263600349
+      TatuBolaSheet_153: 1789838906442779899
+      TatuBolaSheet_16: -7433015074449329876
+      TatuBolaSheet_17: 5955969918753819023
+      TatuBolaSheet_18: 3066066411247951458
+      TatuBolaSheet_19: 467331897826725020
+      TatuBolaSheet_2: -2392790264799479943
+      TatuBolaSheet_20: 5205697967395959468
+      TatuBolaSheet_21: 8999963663214499573
+      TatuBolaSheet_22: 2532674741165264818
+      TatuBolaSheet_23: 3131406048713457750
+      TatuBolaSheet_24: -6984186633239797025
+      TatuBolaSheet_25: 6082939957967329053
+      TatuBolaSheet_26: -7739936741247839579
+      TatuBolaSheet_27: -1605302306830625919
+      TatuBolaSheet_28: 9170395629369592117
+      TatuBolaSheet_29: -1228385676617645424
+      TatuBolaSheet_3: 3046895872800912877
+      TatuBolaSheet_30: -881218248651084105
+      TatuBolaSheet_31: -135575346534667642
+      TatuBolaSheet_32: -762597288528859039
+      TatuBolaSheet_33: 4631379405735409512
+      TatuBolaSheet_34: 7746413527304029775
+      TatuBolaSheet_35: -2108648361756560323
+      TatuBolaSheet_36: -3382379991253732536
+      TatuBolaSheet_37: 70494898353522161
+      TatuBolaSheet_38: 391463091929933778
+      TatuBolaSheet_39: 6245168099066596477
+      TatuBolaSheet_4: -8325544837586111618
+      TatuBolaSheet_40: -1027438167294407410
+      TatuBolaSheet_41: 6358568404851199995
+      TatuBolaSheet_42: -8807381186400090266
+      TatuBolaSheet_43: -1000165620815850785
+      TatuBolaSheet_44: 7629115850372311124
+      TatuBolaSheet_45: -6633230497151251662
+      TatuBolaSheet_46: 6972194492108665114
+      TatuBolaSheet_47: -3725095480202358503
+      TatuBolaSheet_48: 8085675192417971758
+      TatuBolaSheet_49: 556205159693396453
+      TatuBolaSheet_5: -3601933488685016148
+      TatuBolaSheet_50: -3985171287404395699
+      TatuBolaSheet_51: -6135240939546237219
+      TatuBolaSheet_52: 7032745105739304991
+      TatuBolaSheet_53: -8375441035327864760
+      TatuBolaSheet_54: -1964226149582643912
+      TatuBolaSheet_55: 1922913071871908984
+      TatuBolaSheet_56: -7131159712292489263
+      TatuBolaSheet_57: 4297676174095910827
+      TatuBolaSheet_58: -8453084514727706003
+      TatuBolaSheet_59: -4316014770030307267
+      TatuBolaSheet_6: 5362166880406726574
+      TatuBolaSheet_60: 5759829586571486066
+      TatuBolaSheet_61: 5292681226565403577
+      TatuBolaSheet_62: 1727466594850466660
+      TatuBolaSheet_63: 8959686077765777147
+      TatuBolaSheet_64: 6794106248835423072
+      TatuBolaSheet_65: -7710361669366819649
+      TatuBolaSheet_66: 2946066604143405243
+      TatuBolaSheet_67: -7293926973966221956
+      TatuBolaSheet_68: 7567406415131570228
+      TatuBolaSheet_69: -1645635192805722229
+      TatuBolaSheet_7: 4139656587533509808
+      TatuBolaSheet_70: -2526212048094215418
+      TatuBolaSheet_71: -2164695988410557823
+      TatuBolaSheet_72: -5310804022933631059
+      TatuBolaSheet_73: 1080218643645957629
+      TatuBolaSheet_74: 3531824651884205674
+      TatuBolaSheet_75: 7085610878109388338
+      TatuBolaSheet_76: 4623537692736073754
+      TatuBolaSheet_77: 4789999404033408114
+      TatuBolaSheet_78: 1730519007503658806
+      TatuBolaSheet_79: 6571573948693865382
+      TatuBolaSheet_8: -1936163942116042465
+      TatuBolaSheet_80: 7214693033766538811
+      TatuBolaSheet_81: -7475742341189350595
+      TatuBolaSheet_82: 6433554716211300816
+      TatuBolaSheet_83: 7151658039340269359
+      TatuBolaSheet_84: -7039024485421214336
+      TatuBolaSheet_85: -1273374808071529515
+      TatuBolaSheet_86: -3244145737724786633
+      TatuBolaSheet_87: 2070589448098051254
+      TatuBolaSheet_88: 1836739260593453391
+      TatuBolaSheet_89: -5696674135162198840
+      TatuBolaSheet_9: -2965652931909048910
+      TatuBolaSheet_90: 246246362185852726
+      TatuBolaSheet_91: -1998951247338917876
+      TatuBolaSheet_92: 829579335048868978
+      TatuBolaSheet_93: -5004530007148924313
+      TatuBolaSheet_94: -5844078285629951181
+      TatuBolaSheet_95: -8261203694133906536
+      TatuBolaSheet_96: -3399156537807035065
+      TatuBolaSheet_97: 8331398305670629772
+      TatuBolaSheet_98: 3166803019786311719
+      TatuBolaSheet_99: 3331272567261455138
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,14 @@
+Pipeline: UniversalRenderPipelineAsset
+Caatinga_Esquerda: X X X / X * X / . . .
+Caatinga_Centro: X X X / X * X / . . .
+Caatinga_Direita: X X X / X * X / . . .
+Caatinga_Fina_Esquerda: X X X / X * . / . . .
+Caatinga_Fina_Centro: X X X / . * X / . . .
+Caatinga_Fina_Direita: X X X / . * . / . . .
+Serra_Esquerda: X X X / X * X / . . .
+Serra_Centro: X X X / X * X / . . .
+Serra_Direita: X X X / X * X / . . X
+Ruinas_A_Esquerda: X X X / X * X / X X X
+Ruinas_A_Centro: X X X / X * X / X X X
+Ruinas_A_Direita: X X X / X * X / X X X
+Cena: Assets/CaatingaLevel/Scenes/Caatinga_TrilhaDoAnjico.unity | estrelas: 28 | inimigos: 5 | checkpoints: 2

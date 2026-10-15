@@ -1,0 +1,2 @@
+PASS Powered melee deals two damage instead of one
+Active=True; health before=5; health after=3; collider enabled=True

@@ -1,0 +1,2637 @@
+fileFormatVersion: 2
+guid: 08a9cf977e6e63649a4cd8b6790441a0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1338086005984012297
+    second: EscorpiaoSheet_0
+  - first:
+      213: -8343869133796719452
+    second: EscorpiaoSheet_1
+  - first:
+      213: -7398869050246714040
+    second: EscorpiaoSheet_2
+  - first:
+      213: -51911597089768070
+    second: EscorpiaoSheet_3
+  - first:
+      213: -123683951432479271
+    second: EscorpiaoSheet_4
+  - first:
+      213: 7413439686687708911
+    second: EscorpiaoSheet_5
+  - first:
+      213: -1976761353963327805
+    second: EscorpiaoSheet_6
+  - first:
+      213: -232793883773294114
+    second: EscorpiaoSheet_7
+  - first:
+      213: -5737849291885724813
+    second: EscorpiaoSheet_8
+  - first:
+      213: 4259615635534985764
+    second: EscorpiaoSheet_9
+  - first:
+      213: 2852230297469355258
+    second: EscorpiaoSheet_10
+  - first:
+      213: -3767539852159914437
+    second: EscorpiaoSheet_11
+  - first:
+      213: -8992479250480256910
+    second: EscorpiaoSheet_12
+  - first:
+      213: 5620102118450413983
+    second: EscorpiaoSheet_13
+  - first:
+      213: -8451950337638108694
+    second: EscorpiaoSheet_14
+  - first:
+      213: -4928261126207489620
+    second: EscorpiaoSheet_15
+  - first:
+      213: 8015489427321849278
+    second: EscorpiaoSheet_16
+  - first:
+      213: -4610327331950421542
+    second: EscorpiaoSheet_17
+  - first:
+      213: 8433788817714983281
+    second: EscorpiaoSheet_18
+  - first:
+      213: -5888977403945909260
+    second: EscorpiaoSheet_19
+  - first:
+      213: 4697852944584111236
+    second: EscorpiaoSheet_20
+  - first:
+      213: -8566285733568063507
+    second: EscorpiaoSheet_21
+  - first:
+      213: 5341602795310280440
+    second: EscorpiaoSheet_22
+  - first:
+      213: 8544015750987546816
+    second: EscorpiaoSheet_23
+  - first:
+      213: 359586829658335240
+    second: EscorpiaoSheet_24
+  - first:
+      213: 788024132260916591
+    second: EscorpiaoSheet_25
+  - first:
+      213: 8733756294848223780
+    second: EscorpiaoSheet_26
+  - first:
+      213: 5529996769062952156
+    second: EscorpiaoSheet_27
+  - first:
+      213: 6178008507297478165
+    second: EscorpiaoSheet_28
+  - first:
+      213: 4922710906412056201
+    second: EscorpiaoSheet_29
+  - first:
+      213: 137336121569671936
+    second: EscorpiaoSheet_30
+  - first:
+      213: -1704280479931237133
+    second: EscorpiaoSheet_31
+  - first:
+      213: 2355327321078500617
+    second: EscorpiaoSheet_32
+  - first:
+      213: 3373009272801863726
+    second: EscorpiaoSheet_33
+  - first:
+      213: 8765345637791390355
+    second: EscorpiaoSheet_34
+  - first:
+      213: 4360736101726663786
+    second: EscorpiaoSheet_35
+  - first:
+      213: 4126752255468703322
+    second: EscorpiaoSheet_36
+  - first:
+      213: -2659664315571628089
+    second: EscorpiaoSheet_37
+  - first:
+      213: -482987733136771869
+    second: EscorpiaoSheet_38
+  - first:
+      213: -1435954694200767916
+    second: EscorpiaoSheet_39
+  - first:
+      213: 1892703291010609228
+    second: EscorpiaoSheet_40
+  - first:
+      213: 5495896894133751095
+    second: EscorpiaoSheet_41
+  - first:
+      213: 2976556669904505441
+    second: EscorpiaoSheet_42
+  - first:
+      213: -4611175596126072220
+    second: EscorpiaoSheet_43
+  - first:
+      213: 6079383483785337752
+    second: EscorpiaoSheet_44
+  - first:
+      213: -2554103406098326648
+    second: EscorpiaoSheet_45
+  - first:
+      213: -2976618793347817730
+    second: EscorpiaoSheet_46
+  - first:
+      213: 7128301505532707350
+    second: EscorpiaoSheet_47
+  - first:
+      213: -6666794765158016885
+    second: EscorpiaoSheet_48
+  - first:
+      213: 6942216528309991685
+    second: EscorpiaoSheet_49
+  - first:
+      213: 5498676071361421373
+    second: EscorpiaoSheet_50
+  - first:
+      213: -7294024389829552119
+    second: EscorpiaoSheet_51
+  - first:
+      213: 8220228947270495725
+    second: EscorpiaoSheet_52
+  - first:
+      213: 2051687632159084545
+    second: EscorpiaoSheet_53
+  - first:
+      213: -9016587517368792348
+    second: EscorpiaoSheet_54
+  - first:
+      213: 8280326144486831260
+    second: EscorpiaoSheet_55
+  - first:
+      213: -2782440411615614167
+    second: EscorpiaoSheet_56
+  - first:
+      213: 3999948966804574725
+    second: EscorpiaoSheet_57
+  - first:
+      213: -5617454074517916141
+    second: EscorpiaoSheet_58
+  - first:
+      213: 8136745238134475045
+    second: EscorpiaoSheet_59
+  - first:
+      213: 5801462185739332705
+    second: EscorpiaoSheet_60
+  - first:
+      213: -5116853586427226585
+    second: EscorpiaoSheet_61
+  - first:
+      213: -9033408046149991031
+    second: EscorpiaoSheet_62
+  - first:
+      213: -7894773237370206879
+    second: EscorpiaoSheet_63
+  - first:
+      213: 2921486847539376743
+    second: EscorpiaoSheet_64
+  - first:
+      213: 4239183269811995845
+    second: EscorpiaoSheet_65
+  - first:
+      213: -6086924604755999362
+    second: EscorpiaoSheet_66
+  - first:
+      213: -6201922976518445198
+    second: EscorpiaoSheet_67
+  - first:
+      213: -1174292550393489699
+    second: EscorpiaoSheet_68
+  - first:
+      213: -3090292883157400922
+    second: EscorpiaoSheet_69
+  - first:
+      213: 5155045156455742501
+    second: EscorpiaoSheet_70
+  - first:
+      213: -6020534322230013985
+    second: EscorpiaoSheet_71
+  - first:
+      213: 8539567116817879290
+    second: EscorpiaoSheet_72
+  - first:
+      213: -1198446380572233874
+    second: EscorpiaoSheet_73
+  - first:
+      213: -1112041117594571843
+    second: EscorpiaoSheet_74
+  - first:
+      213: 8839306278523314239
+    second: EscorpiaoSheet_75
+  - first:
+      213: -6700792681478354457
+    second: EscorpiaoSheet_76
+  - first:
+      213: 4304203338474640773
+    second: EscorpiaoSheet_77
+  - first:
+      213: 9045272733421146723
+    second: EscorpiaoSheet_78
+  - first:
+      213: -5148001031559559632
+    second: EscorpiaoSheet_79
+  - first:
+      213: -1741782724341371401
+    second: EscorpiaoSheet_80
+  - first:
+      213: -131035922458368662
+    second: EscorpiaoSheet_81
+  - first:
+      213: 7642262417850337675
+    second: EscorpiaoSheet_82
+  - first:
+      213: 4293130870478295599
+    second: EscorpiaoSheet_83
+  - first:
+      213: 6834820837022265660
+    second: EscorpiaoSheet_84
+  - first:
+      213: 9104846178353771425
+    second: EscorpiaoSheet_85
+  - first:
+      213: 1986319658062417624
+    second: EscorpiaoSheet_86
+  - first:
+      213: 610786601871232925
+    second: EscorpiaoSheet_87
+  - first:
+      213: -5298345059235017803
+    second: EscorpiaoSheet_88
+  - first:
+      213: -2239663121848244514
+    second: EscorpiaoSheet_89
+  - first:
+      213: 4589358636440534456
+    second: EscorpiaoSheet_90
+  - first:
+      213: -3522649341704755164
+    second: EscorpiaoSheet_91
+  - first:
+      213: 8375799057155278722
+    second: EscorpiaoSheet_92
+  - first:
+      213: 4669297962488101286
+    second: EscorpiaoSheet_93
+  - first:
+      213: -2053593860140505237
+    second: EscorpiaoSheet_94
+  - first:
+      213: -189352832465250337
+    second: EscorpiaoSheet_95
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: EscorpiaoSheet_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 647
+        width: 720
+        height: 482
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f7d666fdd92e6de0800000000000000
+      internalID: -1338086005984012297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscorpiaoSheet_1
+      rect:
+        serializedVersion: 2
+        x: 855
+        y: 1128
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a443b30b3f943c80800000000000000
+      internalID: -8343869133796719452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscorpiaoSheet_2
+      rect:
+        serializedVersion: 2
+        x: 921
+        y: 1120
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84da968bccfe15990800000000000000
+      internalID: -7398869050246714040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscorpiaoSheet_3
+      rect:
+        serializedVersion: 2
+        x: 1202
+        y: 1114
+        width: 26
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7dbdbf6da2974ff0800000000000000
+      internalID: -51911597089768070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscorpiaoSheet_4
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 1098
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dd437af916984ef0800000000000000
+      internalID: -123683951432479271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscorpiaoSheet_5
+      rect:
+        serializedVersion: 2
+        x: 634
+        y: 1083
+        width: 16
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe6ddc0fd14d1e660800000000000000
+      internalID: 7413439686687708911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscorpiaoSheet_6
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 881
+        width: 223
+        height: 229
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ceab4b95022194e0800000000000000
+      internalID: -1976761353963327805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscorpiaoSheet_7
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 1106
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed92fc33233f4ccf0800000000000000
+      internalID: -232793883773294114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscorpiaoSheet_8
+      rect:
+        serializedVersion: 2
+        x: 913
+        y: 872
+        width: 244
+        height: 247
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37bbc6e28701f50b0800000000000000
+      internalID: -5737849291885724813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscorpiaoSheet_9
+      rect:
+        serializedVersion: 2
+        x: 1148
+        y: 876
+        width: 226
+        height: 239
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42a33c32ad13d1b30800000000000000
+      internalID: 4259615635534985764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscorpiaoSheet_10
+      rect:
+        serializedVersion: 2
+        x: 1251
+        y: 1065
+        width: 41
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af484420858259720800000000000000
+      internalID: 2852230297469355258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscorpiaoSheet_11
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 1094
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3e61ea377207bbc0800000000000000
+      internalID: -3767539852159914437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscorpiaoSheet_12
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 1087
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 278ad0114cb443380800000000000000
+      internalID: -8992479250480256910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscorpiaoSheet_13
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 1096
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9148a3a91d9efd40800000000000000
+      internalID: 5620102118450413983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscorpiaoSheet_14
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 1087
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae176d1c2f3a4ba80800000000000000
+      internalID: -8451950337638108694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscorpiaoSheet_15
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 1089
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca93904ed9c4b9bb0800000000000000
+      internalID: -4928261126207489620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscorpiaoSheet_16
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 1098
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb50b609a2dbc3f60800000000000000
+      internalID: 8015489427321849278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscorpiaoSheet_17
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 1081
+        width: 24
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad912d8d7b3d400c0800000000000000
+      internalID: -4610327331950421542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscorpiaoSheet_18
+      rect:
+        serializedVersion: 2
+        x: 628
+        y: 1094
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 171309ede36da0570800000000000000
+      internalID: 8433788817714983281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscorpiaoSheet_19
+      rect:
+        serializedVersion: 2
+        x: 566
+        y: 1085
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f380839046264ea0800000000000000
+      internalID: -5888977403945909260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscorpiaoSheet_20
+      rect:
+        serializedVersion: 2
+        x: 1026
+        y: 1081
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48475f0ec50223140800000000000000
+      internalID: 4697852944584111236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscorpiaoSheet_21
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 872
+        width: 232
+        height: 209
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de7dd2ee2807e1980800000000000000
+      internalID: -8566285733568063507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscorpiaoSheet_22
+      rect:
+        serializedVersion: 2
+        x: 847
+        y: 1063
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fee3b9f07f212a40800000000000000
+      internalID: 5341602795310280440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscorpiaoSheet_23
+      rect:
+        serializedVersion: 2
+        x: 705
+        y: 680
+        width: 240
+        height: 207
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c084f0be01729670800000000000000
+      internalID: 8544015750987546816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscorpiaoSheet_24
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 664
+        width: 432
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 808a1bff0528df400800000000000000
+      internalID: 359586829658335240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscorpiaoSheet_25
+      rect:
+        serializedVersion: 2
+        x: 1148
+        y: 869
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6de8dde5cf9fea00800000000000000
+      internalID: 788024132260916591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscorpiaoSheet_26
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 842
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42a9245a319843970800000000000000
+      internalID: 8733756294848223780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscorpiaoSheet_27
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 363
+        width: 914
+        height: 316
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdc1e0523ce7ebc40800000000000000
+      internalID: 5529996769062952156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscorpiaoSheet_28
+      rect:
+        serializedVersion: 2
+        x: 735
+        y: 676
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 516bec04102bcb550800000000000000
+      internalID: 6178008507297478165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscorpiaoSheet_29
+      rect:
+        serializedVersion: 2
+        x: 954
+        y: 664
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98eb1acdc7bf05440800000000000000
+      internalID: 4922710906412056201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscorpiaoSheet_30
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 426
+        width: 254
+        height: 243
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00b7df4997ae7e100800000000000000
+      internalID: 137336121569671936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscorpiaoSheet_31
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 635
+        width: 7
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fcf014eeed2958e0800000000000000
+      internalID: -1704280479931237133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscorpiaoSheet_32
+      rect:
+        serializedVersion: 2
+        x: 1334
+        y: 660
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90d08ae28bdcfa020800000000000000
+      internalID: 2355327321078500617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscorpiaoSheet_33
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 215
+        width: 474
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e28247900165fce20800000000000000
+      internalID: 3373009272801863726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscorpiaoSheet_34
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 420
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39a5312ba63c4a970800000000000000
+      internalID: 8765345637791390355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscorpiaoSheet_35
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 434
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a64b3ae5162748c30800000000000000
+      internalID: 4360736101726663786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscorpiaoSheet_36
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 437
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5e0147df4b254930800000000000000
+      internalID: 4126752255468703322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscorpiaoSheet_37
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 434
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c712908569f61bd0800000000000000
+      internalID: -2659664315571628089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscorpiaoSheet_38
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 196
+        width: 235
+        height: 241
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e4f28737351c49f0800000000000000
+      internalID: -482987733136771869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscorpiaoSheet_39
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 426
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45acb9a40d6721ce0800000000000000
+      internalID: -1435954694200767916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscorpiaoSheet_40
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 416
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4076ed7d9b344a10800000000000000
+      internalID: 1892703291010609228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscorpiaoSheet_41
+      rect:
+        serializedVersion: 2
+        x: 596
+        y: 425
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73dc3015b19554c40800000000000000
+      internalID: 5495896894133751095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscorpiaoSheet_42
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 402
+        width: 30
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16a4a73558ade4920800000000000000
+      internalID: 2976556669904505441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscorpiaoSheet_43
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 406
+        width: 15
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46294f3f930d100c0800000000000000
+      internalID: -4611175596126072220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscorpiaoSheet_44
+      rect:
+        serializedVersion: 2
+        x: 766
+        y: 402
+        width: 11
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89bd66c811f4e5450800000000000000
+      internalID: 6079383483785337752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscorpiaoSheet_45
+      rect:
+        serializedVersion: 2
+        x: 889
+        y: 430
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88bd4effb700e8cd0800000000000000
+      internalID: -2554103406098326648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscorpiaoSheet_46
+      rect:
+        serializedVersion: 2
+        x: 895
+        y: 414
+        width: 25
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efe50ce6afce0b6d0800000000000000
+      internalID: -2976618793347817730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscorpiaoSheet_47
+      rect:
+        serializedVersion: 2
+        x: 921
+        y: 164
+        width: 238
+        height: 290
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 612c821b370dce260800000000000000
+      internalID: 7128301505532707350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscorpiaoSheet_48
+      rect:
+        serializedVersion: 2
+        x: 1154
+        y: 434
+        width: 29
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b889258bb79ca73a0800000000000000
+      internalID: -6666794765158016885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscorpiaoSheet_49
+      rect:
+        serializedVersion: 2
+        x: 1156
+        y: 172
+        width: 218
+        height: 249
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50933cba625b75060800000000000000
+      internalID: 6942216528309991685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscorpiaoSheet_50
+      rect:
+        serializedVersion: 2
+        x: 1174
+        y: 412
+        width: 200
+        height: 243
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d302070f0c83f4c40800000000000000
+      internalID: 5498676071361421373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscorpiaoSheet_51
+      rect:
+        serializedVersion: 2
+        x: 1204
+        y: 428
+        width: 23
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9089c2d767b66ca90800000000000000
+      internalID: -7294024389829552119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscorpiaoSheet_52
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 415
+        width: 20
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dede076ccae141270800000000000000
+      internalID: 8220228947270495725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscorpiaoSheet_53
+      rect:
+        serializedVersion: 2
+        x: 1253
+        y: 436
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10097e8f70f097c10800000000000000
+      internalID: 2051687632159084545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscorpiaoSheet_54
+      rect:
+        serializedVersion: 2
+        x: 1261
+        y: 409
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ea0305cc65aed280800000000000000
+      internalID: -9016587517368792348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscorpiaoSheet_55
+      rect:
+        serializedVersion: 2
+        x: 1263
+        y: 434
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c947482e1c0a9e270800000000000000
+      internalID: 8280326144486831260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscorpiaoSheet_56
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 391
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92ba5f80039c269d0800000000000000
+      internalID: -2782440411615614167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscorpiaoSheet_57
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 390
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 502d316846ca28730800000000000000
+      internalID: 3999948966804574725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscorpiaoSheet_58
+      rect:
+        serializedVersion: 2
+        x: 677
+        y: 354
+        width: 23
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 316f942284bca02b0800000000000000
+      internalID: -5617454074517916141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscorpiaoSheet_59
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 160
+        width: 223
+        height: 211
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5294bda0fa68be070800000000000000
+      internalID: 8136745238134475045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscorpiaoSheet_60
+      rect:
+        serializedVersion: 2
+        x: 833
+        y: 354
+        width: 33
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16caad6de1fe28050800000000000000
+      internalID: 5801462185739332705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscorpiaoSheet_61
+      rect:
+        serializedVersion: 2
+        x: 887
+        y: 366
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 726525df5c84df8b0800000000000000
+      internalID: -5116853586427226585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscorpiaoSheet_62
+      rect:
+        serializedVersion: 2
+        x: 1140
+        y: 311
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 985031a3e33e2a280800000000000000
+      internalID: -9033408046149991031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscorpiaoSheet_63
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 476
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 165c944a191207290800000000000000
+      internalID: -7894773237370206879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscorpiaoSheet_64
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 207
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7627f832fc43b8820800000000000000
+      internalID: 2921486847539376743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscorpiaoSheet_65
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 207
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c44ce649ba94da30800000000000000
+      internalID: 4239183269811995845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscorpiaoSheet_66
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 191
+        width: 19
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e750fe66256e68ba0800000000000000
+      internalID: -6086924604755999362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscorpiaoSheet_67
+      rect:
+        serializedVersion: 2
+        x: 713
+        y: 174
+        width: 36
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 277e84c79e75ee9a0800000000000000
+      internalID: -6201922976518445198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscorpiaoSheet_68
+      rect:
+        serializedVersion: 2
+        x: 1154
+        y: 209
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd69867a52314bfe0800000000000000
+      internalID: -1174292550393489699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscorpiaoSheet_69
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 0
+        width: 222
+        height: 203
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a24c7feef21d15d0800000000000000
+      internalID: -3090292883157400922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscorpiaoSheet_70
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 188
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52c74a7d1466a8740800000000000000
+      internalID: 5155045156455742501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscorpiaoSheet_71
+      rect:
+        serializedVersion: 2
+        x: 691
+        y: 184
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdfce6d9ee3c27ca0800000000000000
+      internalID: -6020534322230013985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscorpiaoSheet_72
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 178
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af059855c03a28670800000000000000
+      internalID: 8539567116817879290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscorpiaoSheet_73
+      rect:
+        serializedVersion: 2
+        x: 853
+        y: 182
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6fa3a3dd534e5fe0800000000000000
+      internalID: -1198446380572233874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscorpiaoSheet_74
+      rect:
+        serializedVersion: 2
+        x: 913
+        y: 190
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbba522de7c3190f0800000000000000
+      internalID: -1112041117594571843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscorpiaoSheet_75
+      rect:
+        serializedVersion: 2
+        x: 996
+        y: 150
+        width: 36
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3023484a368baa70800000000000000
+      internalID: 8839306278523314239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscorpiaoSheet_76
+      rect:
+        serializedVersion: 2
+        x: 1105
+        y: 147
+        width: 36
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e902fafe800203a0800000000000000
+      internalID: -6700792681478354457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscorpiaoSheet_77
+      rect:
+        serializedVersion: 2
+        x: 1129
+        y: 175
+        width: 26
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 585d4d6b12a9bbb30800000000000000
+      internalID: 4304203338474640773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscorpiaoSheet_78
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 164
+        width: 29
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 362181c80a3478d70800000000000000
+      internalID: 9045272733421146723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscorpiaoSheet_79
+      rect:
+        serializedVersion: 2
+        x: 1202
+        y: 179
+        width: 20
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0364c8a4650ae88b0800000000000000
+      internalID: -5148001031559559632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscorpiaoSheet_80
+      rect:
+        serializedVersion: 2
+        x: 1218
+        y: 174
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fd68bf27d1f3d7e0800000000000000
+      internalID: -1741782724341371401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscorpiaoSheet_81
+      rect:
+        serializedVersion: 2
+        x: 1253
+        y: 159
+        width: 51
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a65ad05d5877e2ef0800000000000000
+      internalID: -131035922458368662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscorpiaoSheet_82
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 166
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b898948bd25ce0a60800000000000000
+      internalID: 7642262417850337675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscorpiaoSheet_83
+      rect:
+        serializedVersion: 2
+        x: 849
+        y: 168
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f225f1dd7c3449b30800000000000000
+      internalID: 4293130870478295599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscorpiaoSheet_84
+      rect:
+        serializedVersion: 2
+        x: 891
+        y: 168
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c31762eb6592ade50800000000000000
+      internalID: 6834820837022265660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscorpiaoSheet_85
+      rect:
+        serializedVersion: 2
+        x: 899
+        y: 178
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a379531c59ea5e70800000000000000
+      internalID: 9104846178353771425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscorpiaoSheet_86
+      rect:
+        serializedVersion: 2
+        x: 1186
+        y: 164
+        width: 9
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8de8f2d7433d09b10800000000000000
+      internalID: 1986319658062417624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscorpiaoSheet_87
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 178
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9f4a16ad23f97800800000000000000
+      internalID: 610786601871232925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscorpiaoSheet_88
+      rect:
+        serializedVersion: 2
+        x: 1325
+        y: 168
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bbc9de8d3f7876b0800000000000000
+      internalID: -5298345059235017803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscorpiaoSheet_89
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 0
+        width: 233
+        height: 163
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed661b5c14e1be0e0800000000000000
+      internalID: -2239663121848244514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscorpiaoSheet_90
+      rect:
+        serializedVersion: 2
+        x: 871
+        y: 151
+        width: 23
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bdb8e74d5da0bf30800000000000000
+      internalID: 4589358636440534456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscorpiaoSheet_91
+      rect:
+        serializedVersion: 2
+        x: 911
+        y: 0
+        width: 452
+        height: 175
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 428ac6766190d1fc0800000000000000
+      internalID: -3522649341704755164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscorpiaoSheet_92
+      rect:
+        serializedVersion: 2
+        x: 1301
+        y: 162
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 287cac79dd0dc3470800000000000000
+      internalID: 8375799057155278722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscorpiaoSheet_93
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 136
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a9fe8402cdacc040800000000000000
+      internalID: 4669297962488101286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscorpiaoSheet_94
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 88
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b67e66db34b2083e0800000000000000
+      internalID: -2053593860140505237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EscorpiaoSheet_95
+      rect:
+        serializedVersion: 2
+        x: 901
+        y: 102
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd7d1b32a984f5df0800000000000000
+      internalID: -189352832465250337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      EscorpiaoSheet_0: -1338086005984012297
+      EscorpiaoSheet_1: -8343869133796719452
+      EscorpiaoSheet_10: 2852230297469355258
+      EscorpiaoSheet_11: -3767539852159914437
+      EscorpiaoSheet_12: -8992479250480256910
+      EscorpiaoSheet_13: 5620102118450413983
+      EscorpiaoSheet_14: -8451950337638108694
+      EscorpiaoSheet_15: -4928261126207489620
+      EscorpiaoSheet_16: 8015489427321849278
+      EscorpiaoSheet_17: -4610327331950421542
+      EscorpiaoSheet_18: 8433788817714983281
+      EscorpiaoSheet_19: -5888977403945909260
+      EscorpiaoSheet_2: -7398869050246714040
+      EscorpiaoSheet_20: 4697852944584111236
+      EscorpiaoSheet_21: -8566285733568063507
+      EscorpiaoSheet_22: 5341602795310280440
+      EscorpiaoSheet_23: 8544015750987546816
+      EscorpiaoSheet_24: 359586829658335240
+      EscorpiaoSheet_25: 788024132260916591
+      EscorpiaoSheet_26: 8733756294848223780
+      EscorpiaoSheet_27: 5529996769062952156
+      EscorpiaoSheet_28: 6178008507297478165
+      EscorpiaoSheet_29: 4922710906412056201
+      EscorpiaoSheet_3: -51911597089768070
+      EscorpiaoSheet_30: 137336121569671936
+      EscorpiaoSheet_31: -1704280479931237133
+      EscorpiaoSheet_32: 2355327321078500617
+      EscorpiaoSheet_33: 3373009272801863726
+      EscorpiaoSheet_34: 8765345637791390355
+      EscorpiaoSheet_35: 4360736101726663786
+      EscorpiaoSheet_36: 4126752255468703322
+      EscorpiaoSheet_37: -2659664315571628089
+      EscorpiaoSheet_38: -482987733136771869
+      EscorpiaoSheet_39: -1435954694200767916
+      EscorpiaoSheet_4: -123683951432479271
+      EscorpiaoSheet_40: 1892703291010609228
+      EscorpiaoSheet_41: 5495896894133751095
+      EscorpiaoSheet_42: 2976556669904505441
+      EscorpiaoSheet_43: -4611175596126072220
+      EscorpiaoSheet_44: 6079383483785337752
+      EscorpiaoSheet_45: -2554103406098326648
+      EscorpiaoSheet_46: -2976618793347817730
+      EscorpiaoSheet_47: 7128301505532707350
+      EscorpiaoSheet_48: -6666794765158016885
+      EscorpiaoSheet_49: 6942216528309991685
+      EscorpiaoSheet_5: 7413439686687708911
+      EscorpiaoSheet_50: 5498676071361421373
+      EscorpiaoSheet_51: -7294024389829552119
+      EscorpiaoSheet_52: 8220228947270495725
+      EscorpiaoSheet_53: 2051687632159084545
+      EscorpiaoSheet_54: -9016587517368792348
+      EscorpiaoSheet_55: 8280326144486831260
+      EscorpiaoSheet_56: -2782440411615614167
+      EscorpiaoSheet_57: 3999948966804574725
+      EscorpiaoSheet_58: -5617454074517916141
+      EscorpiaoSheet_59: 8136745238134475045
+      EscorpiaoSheet_6: -1976761353963327805
+      EscorpiaoSheet_60: 5801462185739332705
+      EscorpiaoSheet_61: -5116853586427226585
+      EscorpiaoSheet_62: -9033408046149991031
+      EscorpiaoSheet_63: -7894773237370206879
+      EscorpiaoSheet_64: 2921486847539376743
+      EscorpiaoSheet_65: 4239183269811995845
+      EscorpiaoSheet_66: -6086924604755999362
+      EscorpiaoSheet_67: -6201922976518445198
+      EscorpiaoSheet_68: -1174292550393489699
+      EscorpiaoSheet_69: -3090292883157400922
+      EscorpiaoSheet_7: -232793883773294114
+      EscorpiaoSheet_70: 5155045156455742501
+      EscorpiaoSheet_71: -6020534322230013985
+      EscorpiaoSheet_72: 8539567116817879290
+      EscorpiaoSheet_73: -1198446380572233874
+      EscorpiaoSheet_74: -1112041117594571843
+      EscorpiaoSheet_75: 8839306278523314239
+      EscorpiaoSheet_76: -6700792681478354457
+      EscorpiaoSheet_77: 4304203338474640773
+      EscorpiaoSheet_78: 9045272733421146723
+      EscorpiaoSheet_79: -5148001031559559632
+      EscorpiaoSheet_8: -5737849291885724813
+      EscorpiaoSheet_80: -1741782724341371401
+      EscorpiaoSheet_81: -131035922458368662
+      EscorpiaoSheet_82: 7642262417850337675
+      EscorpiaoSheet_83: 4293130870478295599
+      EscorpiaoSheet_84: 6834820837022265660
+      EscorpiaoSheet_85: 9104846178353771425
+      EscorpiaoSheet_86: 1986319658062417624
+      EscorpiaoSheet_87: 610786601871232925
+      EscorpiaoSheet_88: -5298345059235017803
+      EscorpiaoSheet_89: -2239663121848244514
+      EscorpiaoSheet_9: 4259615635534985764
+      EscorpiaoSheet_90: 4589358636440534456
+      EscorpiaoSheet_91: -3522649341704755164
+      EscorpiaoSheet_92: 8375799057155278722
+      EscorpiaoSheet_93: 4669297962488101286
+      EscorpiaoSheet_94: -2053593860140505237
+      EscorpiaoSheet_95: -189352832465250337
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

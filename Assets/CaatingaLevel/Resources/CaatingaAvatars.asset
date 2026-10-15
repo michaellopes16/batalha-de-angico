@@ -1,0 +1,146 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c6cd602065b3e5c4887204f7572d232f, type: 3}
+  m_Name: CaatingaAvatars
+  m_EditorClassIdentifier: 
+  femaleController: {fileID: 22100000, guid: fdaac01b0c1358d4fa419678e20c18d8, type: 2}
+  femaleMountedController: {fileID: 22100000, guid: fd19db7a796c272408ee11e694efb7d1, type: 2}
+  malePortrait: {fileID: 21300000, guid: 08a3ed1c896df09499c1428f3e6cb9d4, type: 3}
+  femalePortrait: {fileID: 21300000, guid: b4fb9cec5b57d12429522fc7962c9de6, type: 3}
+  maleStanding: {fileID: 21300000, guid: c409c371f3040f34895f9e3792a13786, type: 2}
+  femaleStanding: {fileID: 21300000, guid: 43a89a90f0cbba74691d8a8833ef116c, type: 2}
+  femaleCinemaStanding: {fileID: 21300000, guid: 14ab7ccae00221540bfea69c5d0493fc, type: 2}
+  femaleStory:
+  - state: parado
+    frames:
+    - {fileID: 21300000, guid: 14ab7ccae00221540bfea69c5d0493fc, type: 2}
+    - {fileID: 21300000, guid: 78f5de17d2599bc459d0aa65a3863533, type: 2}
+    - {fileID: 21300000, guid: 145c70b0a100d5847b68cb349b52ca7d, type: 2}
+    - {fileID: 21300000, guid: 98cc376af5a4707468c151b981b80248, type: 2}
+    - {fileID: 21300000, guid: d1ccf1747af4a9841be6ec9359b753fa, type: 2}
+    fps: 8
+    times:
+    - 0
+    - 0.21875
+    - 0.4375
+    - 0.65625
+    - 0.75
+    duration: 0.875
+    loop: 1
+  - state: andando
+    frames:
+    - {fileID: 21300000, guid: 61a8743d96982334f946ba60abd05f26, type: 2}
+    - {fileID: 21300000, guid: d5304554b74b2e44fb1e8c77b8a40243, type: 2}
+    - {fileID: 21300000, guid: 05d35cd63334cff46857f1e158950c36, type: 2}
+    - {fileID: 21300000, guid: efa51811ff35a384c9523a7b30df0ef1, type: 2}
+    - {fileID: 21300000, guid: 95e9ca24d01322f43bb60ecc13dfe8ec, type: 2}
+    - {fileID: 21300000, guid: fc1c245d929767d47b7cb3074d1eeda0, type: 2}
+    - {fileID: 21300000, guid: cc7aac9d339499f4a87d3bf4f96048f5, type: 2}
+    - {fileID: 21300000, guid: 1aea8714054d29a4d9b3af18d5c2c12e, type: 2}
+    fps: 10
+    times:
+    - 0
+    - 0.1
+    - 0.2
+    - 0.3
+    - 0.4
+    - 0.5
+    - 0.6
+    - 0.7
+    duration: 0.8
+    loop: 1
+  - state: celebrando
+    frames:
+    - {fileID: 21300000, guid: 246154b8ab1a2c24bae581c1ff5dbdf8, type: 2}
+    - {fileID: 21300000, guid: cc99eea2dffa96c4a8bcad7d2da83d02, type: 2}
+    - {fileID: 21300000, guid: 0bf0ceb4d74f7fd43a2a0a2c7ab6cdbf, type: 2}
+    - {fileID: 21300000, guid: 78cda3357eb1a8f428f05cb885ebdfc6, type: 2}
+    fps: 8
+    times:
+    - 0
+    - 0.25
+    - 0.5
+    - 0.75
+    duration: 0.875
+    loop: 1
+  - state: abaixando
+    frames:
+    - {fileID: 21300000, guid: 208382b95d60ab24483b6e11b4841955, type: 2}
+    - {fileID: 21300000, guid: 460b3b1e5460c1a4db7c97088d67ec8a, type: 2}
+    - {fileID: 21300000, guid: 463e723716fc11046b6f724960c66e30, type: 2}
+    - {fileID: 21300000, guid: b47621041830d704e9fa389bf31fb487, type: 2}
+    fps: 8
+    times:
+    - 0
+    - 0.25
+    - 0.5
+    - 0.75
+    duration: 0.875
+    loop: 1
+  femaleMountedStory:
+  - state: parado
+    frames:
+    - {fileID: 21300000, guid: fcfab6e58f904954c9309629472dae0b, type: 2}
+    - {fileID: 21300000, guid: 5f811407c05cbf84d8a7ec8b680392b8, type: 2}
+    - {fileID: 21300000, guid: ea8549b163cdc1f4aaa91fc52ccd11c1, type: 2}
+    - {fileID: 21300000, guid: cd4696f173ac44047a50c08b4d21b6e1, type: 2}
+    - {fileID: 21300000, guid: 455c748da310f474a9a262aeb052b677, type: 2}
+    fps: 8
+    times:
+    - 0
+    - 0.21875
+    - 0.4375
+    - 0.65625
+    - 0.75
+    duration: 0.875
+    loop: 1
+  - state: andando
+    frames:
+    - {fileID: 21300000, guid: 50f9b7f757c60f940b22cef559503f55, type: 2}
+    - {fileID: 21300000, guid: 388ed60fdfb0afc4aaad87e6a12ab68e, type: 2}
+    - {fileID: 21300000, guid: b98aaf6560f2b3a4690ee2d3849622f6, type: 2}
+    - {fileID: 21300000, guid: 4a379683ef487474ea24b0f7c5c62ec5, type: 2}
+    - {fileID: 21300000, guid: c39db58b36554cb4a8473f6083684b67, type: 2}
+    fps: 8
+    times:
+    - 0
+    - 0.21875
+    - 0.4375
+    - 0.65625
+    - 0.75
+    duration: 0.875
+    loop: 1
+  - state: montando
+    frames:
+    - {fileID: 21300000, guid: 5a6cc4dc2d8cbfb43ad056907ed97caa, type: 2}
+    - {fileID: 21300000, guid: dcc76fcca68b19240bf828c0b1a37c26, type: 2}
+    - {fileID: 21300000, guid: c82347d74eec6384f9428905e7bace19, type: 2}
+    - {fileID: 21300000, guid: 1f557e750c707904ba8e8975a0c6bb91, type: 2}
+    - {fileID: 21300000, guid: 295c69df17c65cd4d8072db2ff6067f0, type: 2}
+    - {fileID: 21300000, guid: 5864fc92da9213e49bc02f7b729257b1, type: 2}
+    - {fileID: 21300000, guid: c7a0a3ca58a917a44bdb4c9636ab4d6e, type: 2}
+    - {fileID: 21300000, guid: 76c479a30f0298842a7ee466aeb06dc5, type: 2}
+    - {fileID: 21300000, guid: cca918ae1d4ba554cbd0fa10658a587c, type: 2}
+    fps: 12
+    times:
+    - 0
+    - 0.14
+    - 0.28
+    - 0.42
+    - 0.56
+    - 0.7
+    - 0.84
+    - 0.94
+    - 1.04
+    duration: 1.1233333
+    loop: 0
+  femaleRewardHatMaterial: {fileID: 2100000, guid: fef949f7a60ca584b8ec1c6318c81c98, type: 2}

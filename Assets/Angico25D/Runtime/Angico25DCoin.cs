@@ -1,0 +1,2 @@
+using UnityEngine;
+namespace Anjico.Sprite25D {public sealed class Angico25DCoin:MonoBehaviour {public Angico25DPlayer player;Vector3 start;void Start(){start=transform.position;}void Update(){transform.Rotate(0,Time.deltaTime*75,0);transform.position=start+Vector3.up*Mathf.Sin(Time.time*2.5f)*.06f;if(player&&Vector3.Distance(player.transform.position,transform.position)<1.2f){player.Collect();gameObject.SetActive(false);}}}}

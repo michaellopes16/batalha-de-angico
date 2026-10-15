@@ -1,0 +1,1805 @@
+fileFormatVersion: 2
+guid: a82fe7927d690d748b41ade5506f9a41
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2481288380763873100
+    second: CururuSheet_0
+  - first:
+      213: -5187611635959433844
+    second: CururuSheet_1
+  - first:
+      213: 3448283345573775305
+    second: CururuSheet_2
+  - first:
+      213: -5687530763336525710
+    second: CururuSheet_3
+  - first:
+      213: -7705019971207955269
+    second: CururuSheet_4
+  - first:
+      213: -7458615857121057594
+    second: CururuSheet_5
+  - first:
+      213: -5777351458892078378
+    second: CururuSheet_6
+  - first:
+      213: 1745907710193076143
+    second: CururuSheet_7
+  - first:
+      213: 5149547650391601210
+    second: CururuSheet_8
+  - first:
+      213: 5570986668979049453
+    second: CururuSheet_9
+  - first:
+      213: -5498150457573727816
+    second: CururuSheet_10
+  - first:
+      213: -3385788542227225159
+    second: CururuSheet_11
+  - first:
+      213: 6850533121425794359
+    second: CururuSheet_12
+  - first:
+      213: -1647057313483029668
+    second: CururuSheet_13
+  - first:
+      213: -1561080381574275698
+    second: CururuSheet_14
+  - first:
+      213: 38142859024737512
+    second: CururuSheet_15
+  - first:
+      213: -2797212217934817816
+    second: CururuSheet_16
+  - first:
+      213: 5332732978107271633
+    second: CururuSheet_17
+  - first:
+      213: -5110378632449558157
+    second: CururuSheet_18
+  - first:
+      213: 2894813632349346536
+    second: CururuSheet_19
+  - first:
+      213: -989004970902102866
+    second: CururuSheet_20
+  - first:
+      213: 8267933545119325050
+    second: CururuSheet_21
+  - first:
+      213: 6406669310850665355
+    second: CururuSheet_22
+  - first:
+      213: 6919818020222405435
+    second: CururuSheet_23
+  - first:
+      213: 7888104932113264404
+    second: CururuSheet_24
+  - first:
+      213: -2849730706253187452
+    second: CururuSheet_25
+  - first:
+      213: -3708944801198583444
+    second: CururuSheet_26
+  - first:
+      213: -7499484930006485096
+    second: CururuSheet_27
+  - first:
+      213: -3277246406573633943
+    second: CururuSheet_28
+  - first:
+      213: -4735010135770019307
+    second: CururuSheet_29
+  - first:
+      213: -6298543841922643746
+    second: CururuSheet_30
+  - first:
+      213: -6649574711984291769
+    second: CururuSheet_31
+  - first:
+      213: -684381286995293219
+    second: CururuSheet_32
+  - first:
+      213: 54081551914427304
+    second: CururuSheet_33
+  - first:
+      213: -8641165420817215267
+    second: CururuSheet_34
+  - first:
+      213: -4266673941284573926
+    second: CururuSheet_35
+  - first:
+      213: -4807961139136983330
+    second: CururuSheet_36
+  - first:
+      213: -1258824913703415542
+    second: CururuSheet_37
+  - first:
+      213: -8646925998755202048
+    second: CururuSheet_38
+  - first:
+      213: 5122541262180874243
+    second: CururuSheet_39
+  - first:
+      213: 4371348128551493381
+    second: CururuSheet_40
+  - first:
+      213: 6274398780833438232
+    second: CururuSheet_41
+  - first:
+      213: 1665950599645163015
+    second: CururuSheet_42
+  - first:
+      213: -5292157412974300500
+    second: CururuSheet_43
+  - first:
+      213: -2243014427660531993
+    second: CururuSheet_44
+  - first:
+      213: -3289446725704718171
+    second: CururuSheet_45
+  - first:
+      213: 1018077211755079874
+    second: CururuSheet_46
+  - first:
+      213: 1491898176605083717
+    second: CururuSheet_47
+  - first:
+      213: 4636161957981924741
+    second: CururuSheet_48
+  - first:
+      213: 5881851363798945219
+    second: CururuSheet_49
+  - first:
+      213: 6762979867530985601
+    second: CururuSheet_50
+  - first:
+      213: 7559854679099566478
+    second: CururuSheet_51
+  - first:
+      213: -602643353473692354
+    second: CururuSheet_52
+  - first:
+      213: -4519433584383325044
+    second: CururuSheet_53
+  - first:
+      213: -1480946157732662182
+    second: CururuSheet_54
+  - first:
+      213: 3641455599544541715
+    second: CururuSheet_55
+  - first:
+      213: -7104226544874077996
+    second: CururuSheet_56
+  - first:
+      213: -6366705034840451359
+    second: CururuSheet_57
+  - first:
+      213: -7225075749671190057
+    second: CururuSheet_58
+  - first:
+      213: -4657835767029664480
+    second: CururuSheet_59
+  - first:
+      213: 4668235363163348179
+    second: CururuSheet_60
+  - first:
+      213: -722318403631723680
+    second: CururuSheet_61
+  - first:
+      213: 7348353410377309152
+    second: CururuSheet_62
+  - first:
+      213: 772823924749616023
+    second: CururuSheet_63
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: CururuSheet_0
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 888
+        width: 216
+        height: 233
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b0e3473d51b09dd0800000000000000
+      internalID: -2481288380763873100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CururuSheet_1
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 1105
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8574f5c3b6e108b0800000000000000
+      internalID: -5187611635959433844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CururuSheet_2
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 900
+        width: 205
+        height: 237
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c702d9de63cadf20800000000000000
+      internalID: 3448283345573775305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CururuSheet_3
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 852
+        width: 227
+        height: 233
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 278583297e4d111b0800000000000000
+      internalID: -5687530763336525710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CururuSheet_4
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 1019
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbcfbdcb825421590800000000000000
+      internalID: -7705019971207955269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CururuSheet_5
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 904
+        width: 237
+        height: 197
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c42438356cad7890800000000000000
+      internalID: -7458615857121057594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CururuSheet_6
+      rect:
+        serializedVersion: 2
+        x: 921
+        y: 900
+        width: 202
+        height: 197
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d227263579b2dfa0800000000000000
+      internalID: -5777351458892078378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CururuSheet_7
+      rect:
+        serializedVersion: 2
+        x: 1142
+        y: 846
+        width: 216
+        height: 239
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa78cacefc5ba3810800000000000000
+      internalID: 1745907710193076143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CururuSheet_8
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 908
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a30f987fd4ed67740800000000000000
+      internalID: 5149547650391601210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CururuSheet_9
+      rect:
+        serializedVersion: 2
+        x: 495
+        y: 896
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de3deecebde105d40800000000000000
+      internalID: 5570986668979049453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CururuSheet_10
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 882
+        width: 25
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b1aaae0a45a2b3b0800000000000000
+      internalID: -5498150457573727816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CururuSheet_11
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 886
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b565ff62434301d0800000000000000
+      internalID: -3385788542227225159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CururuSheet_12
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 666
+        width: 492
+        height: 235
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 735e1a8049bf11f50800000000000000
+      internalID: 6850533121425794359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CururuSheet_13
+      rect:
+        serializedVersion: 2
+        x: 1202
+        y: 872
+        width: 24
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c538221991a7429e0800000000000000
+      internalID: -1647057313483029668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CururuSheet_14
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 644
+        width: 225
+        height: 185
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8d1f66f9ade55ae0800000000000000
+      internalID: -1561080381574275698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CururuSheet_15
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 660
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e423ea6ab2878000800000000000000
+      internalID: 38142859024737512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CururuSheet_16
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 672
+        width: 228
+        height: 198
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e5dc9cde4e4e29d0800000000000000
+      internalID: -2797212217934817816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CururuSheet_17
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 674
+        width: 224
+        height: 207
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d9481ab36ca10a40800000000000000
+      internalID: 5332732978107271633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CururuSheet_18
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 674
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 379f811b5b94419b0800000000000000
+      internalID: -5110378632449558157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CururuSheet_19
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 674
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ea142749a17c2820800000000000000
+      internalID: 2894813632349346536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CururuSheet_20
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 690
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eacd84c08395642f0800000000000000
+      internalID: -989004970902102866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CururuSheet_21
+      rect:
+        serializedVersion: 2
+        x: 638
+        y: 699
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7b9f5ff0c99db270800000000000000
+      internalID: 8267933545119325050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CururuSheet_22
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 688
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8b86a25bcf09e850800000000000000
+      internalID: 6406669310850665355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CururuSheet_23
+      rect:
+        serializedVersion: 2
+        x: 689
+        y: 680
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3b04bd93d1280060800000000000000
+      internalID: 6919818020222405435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CururuSheet_24
+      rect:
+        serializedVersion: 2
+        x: 1129
+        y: 676
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41f2e9d84ad287d60800000000000000
+      internalID: 7888104932113264404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CururuSheet_25
+      rect:
+        serializedVersion: 2
+        x: 1162
+        y: 632
+        width: 199
+        height: 201
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 486714c6509b378d0800000000000000
+      internalID: -2849730706253187452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CururuSheet_26
+      rect:
+        serializedVersion: 2
+        x: 1299
+        y: 668
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c61d609aa5e278cc0800000000000000
+      internalID: -3708944801198583444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CururuSheet_27
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 652
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 897719ca03a7ce790800000000000000
+      internalID: -7499484930006485096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CururuSheet_28
+      rect:
+        serializedVersion: 2
+        x: 1121
+        y: 646
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96ec0ceb1c1e482d0800000000000000
+      internalID: -3277246406573633943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CururuSheet_29
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 457
+        width: 206
+        height: 184
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51acd816e5dd94eb0800000000000000
+      internalID: -4735010135770019307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CururuSheet_30
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 444
+        width: 233
+        height: 205
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed80af33fb31798a0800000000000000
+      internalID: -6298543841922643746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CururuSheet_31
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 408
+        width: 205
+        height: 241
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74081c8c707f7b3a0800000000000000
+      internalID: -6649574711984291769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CururuSheet_32
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 394
+        width: 259
+        height: 254
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddb88b178d69086f0800000000000000
+      internalID: -684381286995293219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CururuSheet_33
+      rect:
+        serializedVersion: 2
+        x: 921
+        y: 402
+        width: 238
+        height: 239
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a3e2ca82e220c000800000000000000
+      internalID: 54081551914427304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CururuSheet_34
+      rect:
+        serializedVersion: 2
+        x: 1150
+        y: 479
+        width: 198
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd01dc625d9641880800000000000000
+      internalID: -8641165420817215267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CururuSheet_35
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 215
+        width: 434
+        height: 228
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1d215df7aab9c4c0800000000000000
+      internalID: -4266673941284573926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CururuSheet_36
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 442
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ede8bdf41d0b64db0800000000000000
+      internalID: -4807961139136983330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CururuSheet_37
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 440
+        width: 25
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a01db481961c78ee0800000000000000
+      internalID: -1258824913703415542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CururuSheet_38
+      rect:
+        serializedVersion: 2
+        x: 1148
+        y: 219
+        width: 211
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00c3b151e92fff780800000000000000
+      internalID: -8646925998755202048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CururuSheet_39
+      rect:
+        serializedVersion: 2
+        x: 1218
+        y: 433
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3087297332ce61740800000000000000
+      internalID: 5122541262180874243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CururuSheet_40
+      rect:
+        serializedVersion: 2
+        x: 1309
+        y: 440
+        width: 32
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50f51e766f52aac30800000000000000
+      internalID: 4371348128551493381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CururuSheet_41
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 424
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81a98bea274231750800000000000000
+      internalID: 6274398780833438232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CururuSheet_42
+      rect:
+        serializedVersion: 2
+        x: 1043
+        y: 410
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70ee2396e35ae1710800000000000000
+      internalID: 1665950599645163015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CururuSheet_43
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 402
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca277383fda7e86b0800000000000000
+      internalID: -5292157412974300500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CururuSheet_44
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 211
+        width: 208
+        height: 185
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e6c73513463fd0e0800000000000000
+      internalID: -2243014427660531993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CururuSheet_45
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 376
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a86cc691a98952d0800000000000000
+      internalID: -3289446725704718171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CururuSheet_46
+      rect:
+        serializedVersion: 2
+        x: 905
+        y: 178
+        width: 225
+        height: 213
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c8e49084dfe02e00800000000000000
+      internalID: 1018077211755079874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CururuSheet_47
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 192
+        width: 14
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5485999bc7944b410800000000000000
+      internalID: 1491898176605083717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CururuSheet_48
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 215
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58d21b2ccb4f65040800000000000000
+      internalID: 4636161957981924741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CururuSheet_49
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 233
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cd02e8e6a880a150800000000000000
+      internalID: 5881851363798945219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CururuSheet_50
+      rect:
+        serializedVersion: 2
+        x: 596
+        y: 227
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1808d439b5eeadd50800000000000000
+      internalID: 6762979867530985601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CururuSheet_51
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 201
+        width: 23
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e89ed4dd6cff9e860800000000000000
+      internalID: 7559854679099566478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CururuSheet_52
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 215
+        width: 215
+        height: 159
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3d43fd101bf2a7f0800000000000000
+      internalID: -602643353473692354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CururuSheet_53
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 0
+        width: 200
+        height: 189
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8c8cd8991fb741c0800000000000000
+      internalID: -4519433584383325044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CururuSheet_54
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 179
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a547dd0e05f927be0800000000000000
+      internalID: -1480946157732662182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CururuSheet_55
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 17
+        width: 209
+        height: 175
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 312a534139c098230800000000000000
+      internalID: 3641455599544541715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CururuSheet_56
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 0
+        width: 230
+        height: 186
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d041e4e897b86d90800000000000000
+      internalID: -7104226544874077996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CururuSheet_57
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 168
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e6d4a8c08be4a7a0800000000000000
+      internalID: -6366705034840451359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CururuSheet_58
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 182
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d14f81c2ef5bbb90800000000000000
+      internalID: -7225075749671190057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CururuSheet_59
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 170
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02576145c0b0c5fb0800000000000000
+      internalID: -4657835767029664480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CururuSheet_60
+      rect:
+        serializedVersion: 2
+        x: 1170
+        y: 178
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dc94455457e8c040800000000000000
+      internalID: 4668235363163348179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CururuSheet_61
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 27
+        width: 214
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06bcdc82d3fc9f5f0800000000000000
+      internalID: -722318403631723680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CururuSheet_62
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 152
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ebd1955e789af560800000000000000
+      internalID: 7348353410377309152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CururuSheet_63
+      rect:
+        serializedVersion: 2
+        x: 901
+        y: 23
+        width: 460
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 793cf94d34f99ba00800000000000000
+      internalID: 772823924749616023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      CururuSheet_0: -2481288380763873100
+      CururuSheet_1: -5187611635959433844
+      CururuSheet_10: -5498150457573727816
+      CururuSheet_11: -3385788542227225159
+      CururuSheet_12: 6850533121425794359
+      CururuSheet_13: -1647057313483029668
+      CururuSheet_14: -1561080381574275698
+      CururuSheet_15: 38142859024737512
+      CururuSheet_16: -2797212217934817816
+      CururuSheet_17: 5332732978107271633
+      CururuSheet_18: -5110378632449558157
+      CururuSheet_19: 2894813632349346536
+      CururuSheet_2: 3448283345573775305
+      CururuSheet_20: -989004970902102866
+      CururuSheet_21: 8267933545119325050
+      CururuSheet_22: 6406669310850665355
+      CururuSheet_23: 6919818020222405435
+      CururuSheet_24: 7888104932113264404
+      CururuSheet_25: -2849730706253187452
+      CururuSheet_26: -3708944801198583444
+      CururuSheet_27: -7499484930006485096
+      CururuSheet_28: -3277246406573633943
+      CururuSheet_29: -4735010135770019307
+      CururuSheet_3: -5687530763336525710
+      CururuSheet_30: -6298543841922643746
+      CururuSheet_31: -6649574711984291769
+      CururuSheet_32: -684381286995293219
+      CururuSheet_33: 54081551914427304
+      CururuSheet_34: -8641165420817215267
+      CururuSheet_35: -4266673941284573926
+      CururuSheet_36: -4807961139136983330
+      CururuSheet_37: -1258824913703415542
+      CururuSheet_38: -8646925998755202048
+      CururuSheet_39: 5122541262180874243
+      CururuSheet_4: -7705019971207955269
+      CururuSheet_40: 4371348128551493381
+      CururuSheet_41: 6274398780833438232
+      CururuSheet_42: 1665950599645163015
+      CururuSheet_43: -5292157412974300500
+      CururuSheet_44: -2243014427660531993
+      CururuSheet_45: -3289446725704718171
+      CururuSheet_46: 1018077211755079874
+      CururuSheet_47: 1491898176605083717
+      CururuSheet_48: 4636161957981924741
+      CururuSheet_49: 5881851363798945219
+      CururuSheet_5: -7458615857121057594
+      CururuSheet_50: 6762979867530985601
+      CururuSheet_51: 7559854679099566478
+      CururuSheet_52: -602643353473692354
+      CururuSheet_53: -4519433584383325044
+      CururuSheet_54: -1480946157732662182
+      CururuSheet_55: 3641455599544541715
+      CururuSheet_56: -7104226544874077996
+      CururuSheet_57: -6366705034840451359
+      CururuSheet_58: -7225075749671190057
+      CururuSheet_59: -4657835767029664480
+      CururuSheet_6: -5777351458892078378
+      CururuSheet_60: 4668235363163348179
+      CururuSheet_61: -722318403631723680
+      CururuSheet_62: 7348353410377309152
+      CururuSheet_63: 772823924749616023
+      CururuSheet_7: 1745907710193076143
+      CururuSheet_8: 5149547650391601210
+      CururuSheet_9: 5570986668979049453
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

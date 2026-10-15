@@ -1,0 +1,7 @@
+using System;using System.IO;using UnityEngine;using UnityEditor;
+[InitializeOnLoad]public static class AngicoFreeAssetImport {
+ const string Marker="Assets/Angico25D/Editor/FreeNatureImportRequested.txt";
+ static AngicoFreeAssetImport(){EditorApplication.update+=Run;}
+ static void Run(){if(EditorApplication.isCompiling||EditorApplication.isUpdating)return;if(!File.Exists(Marker))return;if(EditorApplication.isPlaying){EditorApplication.isPlaying=false;return;}File.Delete(Marker);try{AssetDatabase.importPackageCompleted+=Completed;AssetDatabase.ImportPackage("C:/Users/1413955/AppData/Roaming/Unity/Asset Store-5.x/JustCreate/3D ModelsEnvironmentsLandscapes/Low-Poly Simple Nature Pack.unitypackage",false);}catch(Exception e){Debug.LogException(e);}}
+ static void Completed(string n){AssetDatabase.importPackageCompleted-=Completed;var shader=Shader.Find("Universal Render Pipeline/Lit");foreach(var g in AssetDatabase.FindAssets("t:Material",new[]{"Assets/SimpleNaturePack"})){var m=AssetDatabase.LoadAssetAtPath<Material>(AssetDatabase.GUIDToAssetPath(g));var tex=m.mainTexture;var color=m.color;m.shader=shader;m.SetTexture("_BaseMap",tex);m.SetColor("_BaseColor",color);EditorUtility.SetDirty(m);}AssetDatabase.SaveAssets();File.WriteAllText("C:/Users/1413955/Documents/Codex/2026-10-10/unity-plugin-unity-openai-curated-remote/work/Assets3D/Importacao.txt","Imported: "+n+"\nPrefabs: "+AssetDatabase.FindAssets("t:Prefab",new[]{"Assets/SimpleNaturePack"}).Length);Debug.Log("ANGICO_FREE_NATURE_IMPORTED");}
+}

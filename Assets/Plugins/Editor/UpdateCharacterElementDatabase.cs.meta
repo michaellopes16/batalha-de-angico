@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: caa6cbbf9d2d23b4aa1b78f663389ff1
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 8
+  packageName: Character Customization
+  packageVersion: 1.01
+  assetPath: Assets/Plugins/Editor/UpdateCharacterElementDatabase.cs
+  uploadId: 24420

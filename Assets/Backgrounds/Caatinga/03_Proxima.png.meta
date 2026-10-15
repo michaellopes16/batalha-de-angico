@@ -1,0 +1,4613 @@
+fileFormatVersion: 2
+guid: 3712715caa23d4a4f8328928f6e94d59
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2738047589335815141
+    second: 03_Proxima_0
+  - first:
+      213: -101590769336592611
+    second: 03_Proxima_1
+  - first:
+      213: 8052645362122226426
+    second: 03_Proxima_2
+  - first:
+      213: -6081734596680982221
+    second: 03_Proxima_3
+  - first:
+      213: 4739316610467181258
+    second: 03_Proxima_4
+  - first:
+      213: -9164946838505811389
+    second: 03_Proxima_5
+  - first:
+      213: 8453578132364710540
+    second: 03_Proxima_6
+  - first:
+      213: -1226849000659846003
+    second: 03_Proxima_7
+  - first:
+      213: -5916144748156587514
+    second: 03_Proxima_8
+  - first:
+      213: 4523513932855031254
+    second: 03_Proxima_9
+  - first:
+      213: -6112708530578851716
+    second: 03_Proxima_10
+  - first:
+      213: -3945343341375399169
+    second: 03_Proxima_11
+  - first:
+      213: 8428274452717932264
+    second: 03_Proxima_12
+  - first:
+      213: 3644783337498741250
+    second: 03_Proxima_13
+  - first:
+      213: 3610072998849911903
+    second: 03_Proxima_14
+  - first:
+      213: -4933811247869640096
+    second: 03_Proxima_15
+  - first:
+      213: -5600725147601802560
+    second: 03_Proxima_16
+  - first:
+      213: -7254444389864912205
+    second: 03_Proxima_17
+  - first:
+      213: 8075358065916052426
+    second: 03_Proxima_18
+  - first:
+      213: -1827480011248886389
+    second: 03_Proxima_19
+  - first:
+      213: -8485996894552276287
+    second: 03_Proxima_20
+  - first:
+      213: 8801236857793937649
+    second: 03_Proxima_21
+  - first:
+      213: 6685361359440814130
+    second: 03_Proxima_22
+  - first:
+      213: -1064951629283639028
+    second: 03_Proxima_23
+  - first:
+      213: 3219791950435600392
+    second: 03_Proxima_24
+  - first:
+      213: -7896075980470510487
+    second: 03_Proxima_25
+  - first:
+      213: 4062995948592614222
+    second: 03_Proxima_26
+  - first:
+      213: -3386237362004572423
+    second: 03_Proxima_27
+  - first:
+      213: 6821319131764037634
+    second: 03_Proxima_28
+  - first:
+      213: -5280288436414997546
+    second: 03_Proxima_29
+  - first:
+      213: -1879770732120101018
+    second: 03_Proxima_30
+  - first:
+      213: -1704170835275175700
+    second: 03_Proxima_31
+  - first:
+      213: -8377938833646927542
+    second: 03_Proxima_32
+  - first:
+      213: -577028590638143826
+    second: 03_Proxima_33
+  - first:
+      213: -8709279752403315470
+    second: 03_Proxima_34
+  - first:
+      213: -1951611273626760757
+    second: 03_Proxima_35
+  - first:
+      213: 8465251409379750137
+    second: 03_Proxima_36
+  - first:
+      213: 1499079866790455328
+    second: 03_Proxima_37
+  - first:
+      213: -3057323818249996452
+    second: 03_Proxima_38
+  - first:
+      213: 4949022702594606733
+    second: 03_Proxima_39
+  - first:
+      213: 1137684629623584093
+    second: 03_Proxima_40
+  - first:
+      213: 1172768788699283056
+    second: 03_Proxima_41
+  - first:
+      213: -3937512208337477175
+    second: 03_Proxima_42
+  - first:
+      213: 3989464393799260307
+    second: 03_Proxima_43
+  - first:
+      213: -497080954117519303
+    second: 03_Proxima_44
+  - first:
+      213: 3266675370642439381
+    second: 03_Proxima_45
+  - first:
+      213: -2024928195528020492
+    second: 03_Proxima_46
+  - first:
+      213: -4038111660055582776
+    second: 03_Proxima_47
+  - first:
+      213: -3202374210728246489
+    second: 03_Proxima_48
+  - first:
+      213: 2118606567539437584
+    second: 03_Proxima_49
+  - first:
+      213: 7954083140223539259
+    second: 03_Proxima_50
+  - first:
+      213: 3340929643726839361
+    second: 03_Proxima_51
+  - first:
+      213: -749247965885375771
+    second: 03_Proxima_52
+  - first:
+      213: 786947892333002443
+    second: 03_Proxima_53
+  - first:
+      213: 3142155552784167283
+    second: 03_Proxima_54
+  - first:
+      213: -2164723978797983638
+    second: 03_Proxima_55
+  - first:
+      213: -4038136766297958285
+    second: 03_Proxima_56
+  - first:
+      213: -8924289404568336977
+    second: 03_Proxima_57
+  - first:
+      213: 1962889169850757573
+    second: 03_Proxima_58
+  - first:
+      213: -8046040141245602921
+    second: 03_Proxima_59
+  - first:
+      213: 817927182813575970
+    second: 03_Proxima_60
+  - first:
+      213: 5712687587639029978
+    second: 03_Proxima_61
+  - first:
+      213: -4500760889415688856
+    second: 03_Proxima_62
+  - first:
+      213: 232659121764985388
+    second: 03_Proxima_63
+  - first:
+      213: -3572755653047852684
+    second: 03_Proxima_64
+  - first:
+      213: -1821857067527153277
+    second: 03_Proxima_65
+  - first:
+      213: 1462692234078490615
+    second: 03_Proxima_66
+  - first:
+      213: -8611907021659847074
+    second: 03_Proxima_67
+  - first:
+      213: 2310079708417842725
+    second: 03_Proxima_68
+  - first:
+      213: -477259996469890438
+    second: 03_Proxima_69
+  - first:
+      213: 14338317255808474
+    second: 03_Proxima_70
+  - first:
+      213: -77026210578534879
+    second: 03_Proxima_71
+  - first:
+      213: -6042116889068012281
+    second: 03_Proxima_72
+  - first:
+      213: 103716213642144232
+    second: 03_Proxima_73
+  - first:
+      213: 4478802008753356564
+    second: 03_Proxima_74
+  - first:
+      213: -9123062910726371389
+    second: 03_Proxima_75
+  - first:
+      213: -6606659429363115446
+    second: 03_Proxima_76
+  - first:
+      213: 5712724210509503832
+    second: 03_Proxima_77
+  - first:
+      213: -6329219863250361661
+    second: 03_Proxima_78
+  - first:
+      213: 2850630040616896975
+    second: 03_Proxima_79
+  - first:
+      213: -3194868630009508641
+    second: 03_Proxima_80
+  - first:
+      213: -7566205859070034307
+    second: 03_Proxima_81
+  - first:
+      213: 2974513271241868047
+    second: 03_Proxima_82
+  - first:
+      213: -2984834813762483364
+    second: 03_Proxima_83
+  - first:
+      213: 6171889315810478751
+    second: 03_Proxima_84
+  - first:
+      213: -423392218754180063
+    second: 03_Proxima_85
+  - first:
+      213: 2139208916398611302
+    second: 03_Proxima_86
+  - first:
+      213: -1655858091759365875
+    second: 03_Proxima_87
+  - first:
+      213: -4396384598351383262
+    second: 03_Proxima_88
+  - first:
+      213: 6900054119791066796
+    second: 03_Proxima_89
+  - first:
+      213: 1973308876177417796
+    second: 03_Proxima_90
+  - first:
+      213: -5328622214855464868
+    second: 03_Proxima_91
+  - first:
+      213: -5041325104986255851
+    second: 03_Proxima_92
+  - first:
+      213: -7668836399233972535
+    second: 03_Proxima_93
+  - first:
+      213: 1410122089864540749
+    second: 03_Proxima_94
+  - first:
+      213: 3056967445219161099
+    second: 03_Proxima_95
+  - first:
+      213: -3798598558527659823
+    second: 03_Proxima_96
+  - first:
+      213: 276765315151485585
+    second: 03_Proxima_97
+  - first:
+      213: 6057544226487216531
+    second: 03_Proxima_98
+  - first:
+      213: 3639805532513187237
+    second: 03_Proxima_99
+  - first:
+      213: -3129829523191333640
+    second: 03_Proxima_100
+  - first:
+      213: -1510935478757394151
+    second: 03_Proxima_101
+  - first:
+      213: 3328861617103145314
+    second: 03_Proxima_102
+  - first:
+      213: 8569064341272572043
+    second: 03_Proxima_103
+  - first:
+      213: 8312801234515969452
+    second: 03_Proxima_104
+  - first:
+      213: -880831543000509152
+    second: 03_Proxima_105
+  - first:
+      213: -6336314237561192961
+    second: 03_Proxima_106
+  - first:
+      213: -8847495400529342353
+    second: 03_Proxima_107
+  - first:
+      213: 5209432346050482647
+    second: 03_Proxima_108
+  - first:
+      213: 3316395360787710312
+    second: 03_Proxima_109
+  - first:
+      213: 5993213598603694752
+    second: 03_Proxima_110
+  - first:
+      213: -5836532416159773783
+    second: 03_Proxima_111
+  - first:
+      213: -7610389102940463002
+    second: 03_Proxima_112
+  - first:
+      213: -6628855162330314879
+    second: 03_Proxima_113
+  - first:
+      213: 1512341746786739960
+    second: 03_Proxima_114
+  - first:
+      213: -3720689916268788395
+    second: 03_Proxima_115
+  - first:
+      213: 5546777749912638501
+    second: 03_Proxima_116
+  - first:
+      213: -2094799190518492848
+    second: 03_Proxima_117
+  - first:
+      213: -5621812216171581214
+    second: 03_Proxima_118
+  - first:
+      213: -3980013744408888865
+    second: 03_Proxima_119
+  - first:
+      213: 4591431114075268184
+    second: 03_Proxima_120
+  - first:
+      213: 6109802763535063938
+    second: 03_Proxima_121
+  - first:
+      213: 3171633315558519780
+    second: 03_Proxima_122
+  - first:
+      213: 6984927551332451973
+    second: 03_Proxima_123
+  - first:
+      213: -1804958875183413454
+    second: 03_Proxima_124
+  - first:
+      213: 2888751425888656417
+    second: 03_Proxima_125
+  - first:
+      213: 3276389376594044833
+    second: 03_Proxima_126
+  - first:
+      213: -6430626959439263614
+    second: 03_Proxima_127
+  - first:
+      213: -4925517315611378484
+    second: 03_Proxima_128
+  - first:
+      213: 5797952771035051001
+    second: 03_Proxima_129
+  - first:
+      213: 4125875250415157568
+    second: 03_Proxima_130
+  - first:
+      213: 7215689692426495822
+    second: 03_Proxima_131
+  - first:
+      213: 8571368102091408379
+    second: 03_Proxima_132
+  - first:
+      213: -5368242929246848126
+    second: 03_Proxima_133
+  - first:
+      213: 1728284841964080439
+    second: 03_Proxima_134
+  - first:
+      213: 3720293759219849195
+    second: 03_Proxima_135
+  - first:
+      213: 6252560091871261845
+    second: 03_Proxima_136
+  - first:
+      213: -8245929821121530864
+    second: 03_Proxima_137
+  - first:
+      213: -1090579161152818405
+    second: 03_Proxima_138
+  - first:
+      213: 302655900463512796
+    second: 03_Proxima_139
+  - first:
+      213: 1815582582917230488
+    second: 03_Proxima_140
+  - first:
+      213: -8924452245775167239
+    second: 03_Proxima_141
+  - first:
+      213: -4593617962331856756
+    second: 03_Proxima_142
+  - first:
+      213: -5464623314571298236
+    second: 03_Proxima_143
+  - first:
+      213: -404260027379592326
+    second: 03_Proxima_144
+  - first:
+      213: -6575479375047026376
+    second: 03_Proxima_145
+  - first:
+      213: -5910108478955190387
+    second: 03_Proxima_146
+  - first:
+      213: -1944220036281244522
+    second: 03_Proxima_147
+  - first:
+      213: 5941954769224219994
+    second: 03_Proxima_148
+  - first:
+      213: 794640691458086057
+    second: 03_Proxima_149
+  - first:
+      213: -7258247872648578696
+    second: 03_Proxima_150
+  - first:
+      213: 4968184321190042779
+    second: 03_Proxima_151
+  - first:
+      213: 5494878822298604756
+    second: 03_Proxima_152
+  - first:
+      213: 2924768219623307739
+    second: 03_Proxima_153
+  - first:
+      213: -5435773964347909529
+    second: 03_Proxima_154
+  - first:
+      213: -9030159481036554550
+    second: 03_Proxima_155
+  - first:
+      213: 3083449826634315592
+    second: 03_Proxima_156
+  - first:
+      213: -9153029941915473363
+    second: 03_Proxima_157
+  - first:
+      213: 7217945313355489508
+    second: 03_Proxima_158
+  - first:
+      213: -2080280303652920382
+    second: 03_Proxima_159
+  - first:
+      213: -5669178559193965919
+    second: 03_Proxima_160
+  - first:
+      213: 5991096873387189548
+    second: 03_Proxima_161
+  - first:
+      213: 966628574895690498
+    second: 03_Proxima_162
+  - first:
+      213: 762184507475513655
+    second: 03_Proxima_163
+  - first:
+      213: -8901177270569907634
+    second: 03_Proxima_164
+  - first:
+      213: 5235900659037488518
+    second: 03_Proxima_165
+  - first:
+      213: 8570667343034746311
+    second: 03_Proxima_166
+  - first:
+      213: 6270431126855384133
+    second: 03_Proxima_167
+  - first:
+      213: -3474225134645941253
+    second: 03_Proxima_168
+  - first:
+      213: 6254359078559623796
+    second: 03_Proxima_169
+  - first:
+      213: 2195385187045563877
+    second: 03_Proxima_170
+  - first:
+      213: -6726452775855073930
+    second: 03_Proxima_171
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 50
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 03_Proxima_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 507
+        width: 209
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1c268b6930800ad0800000000000000
+      internalID: -2738047589335815141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_1
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 499
+        width: 807
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d17db39cbb3179ef0800000000000000
+      internalID: -101590769336592611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_2
+      rect:
+        serializedVersion: 2
+        x: 957
+        y: 375
+        width: 1158
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afafd77ca4eb0cf60800000000000000
+      internalID: 8052645362122226426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_3
+      rect:
+        serializedVersion: 2
+        x: 2054
+        y: 499
+        width: 807
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33160a25b96599ba0800000000000000
+      internalID: -6081734596680982221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_4
+      rect:
+        serializedVersion: 2
+        x: 2863
+        y: 507
+        width: 209
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac23105e85f65c140800000000000000
+      internalID: 4739316610467181258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_5
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 462
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 342958988619fc080800000000000000
+      internalID: -9164946838505811389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_6
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 457
+        width: 23
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c82db9cb584215570800000000000000
+      internalID: 8453578132364710540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_7
+      rect:
+        serializedVersion: 2
+        x: 2893
+        y: 440
+        width: 77
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8c70a2855b59fee0800000000000000
+      internalID: -1226849000659846003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_8
+      rect:
+        serializedVersion: 2
+        x: 2967
+        y: 462
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 602755652b1a5eda0800000000000000
+      internalID: -5916144748156587514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_9
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 356
+        width: 53
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d5ba5094ffb6ce30800000000000000
+      internalID: 4523513932855031254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_10
+      rect:
+        serializedVersion: 2
+        x: 363
+        y: 433
+        width: 21
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c78f85b5afb4b2ba0800000000000000
+      internalID: -6112708530578851716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_11
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 402
+        width: 51
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffadd5462235f39c0800000000000000
+      internalID: -3945343341375399169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_12
+      rect:
+        serializedVersion: 2
+        x: 743
+        y: 440
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ee80c7b5fe37f470800000000000000
+      internalID: 8428274452717932264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_13
+      rect:
+        serializedVersion: 2
+        x: 821
+        y: 421
+        width: 63
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20a00e2722fd49230800000000000000
+      internalID: 3644783337498741250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_14
+      rect:
+        serializedVersion: 2
+        x: 873
+        y: 440
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5c9da5f34e891230800000000000000
+      internalID: 3610072998849911903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_15
+      rect:
+        serializedVersion: 2
+        x: 1235
+        y: 438
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06247ed7fc4978bb0800000000000000
+      internalID: -4933811247869640096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_16
+      rect:
+        serializedVersion: 2
+        x: 1279
+        y: 438
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cae894f62a3642b0800000000000000
+      internalID: -5600725147601802560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_17
+      rect:
+        serializedVersion: 2
+        x: 1412
+        y: 435
+        width: 18
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bac64b5349035b90800000000000000
+      internalID: -7254444389864912205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_18
+      rect:
+        serializedVersion: 2
+        x: 1642
+        y: 435
+        width: 18
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac30309306f611070800000000000000
+      internalID: 8075358065916052426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_19
+      rect:
+        serializedVersion: 2
+        x: 1776
+        y: 438
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8d1267bc9c73a6e0800000000000000
+      internalID: -1827480011248886389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_20
+      rect:
+        serializedVersion: 2
+        x: 1827
+        y: 438
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c2c42ff8ceab3a80800000000000000
+      internalID: -8485996894552276287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_21
+      rect:
+        serializedVersion: 2
+        x: 2188
+        y: 421
+        width: 63
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f002ec8a46442a70800000000000000
+      internalID: 8801236857793937649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_22
+      rect:
+        serializedVersion: 2
+        x: 2193
+        y: 440
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 230a7906cbc27cc50800000000000000
+      internalID: 6685361359440814130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_23
+      rect:
+        serializedVersion: 2
+        x: 2322
+        y: 440
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c014391b2288831f0800000000000000
+      internalID: -1064951629283639028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_24
+      rect:
+        serializedVersion: 2
+        x: 2539
+        y: 402
+        width: 51
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 808406048bffeac20800000000000000
+      internalID: 3219791950435600392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_25
+      rect:
+        serializedVersion: 2
+        x: 2688
+        y: 433
+        width: 21
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96c9f802bb08b6290800000000000000
+      internalID: -7896075980470510487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_26
+      rect:
+        serializedVersion: 2
+        x: 1260
+        y: 423
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4bc6bfd949a26830800000000000000
+      internalID: 4062995948592614222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_27
+      rect:
+        serializedVersion: 2
+        x: 1265
+        y: 418
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f6cf807f0ba101d0800000000000000
+      internalID: -3386237362004572423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_28
+      rect:
+        serializedVersion: 2
+        x: 1326
+        y: 402
+        width: 10
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2081f540c913aae50800000000000000
+      internalID: 6821319131764037634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_29
+      rect:
+        serializedVersion: 2
+        x: 1426
+        y: 423
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6db91eba4a5a8b6b0800000000000000
+      internalID: -5280288436414997546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_30
+      rect:
+        serializedVersion: 2
+        x: 1640
+        y: 423
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66f2ec48a76b9e5e0800000000000000
+      internalID: -1879770732120101018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_31
+      rect:
+        serializedVersion: 2
+        x: 1736
+        y: 402
+        width: 10
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce8a7d687a19958e0800000000000000
+      internalID: -1704170835275175700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_32
+      rect:
+        serializedVersion: 2
+        x: 1798
+        y: 418
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a41468ed4059bbb80800000000000000
+      internalID: -8377938833646927542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_33
+      rect:
+        serializedVersion: 2
+        x: 1805
+        y: 423
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea6e4c5dd8bfdf7f0800000000000000
+      internalID: -577028590638143826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_34
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 365
+        width: 5
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f49f7c753c622780800000000000000
+      internalID: -8709279752403315470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_35
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 363
+        width: 54
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc944dff2eb7ae4e0800000000000000
+      internalID: -1951611273626760757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_36
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 402
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f074765e4d9a7570800000000000000
+      internalID: 8465251409379750137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_37
+      rect:
+        serializedVersion: 2
+        x: 907
+        y: 395
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0282cf5423dcdc410800000000000000
+      internalID: 1499079866790455328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_38
+      rect:
+        serializedVersion: 2
+        x: 1170
+        y: 406
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c573ed98f243295d0800000000000000
+      internalID: -3057323818249996452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_39
+      rect:
+        serializedVersion: 2
+        x: 1306
+        y: 397
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d86ce7d4de57ea440800000000000000
+      internalID: 4949022702594606733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_40
+      rect:
+        serializedVersion: 2
+        x: 1753
+        y: 397
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d55b227942ed9cf00800000000000000
+      internalID: 1137684629623584093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_41
+      rect:
+        serializedVersion: 2
+        x: 1893
+        y: 406
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07ef51eeff2864010800000000000000
+      internalID: 1172768788699283056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_42
+      rect:
+        serializedVersion: 2
+        x: 2144
+        y: 395
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c1e74322852b59c0800000000000000
+      internalID: -3937512208337477175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_43
+      rect:
+        serializedVersion: 2
+        x: 2629
+        y: 402
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3985974aabc6d5730800000000000000
+      internalID: 3989464393799260307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_44
+      rect:
+        serializedVersion: 2
+        x: 2989
+        y: 363
+        width: 54
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 938863181830a19f0800000000000000
+      internalID: -497080954117519303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_45
+      rect:
+        serializedVersion: 2
+        x: 3067
+        y: 365
+        width: 5
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dcf8a721ff855d20800000000000000
+      internalID: 3266675370642439381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_46
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 375
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fd21e1e88206e3e0800000000000000
+      internalID: -2024928195528020492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_47
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 383
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c7260b07deb5f7c0800000000000000
+      internalID: -4038111660055582776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_48
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 358
+        width: 44
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 723cbab4f91ee83d0800000000000000
+      internalID: -3202374210728246489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_49
+      rect:
+        serializedVersion: 2
+        x: 797
+        y: 364
+        width: 29
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0107ff4c27dc66d10800000000000000
+      internalID: 2118606567539437584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_50
+      rect:
+        serializedVersion: 2
+        x: 1309
+        y: 343
+        width: 71
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3892f63974926e60800000000000000
+      internalID: 7954083140223539259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_51
+      rect:
+        serializedVersion: 2
+        x: 1417
+        y: 363
+        width: 62
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14e19e95fcd5d5e20800000000000000
+      internalID: 3340929643726839361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_52
+      rect:
+        serializedVersion: 2
+        x: 1593
+        y: 363
+        width: 62
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ead7b8d1f22a95f0800000000000000
+      internalID: -749247965885375771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_53
+      rect:
+        serializedVersion: 2
+        x: 1692
+        y: 343
+        width: 71
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bce304b40fccbea00800000000000000
+      internalID: 786947892333002443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_54
+      rect:
+        serializedVersion: 2
+        x: 2246
+        y: 364
+        width: 29
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 371b8b0d3dd2b9b20800000000000000
+      internalID: 3142155552784167283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_55
+      rect:
+        serializedVersion: 2
+        x: 2468
+        y: 358
+        width: 44
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a68d9fea20b55f1e0800000000000000
+      internalID: -2164723978797983638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_56
+      rect:
+        serializedVersion: 2
+        x: 2770
+        y: 383
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3789d5a8108a5f7c0800000000000000
+      internalID: -4038136766297958285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_57
+      rect:
+        serializedVersion: 2
+        x: 2873
+        y: 356
+        width: 19
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa50ce7c11e862480800000000000000
+      internalID: -8924289404568336977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_58
+      rect:
+        serializedVersion: 2
+        x: 2920
+        y: 360
+        width: 37
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c17a66dc459d3b10800000000000000
+      internalID: 1962889169850757573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_59
+      rect:
+        serializedVersion: 2
+        x: 2972
+        y: 375
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 793a58c0f19b65090800000000000000
+      internalID: -8046040141245602921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_60
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 370
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22b3dbf607cd95b00800000000000000
+      internalID: 817927182813575970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_61
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 357
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad0f106081b874f40800000000000000
+      internalID: 5712687587639029978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_62
+      rect:
+        serializedVersion: 2
+        x: 718
+        y: 341
+        width: 25
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86d186f21d51a81c0800000000000000
+      internalID: -4500760889415688856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_63
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 373
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2a6e821d329a3300800000000000000
+      internalID: 232659121764985388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_64
+      rect:
+        serializedVersion: 2
+        x: 1414
+        y: 370
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47160dea9a50b6ec0800000000000000
+      internalID: -3572755653047852684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_65
+      rect:
+        serializedVersion: 2
+        x: 1649
+        y: 370
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 389528256a677b6e0800000000000000
+      internalID: -1821857067527153277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_66
+      rect:
+        serializedVersion: 2
+        x: 2191
+        y: 373
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ff88f356d68c4410800000000000000
+      internalID: 1462692234078490615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_67
+      rect:
+        serializedVersion: 2
+        x: 2329
+        y: 341
+        width: 25
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e56c54f013c5c7880800000000000000
+      internalID: -8611907021659847074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_68
+      rect:
+        serializedVersion: 2
+        x: 2956
+        y: 357
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52e5517614d0f0020800000000000000
+      internalID: 2310079708417842725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_69
+      rect:
+        serializedVersion: 2
+        x: 2961
+        y: 370
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7278e4df8e6069f0800000000000000
+      internalID: -477259996469890438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_70
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 340
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad595b2af90f23000800000000000000
+      internalID: 14338317255808474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_71
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 324
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12e6210d1195eeef0800000000000000
+      internalID: -77026210578534879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_72
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 360
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70d76bfa3b6162ca0800000000000000
+      internalID: -6042116889068012281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_73
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 348
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e9a697c859707100800000000000000
+      internalID: 103716213642144232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_74
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 321
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41fbc0f72b6e72e30800000000000000
+      internalID: 4478802008753356564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_75
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 358
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c70d966e9e546180800000000000000
+      internalID: -9123062910726371389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_76
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 321
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4a93d8a04e6054a0800000000000000
+      internalID: -6606659429363115446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_77
+      rect:
+        serializedVersion: 2
+        x: 363
+        y: 324
+        width: 67
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85d5133f66ca74f40800000000000000
+      internalID: 5712724210509503832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_78
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 314
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c2ad9961181a28a0800000000000000
+      internalID: -6329219863250361661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_79
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 319
+        width: 10
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc9070d2be87f8720800000000000000
+      internalID: 2850630040616896975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_80
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 314
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdc8e3c78eb89a3d0800000000000000
+      internalID: -3194868630009508641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_81
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 341
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7eb6a0dbdf6ff690800000000000000
+      internalID: -7566205859070034307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_82
+      rect:
+        serializedVersion: 2
+        x: 565
+        y: 351
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f038e008f08974920800000000000000
+      internalID: 2974513271241868047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_83
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 346
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5bc77c1d8cb396d0800000000000000
+      internalID: -2984834813762483364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_84
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 329
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9a89e5f1a4f6a550800000000000000
+      internalID: 6171889315810478751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_85
+      rect:
+        serializedVersion: 2
+        x: 748
+        y: 324
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12c1e70350fcf1af0800000000000000
+      internalID: -423392218754180063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_86
+      rect:
+        serializedVersion: 2
+        x: 763
+        y: 338
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66b994aec2fffad10800000000000000
+      internalID: 2139208916398611302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_87
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 316
+        width: 30
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d011a32b6d53509e0800000000000000
+      internalID: -1655858091759365875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_88
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 292
+        width: 31
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22574473087ecf2c0800000000000000
+      internalID: -4396384598351383262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_89
+      rect:
+        serializedVersion: 2
+        x: 921
+        y: 311
+        width: 53
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caefd15f9aae1cf50800000000000000
+      internalID: 6900054119791066796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_90
+      rect:
+        serializedVersion: 2
+        x: 972
+        y: 336
+        width: 46
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4462ea4c7f9926b10800000000000000
+      internalID: 1973308876177417796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_91
+      rect:
+        serializedVersion: 2
+        x: 1021
+        y: 333
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c58e84de35eec06b0800000000000000
+      internalID: -5328622214855464868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_92
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 341
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51e0900f68d990ab0800000000000000
+      internalID: -5041325104986255851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_93
+      rect:
+        serializedVersion: 2
+        x: 1058
+        y: 304
+        width: 19
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c6c2171de1d29590800000000000000
+      internalID: -7668836399233972535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_94
+      rect:
+        serializedVersion: 2
+        x: 1102
+        y: 324
+        width: 43
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d42be40d192c19310800000000000000
+      internalID: 1410122089864540749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_95
+      rect:
+        serializedVersion: 2
+        x: 1186
+        y: 333
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b04b836e1b78c6a20800000000000000
+      internalID: 3056967445219161099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_96
+      rect:
+        serializedVersion: 2
+        x: 1292
+        y: 324
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d0e5a2acbaa84bc0800000000000000
+      internalID: -3798598558527659823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_97
+      rect:
+        serializedVersion: 2
+        x: 1306
+        y: 315
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19ad0c7769447d300800000000000000
+      internalID: 276765315151485585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_98
+      rect:
+        serializedVersion: 2
+        x: 1484
+        y: 340
+        width: 15
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3992df63168b01450800000000000000
+      internalID: 6057544226487216531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_99
+      rect:
+        serializedVersion: 2
+        x: 1486
+        y: 336
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a533f8e8df238230800000000000000
+      internalID: 3639805532513187237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_100
+      rect:
+        serializedVersion: 2
+        x: 1573
+        y: 340
+        width: 15
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fc76a691ac9094d0800000000000000
+      internalID: -3129829523191333640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_101
+      rect:
+        serializedVersion: 2
+        x: 1573
+        y: 336
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9197126ff24180be0800000000000000
+      internalID: -1510935478757394151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_102
+      rect:
+        serializedVersion: 2
+        x: 1751
+        y: 315
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2698dd1f00e723e20800000000000000
+      internalID: 3328861617103145314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_103
+      rect:
+        serializedVersion: 2
+        x: 1768
+        y: 324
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b80b4071e9e6be670800000000000000
+      internalID: 8569064341272572043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_104
+      rect:
+        serializedVersion: 2
+        x: 1869
+        y: 333
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca5c0cffda00d5370800000000000000
+      internalID: 8312801234515969452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_105
+      rect:
+        serializedVersion: 2
+        x: 1927
+        y: 324
+        width: 43
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 025de74e068a6c3f0800000000000000
+      internalID: -880831543000509152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_106
+      rect:
+        serializedVersion: 2
+        x: 1995
+        y: 304
+        width: 19
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffd3aeca5c3e018a0800000000000000
+      internalID: -6336314237561192961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_107
+      rect:
+        serializedVersion: 2
+        x: 2012
+        y: 341
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f60db8b2fc1673580800000000000000
+      internalID: -8847495400529342353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_108
+      rect:
+        serializedVersion: 2
+        x: 2044
+        y: 333
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d1d4c33e1f9b4840800000000000000
+      internalID: 5209432346050482647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_109
+      rect:
+        serializedVersion: 2
+        x: 2054
+        y: 336
+        width: 46
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86141867204360e20800000000000000
+      internalID: 3316395360787710312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_110
+      rect:
+        serializedVersion: 2
+        x: 2098
+        y: 311
+        width: 53
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a250d7b30c2c2350800000000000000
+      internalID: 5993213598603694752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_111
+      rect:
+        serializedVersion: 2
+        x: 2207
+        y: 292
+        width: 31
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ab8eb6d0b8700fa0800000000000000
+      internalID: -5836532416159773783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_112
+      rect:
+        serializedVersion: 2
+        x: 2248
+        y: 316
+        width: 30
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 660eab4be67726690800000000000000
+      internalID: -7610389102940463002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_113
+      rect:
+        serializedVersion: 2
+        x: 2288
+        y: 338
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18789cdd9539104a0800000000000000
+      internalID: -6628855162330314879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_114
+      rect:
+        serializedVersion: 2
+        x: 2312
+        y: 324
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f6a7345ecaecf410800000000000000
+      internalID: 1512341746786739960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_115
+      rect:
+        serializedVersion: 2
+        x: 2332
+        y: 329
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 555cb65fb347d5cc0800000000000000
+      internalID: -3720689916268788395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_116
+      rect:
+        serializedVersion: 2
+        x: 2390
+        y: 346
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5245597b9fc1afc40800000000000000
+      internalID: 5546777749912638501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_117
+      rect:
+        serializedVersion: 2
+        x: 2497
+        y: 351
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0519e552c37cde2e0800000000000000
+      internalID: -2094799190518492848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_118
+      rect:
+        serializedVersion: 2
+        x: 2553
+        y: 314
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e03425339f4bf1b0800000000000000
+      internalID: -5621812216171581214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_119
+      rect:
+        serializedVersion: 2
+        x: 2573
+        y: 341
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd9f553269624c8c0800000000000000
+      internalID: -3980013744408888865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_120
+      rect:
+        serializedVersion: 2
+        x: 2600
+        y: 319
+        width: 10
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 854e125954a08bf30800000000000000
+      internalID: 4591431114075268184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_121
+      rect:
+        serializedVersion: 2
+        x: 2615
+        y: 314
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28b15380e316ac450800000000000000
+      internalID: 6109802763535063938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_122
+      rect:
+        serializedVersion: 2
+        x: 2642
+        y: 324
+        width: 67
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e3f8ab42b7e30c20800000000000000
+      internalID: 3171633315558519780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_123
+      rect:
+        serializedVersion: 2
+        x: 2728
+        y: 321
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5868207a9927fe060800000000000000
+      internalID: 6984927551332451973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_124
+      rect:
+        serializedVersion: 2
+        x: 2758
+        y: 358
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2370182577f73f6e0800000000000000
+      internalID: -1804958875183413454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_125
+      rect:
+        serializedVersion: 2
+        x: 2760
+        y: 321
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12c1f78dd18e61820800000000000000
+      internalID: 2888751425888656417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_126
+      rect:
+        serializedVersion: 2
+        x: 2770
+        y: 348
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a760c967c2187d20800000000000000
+      internalID: 3276389376594044833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_127
+      rect:
+        serializedVersion: 2
+        x: 2997
+        y: 324
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 288829fe9d2d1c6a0800000000000000
+      internalID: -6430626959439263614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_128
+      rect:
+        serializedVersion: 2
+        x: 3009
+        y: 340
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cccb2f3191c05abb0800000000000000
+      internalID: -4925517315611378484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_129
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 324
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f3390e8357767050800000000000000
+      internalID: 5797952771035051001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_130
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 311
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04142903ead024930800000000000000
+      internalID: 4125875250415157568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_131
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 322
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e47678e7b87432460800000000000000
+      internalID: 7215689692426495822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_132
+      rect:
+        serializedVersion: 2
+        x: 870
+        y: 321
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf3c54430ed93f670800000000000000
+      internalID: 8571368102091408379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_133
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 316
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28b3d3e7f7b2085b0800000000000000
+      internalID: -5368242929246848126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_134
+      rect:
+        serializedVersion: 2
+        x: 1004
+        y: 316
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73d06fb28e91cf710800000000000000
+      internalID: 1728284841964080439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_135
+      rect:
+        serializedVersion: 2
+        x: 1033
+        y: 316
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be7d66a867321a330800000000000000
+      internalID: 3720293759219849195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_136
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 322
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59435cca64e85c650800000000000000
+      internalID: 6252560091871261845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_137
+      rect:
+        serializedVersion: 2
+        x: 1181
+        y: 301
+        width: 25
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01430493482909d80800000000000000
+      internalID: -8245929821121530864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_138
+      rect:
+        serializedVersion: 2
+        x: 1866
+        y: 301
+        width: 25
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b13fa04f70c7dd0f0800000000000000
+      internalID: -1090579161152818405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_139
+      rect:
+        serializedVersion: 2
+        x: 1983
+        y: 322
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdcbd4c10ff333400800000000000000
+      internalID: 302655900463512796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_140
+      rect:
+        serializedVersion: 2
+        x: 2024
+        y: 316
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89fea236dbe323910800000000000000
+      internalID: 1815582582917230488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_141
+      rect:
+        serializedVersion: 2
+        x: 2056
+        y: 316
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f052ab57f9f52480800000000000000
+      internalID: -8924452245775167239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_142
+      rect:
+        serializedVersion: 2
+        x: 2154
+        y: 316
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c802b512dc03040c0800000000000000
+      internalID: -4593617962331856756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_143
+      rect:
+        serializedVersion: 2
+        x: 2193
+        y: 321
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44af8a75c02c924b0800000000000000
+      internalID: -5464623314571298236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_144
+      rect:
+        serializedVersion: 2
+        x: 2202
+        y: 322
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a73562f95a7c36af0800000000000000
+      internalID: -404260027379592326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_145
+      rect:
+        serializedVersion: 2
+        x: 2283
+        y: 311
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8391a66c8543fb4a0800000000000000
+      internalID: -6575479375047026376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_146
+      rect:
+        serializedVersion: 2
+        x: 2654
+        y: 324
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d870ad7c6a31bfda0800000000000000
+      internalID: -5910108478955190387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_147
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 297
+        width: 38
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 694624c8d2eb405e0800000000000000
+      internalID: -1944220036281244522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_148
+      rect:
+        serializedVersion: 2
+        x: 1250
+        y: 297
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5d3c0b7160167250800000000000000
+      internalID: 5941954769224219994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_149
+      rect:
+        serializedVersion: 2
+        x: 1377
+        y: 294
+        width: 24
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a41e6aaf71270b00800000000000000
+      internalID: 794640691458086057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_150
+      rect:
+        serializedVersion: 2
+        x: 1392
+        y: 311
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 879fb030406854b90800000000000000
+      internalID: -7258247872648578696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_151
+      rect:
+        serializedVersion: 2
+        x: 1671
+        y: 311
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9c923b415982f440800000000000000
+      internalID: 4968184321190042779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_152
+      rect:
+        serializedVersion: 2
+        x: 1671
+        y: 294
+        width: 24
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d4dceefc2bb14c40800000000000000
+      internalID: 5494878822298604756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_153
+      rect:
+        serializedVersion: 2
+        x: 1812
+        y: 297
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd9bffc133dd69820800000000000000
+      internalID: 2924768219623307739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_154
+      rect:
+        serializedVersion: 2
+        x: 2681
+        y: 297
+        width: 38
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76ad9bf11604094b0800000000000000
+      internalID: -5435773964347909529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_155
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 3072
+        height: 299
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aceb0bbbbcd6ea280800000000000000
+      internalID: -9030159481036554550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_156
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 294
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 847374fc74d9aca20800000000000000
+      internalID: 3083449826634315592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_157
+      rect:
+        serializedVersion: 2
+        x: 890
+        y: 292
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2a2d9d33c7e9f080800000000000000
+      internalID: -9153029941915473363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_158
+      rect:
+        serializedVersion: 2
+        x: 897
+        y: 282
+        width: 31
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e0efba250b4b2460800000000000000
+      internalID: 7217945313355489508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_159
+      rect:
+        serializedVersion: 2
+        x: 1031
+        y: 223
+        width: 39
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c3a68be51c5123e0800000000000000
+      internalID: -2080280303652920382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_160
+      rect:
+        serializedVersion: 2
+        x: 1255
+        y: 289
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1aa9bf213280351b0800000000000000
+      internalID: -5669178559193965919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_161
+      rect:
+        serializedVersion: 2
+        x: 1810
+        y: 289
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2562393dd6a42350800000000000000
+      internalID: 5991096873387189548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_162
+      rect:
+        serializedVersion: 2
+        x: 2002
+        y: 223
+        width: 39
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 203566441972a6d00800000000000000
+      internalID: 966628574895690498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_163
+      rect:
+        serializedVersion: 2
+        x: 2144
+        y: 282
+        width: 31
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 731526575c2d39a00800000000000000
+      internalID: 762184507475513655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_164
+      rect:
+        serializedVersion: 2
+        x: 2174
+        y: 292
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4a46e0de6aa87480800000000000000
+      internalID: -8901177270569907634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_165
+      rect:
+        serializedVersion: 2
+        x: 2733
+        y: 294
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 685c92d88e7a9a840800000000000000
+      internalID: 5235900659037488518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_166
+      rect:
+        serializedVersion: 2
+        x: 846
+        y: 277
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c580a50a8021f670800000000000000
+      internalID: 8570667343034746311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_167
+      rect:
+        serializedVersion: 2
+        x: 1070
+        y: 283
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54c74c043eb050750800000000000000
+      internalID: 6270431126855384133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_168
+      rect:
+        serializedVersion: 2
+        x: 1297
+        y: 274
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfbe1b3b5a219cfc0800000000000000
+      internalID: -3474225134645941253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_169
+      rect:
+        serializedVersion: 2
+        x: 1763
+        y: 274
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47a2947e172fbc650800000000000000
+      internalID: 6254359078559623796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_170
+      rect:
+        serializedVersion: 2
+        x: 1995
+        y: 283
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ed510b2233977e10800000000000000
+      internalID: 2195385187045563877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Proxima_171
+      rect:
+        serializedVersion: 2
+        x: 2219
+        y: 277
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 675d7b0b6d6d6a2a0800000000000000
+      internalID: -6726452775855073930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      03_Proxima_0: -2738047589335815141
+      03_Proxima_1: -101590769336592611
+      03_Proxima_10: -6112708530578851716
+      03_Proxima_100: -3129829523191333640
+      03_Proxima_101: -1510935478757394151
+      03_Proxima_102: 3328861617103145314
+      03_Proxima_103: 8569064341272572043
+      03_Proxima_104: 8312801234515969452
+      03_Proxima_105: -880831543000509152
+      03_Proxima_106: -6336314237561192961
+      03_Proxima_107: -8847495400529342353
+      03_Proxima_108: 5209432346050482647
+      03_Proxima_109: 3316395360787710312
+      03_Proxima_11: -3945343341375399169
+      03_Proxima_110: 5993213598603694752
+      03_Proxima_111: -5836532416159773783
+      03_Proxima_112: -7610389102940463002
+      03_Proxima_113: -6628855162330314879
+      03_Proxima_114: 1512341746786739960
+      03_Proxima_115: -3720689916268788395
+      03_Proxima_116: 5546777749912638501
+      03_Proxima_117: -2094799190518492848
+      03_Proxima_118: -5621812216171581214
+      03_Proxima_119: -3980013744408888865
+      03_Proxima_12: 8428274452717932264
+      03_Proxima_120: 4591431114075268184
+      03_Proxima_121: 6109802763535063938
+      03_Proxima_122: 3171633315558519780
+      03_Proxima_123: 6984927551332451973
+      03_Proxima_124: -1804958875183413454
+      03_Proxima_125: 2888751425888656417
+      03_Proxima_126: 3276389376594044833
+      03_Proxima_127: -6430626959439263614
+      03_Proxima_128: -4925517315611378484
+      03_Proxima_129: 5797952771035051001
+      03_Proxima_13: 3644783337498741250
+      03_Proxima_130: 4125875250415157568
+      03_Proxima_131: 7215689692426495822
+      03_Proxima_132: 8571368102091408379
+      03_Proxima_133: -5368242929246848126
+      03_Proxima_134: 1728284841964080439
+      03_Proxima_135: 3720293759219849195
+      03_Proxima_136: 6252560091871261845
+      03_Proxima_137: -8245929821121530864
+      03_Proxima_138: -1090579161152818405
+      03_Proxima_139: 302655900463512796
+      03_Proxima_14: 3610072998849911903
+      03_Proxima_140: 1815582582917230488
+      03_Proxima_141: -8924452245775167239
+      03_Proxima_142: -4593617962331856756
+      03_Proxima_143: -5464623314571298236
+      03_Proxima_144: -404260027379592326
+      03_Proxima_145: -6575479375047026376
+      03_Proxima_146: -5910108478955190387
+      03_Proxima_147: -1944220036281244522
+      03_Proxima_148: 5941954769224219994
+      03_Proxima_149: 794640691458086057
+      03_Proxima_15: -4933811247869640096
+      03_Proxima_150: -7258247872648578696
+      03_Proxima_151: 4968184321190042779
+      03_Proxima_152: 5494878822298604756
+      03_Proxima_153: 2924768219623307739
+      03_Proxima_154: -5435773964347909529
+      03_Proxima_155: -9030159481036554550
+      03_Proxima_156: 3083449826634315592
+      03_Proxima_157: -9153029941915473363
+      03_Proxima_158: 7217945313355489508
+      03_Proxima_159: -2080280303652920382
+      03_Proxima_16: -5600725147601802560
+      03_Proxima_160: -5669178559193965919
+      03_Proxima_161: 5991096873387189548
+      03_Proxima_162: 966628574895690498
+      03_Proxima_163: 762184507475513655
+      03_Proxima_164: -8901177270569907634
+      03_Proxima_165: 5235900659037488518
+      03_Proxima_166: 8570667343034746311
+      03_Proxima_167: 6270431126855384133
+      03_Proxima_168: -3474225134645941253
+      03_Proxima_169: 6254359078559623796
+      03_Proxima_17: -7254444389864912205
+      03_Proxima_170: 2195385187045563877
+      03_Proxima_171: -6726452775855073930
+      03_Proxima_18: 8075358065916052426
+      03_Proxima_19: -1827480011248886389
+      03_Proxima_2: 8052645362122226426
+      03_Proxima_20: -8485996894552276287
+      03_Proxima_21: 8801236857793937649
+      03_Proxima_22: 6685361359440814130
+      03_Proxima_23: -1064951629283639028
+      03_Proxima_24: 3219791950435600392
+      03_Proxima_25: -7896075980470510487
+      03_Proxima_26: 4062995948592614222
+      03_Proxima_27: -3386237362004572423
+      03_Proxima_28: 6821319131764037634
+      03_Proxima_29: -5280288436414997546
+      03_Proxima_3: -6081734596680982221
+      03_Proxima_30: -1879770732120101018
+      03_Proxima_31: -1704170835275175700
+      03_Proxima_32: -8377938833646927542
+      03_Proxima_33: -577028590638143826
+      03_Proxima_34: -8709279752403315470
+      03_Proxima_35: -1951611273626760757
+      03_Proxima_36: 8465251409379750137
+      03_Proxima_37: 1499079866790455328
+      03_Proxima_38: -3057323818249996452
+      03_Proxima_39: 4949022702594606733
+      03_Proxima_4: 4739316610467181258
+      03_Proxima_40: 1137684629623584093
+      03_Proxima_41: 1172768788699283056
+      03_Proxima_42: -3937512208337477175
+      03_Proxima_43: 3989464393799260307
+      03_Proxima_44: -497080954117519303
+      03_Proxima_45: 3266675370642439381
+      03_Proxima_46: -2024928195528020492
+      03_Proxima_47: -4038111660055582776
+      03_Proxima_48: -3202374210728246489
+      03_Proxima_49: 2118606567539437584
+      03_Proxima_5: -9164946838505811389
+      03_Proxima_50: 7954083140223539259
+      03_Proxima_51: 3340929643726839361
+      03_Proxima_52: -749247965885375771
+      03_Proxima_53: 786947892333002443
+      03_Proxima_54: 3142155552784167283
+      03_Proxima_55: -2164723978797983638
+      03_Proxima_56: -4038136766297958285
+      03_Proxima_57: -8924289404568336977
+      03_Proxima_58: 1962889169850757573
+      03_Proxima_59: -8046040141245602921
+      03_Proxima_6: 8453578132364710540
+      03_Proxima_60: 817927182813575970
+      03_Proxima_61: 5712687587639029978
+      03_Proxima_62: -4500760889415688856
+      03_Proxima_63: 232659121764985388
+      03_Proxima_64: -3572755653047852684
+      03_Proxima_65: -1821857067527153277
+      03_Proxima_66: 1462692234078490615
+      03_Proxima_67: -8611907021659847074
+      03_Proxima_68: 2310079708417842725
+      03_Proxima_69: -477259996469890438
+      03_Proxima_7: -1226849000659846003
+      03_Proxima_70: 14338317255808474
+      03_Proxima_71: -77026210578534879
+      03_Proxima_72: -6042116889068012281
+      03_Proxima_73: 103716213642144232
+      03_Proxima_74: 4478802008753356564
+      03_Proxima_75: -9123062910726371389
+      03_Proxima_76: -6606659429363115446
+      03_Proxima_77: 5712724210509503832
+      03_Proxima_78: -6329219863250361661
+      03_Proxima_79: 2850630040616896975
+      03_Proxima_8: -5916144748156587514
+      03_Proxima_80: -3194868630009508641
+      03_Proxima_81: -7566205859070034307
+      03_Proxima_82: 2974513271241868047
+      03_Proxima_83: -2984834813762483364
+      03_Proxima_84: 6171889315810478751
+      03_Proxima_85: -423392218754180063
+      03_Proxima_86: 2139208916398611302
+      03_Proxima_87: -1655858091759365875
+      03_Proxima_88: -4396384598351383262
+      03_Proxima_89: 6900054119791066796
+      03_Proxima_9: 4523513932855031254
+      03_Proxima_90: 1973308876177417796
+      03_Proxima_91: -5328622214855464868
+      03_Proxima_92: -5041325104986255851
+      03_Proxima_93: -7668836399233972535
+      03_Proxima_94: 1410122089864540749
+      03_Proxima_95: 3056967445219161099
+      03_Proxima_96: -3798598558527659823
+      03_Proxima_97: 276765315151485585
+      03_Proxima_98: 6057544226487216531
+      03_Proxima_99: 3639805532513187237
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

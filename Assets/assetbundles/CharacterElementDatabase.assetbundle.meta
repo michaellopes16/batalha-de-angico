@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: d5b5acb96e8cc40a58c864bd2f053145
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 8
+  packageName: Character Customization
+  packageVersion: 1.01
+  assetPath: Assets/assetbundles/CharacterElementDatabase.assetbundle
+  uploadId: 24420

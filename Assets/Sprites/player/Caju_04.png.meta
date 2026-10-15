@@ -1,0 +1,1194 @@
+fileFormatVersion: 2
+guid: 171432c48e7dc3e40904ce679e661882
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1526639817185227308
+    second: Caju_04_0
+  - first:
+      213: 3114655140559917758
+    second: Caju_04_1
+  - first:
+      213: 8142889758453633455
+    second: Caju_04_2
+  - first:
+      213: -8409707671264036675
+    second: Caju_04_3
+  - first:
+      213: 3465292214452505132
+    second: Caju_04_4
+  - first:
+      213: -7169326871677006133
+    second: Caju_04_5
+  - first:
+      213: -1119416550415651069
+    second: Caju_04_6
+  - first:
+      213: 1674132597577185857
+    second: Caju_04_7
+  - first:
+      213: 1887831306524745526
+    second: Caju_04_8
+  - first:
+      213: -4520630979786923736
+    second: Caju_04_9
+  - first:
+      213: 21492791079597305
+    second: Caju_04_10
+  - first:
+      213: -8932947714737970092
+    second: Caju_04_11
+  - first:
+      213: -178637724347492655
+    second: Caju_04_12
+  - first:
+      213: 8415543305990757698
+    second: Caju_04_13
+  - first:
+      213: -3507607270386789614
+    second: Caju_04_14
+  - first:
+      213: -8026256963435022118
+    second: Caju_04_15
+  - first:
+      213: 19897444995467430
+    second: Caju_04_16
+  - first:
+      213: -2349344912823958495
+    second: Caju_04_17
+  - first:
+      213: 2217982065439510859
+    second: Caju_04_18
+  - first:
+      213: 1147134484808242167
+    second: Caju_04_19
+  - first:
+      213: -3611680446253311217
+    second: Caju_04_20
+  - first:
+      213: 3622260484495747411
+    second: Caju_04_21
+  - first:
+      213: 4554968649261967418
+    second: Caju_04_22
+  - first:
+      213: -1736613269363997245
+    second: Caju_04_23
+  - first:
+      213: -1595208420174170221
+    second: Caju_04_24
+  - first:
+      213: -387933795532066002
+    second: Caju_04_25
+  - first:
+      213: -3478862830435895681
+    second: Caju_04_26
+  - first:
+      213: 918516970260938149
+    second: Caju_04_27
+  - first:
+      213: 7955305906219264697
+    second: Caju_04_28
+  - first:
+      213: -8004699238506970384
+    second: Caju_04_29
+  - first:
+      213: -2977540625282579876
+    second: Caju_04_30
+  - first:
+      213: 5655597206616676883
+    second: Caju_04_31
+  - first:
+      213: 5756951210667931490
+    second: Caju_04_32
+  - first:
+      213: -9215881908024259136
+    second: Caju_04_33
+  - first:
+      213: -8479690245926483134
+    second: Caju_04_34
+  - first:
+      213: 1645500193401716137
+    second: Caju_04_35
+  - first:
+      213: 9075379470239590691
+    second: Caju_04_36
+  - first:
+      213: 7576062037983967778
+    second: Caju_04_37
+  - first:
+      213: -5793191111277836131
+    second: Caju_04_38
+  - first:
+      213: 8880326822771228747
+    second: Caju_04_39
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Caju_04_0
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 589
+        width: 277
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dd05bcbc2940dae0800000000000000
+      internalID: -1526639817185227308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caju_04_1
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 592
+        width: 222
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb21be2295a793b20800000000000000
+      internalID: 3114655140559917758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caju_04_2
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 0
+        width: 1303
+        height: 704
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa19bc9a71b510170800000000000000
+      internalID: 8142889758453633455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caju_04_3
+      rect:
+        serializedVersion: 2
+        x: 742
+        y: 632
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db8fd65fd67ba4b80800000000000000
+      internalID: -8409707671264036675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caju_04_4
+      rect:
+        serializedVersion: 2
+        x: 765
+        y: 634
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2a4e5db8e0371030800000000000000
+      internalID: 3465292214452505132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caju_04_5
+      rect:
+        serializedVersion: 2
+        x: 1824
+        y: 642
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bce8707e13f618c90800000000000000
+      internalID: -7169326871677006133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caju_04_6
+      rect:
+        serializedVersion: 2
+        x: 1856
+        y: 29
+        width: 304
+        height: 651
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30f28cc04980770f0800000000000000
+      internalID: -1119416550415651069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caju_04_7
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 162
+        width: 314
+        height: 395
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14a7d714ab6bb3710800000000000000
+      internalID: 1674132597577185857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caju_04_8
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 162
+        width: 394
+        height: 353
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63fd445329ce23a10800000000000000
+      internalID: 1887831306524745526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caju_04_9
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 95
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 821ac21431e7341c0800000000000000
+      internalID: -4520630979786923736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caju_04_10
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 87
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f4f781649b5c4000800000000000000
+      internalID: 21492791079597305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caju_04_11
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 98
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 454e7e9d16bc70480800000000000000
+      internalID: -8932947714737970092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caju_04_12
+      rect:
+        serializedVersion: 2
+        x: 1520
+        y: 87
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d698c8afe9558df0800000000000000
+      internalID: -178637724347492655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caju_04_13
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 17
+        width: 78
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24dde71ac040ac470800000000000000
+      internalID: 8415543305990757698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caju_04_14
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 21
+        width: 55
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 213940d85c9725fc0800000000000000
+      internalID: -3507607270386789614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caju_04_15
+      rect:
+        serializedVersion: 2
+        x: 949
+        y: 66
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad8337211d10d9090800000000000000
+      internalID: -8026256963435022118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caju_04_16
+      rect:
+        serializedVersion: 2
+        x: 954
+        y: 65
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a884ecee90b64000800000000000000
+      internalID: 19897444995467430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caju_04_17
+      rect:
+        serializedVersion: 2
+        x: 1215
+        y: 63
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 124c148cf33756fd0800000000000000
+      internalID: -2349344912823958495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caju_04_18
+      rect:
+        serializedVersion: 2
+        x: 1221
+        y: 61
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4195b8efead7ce10800000000000000
+      internalID: 2217982065439510859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caju_04_19
+      rect:
+        serializedVersion: 2
+        x: 1231
+        y: 61
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f398947cb07bef00800000000000000
+      internalID: 1147134484808242167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caju_04_20
+      rect:
+        serializedVersion: 2
+        x: 477
+        y: 32
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0bd8d605cbb0edc0800000000000000
+      internalID: -3611680446253311217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caju_04_21
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 47
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 359ad4618bad44230800000000000000
+      internalID: 3622260484495747411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caju_04_22
+      rect:
+        serializedVersion: 2
+        x: 1207
+        y: 31
+        width: 19
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a38ec4e6adf763f30800000000000000
+      internalID: 4554968649261967418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caju_04_23
+      rect:
+        serializedVersion: 2
+        x: 1229
+        y: 33
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c54457be6f46e7e0800000000000000
+      internalID: -1736613269363997245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caju_04_24
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 21
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3977ec4c46eacd9e0800000000000000
+      internalID: -1595208420174170221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caju_04_25
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 33
+        width: 26
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2331f0b448cd9af0800000000000000
+      internalID: -387933795532066002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caju_04_26
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 15
+        width: 44
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f76fe8100b898bfc0800000000000000
+      internalID: -3478862830435895681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caju_04_27
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 31
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ad3294615a3fbc00800000000000000
+      internalID: 918516970260938149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caju_04_28
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 31
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ba24cb929ce66e60800000000000000
+      internalID: 7955305906219264697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caju_04_29
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 31
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f2c3fa047899e090800000000000000
+      internalID: -8004699238506970384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caju_04_30
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 33
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c52ccb5b396ada6d0800000000000000
+      internalID: -2977540625282579876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caju_04_31
+      rect:
+        serializedVersion: 2
+        x: 1255
+        y: 14
+        width: 23
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31a141dd1b7bc7e40800000000000000
+      internalID: 5655597206616676883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caju_04_32
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 17
+        width: 23
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 267fd1ddf9cc4ef40800000000000000
+      internalID: 5756951210667931490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caju_04_33
+      rect:
+        serializedVersion: 2
+        x: 497
+        y: 15
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cdc3448b3c9a1080800000000000000
+      internalID: -9215881908024259136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caju_04_34
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 15
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24b053e06a6125a80800000000000000
+      internalID: -8479690245926483134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caju_04_35
+      rect:
+        serializedVersion: 2
+        x: 621
+        y: 15
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9adbb8925bdf5d610800000000000000
+      internalID: 1645500193401716137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caju_04_36
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 15
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 329e0857b8932fd70800000000000000
+      internalID: 9075379470239590691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caju_04_37
+      rect:
+        serializedVersion: 2
+        x: 989
+        y: 6
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22a3b5aa844932960800000000000000
+      internalID: 7576062037983967778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caju_04_38
+      rect:
+        serializedVersion: 2
+        x: 1001
+        y: 15
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d988550c0637a9fa0800000000000000
+      internalID: -5793191111277836131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caju_04_39
+      rect:
+        serializedVersion: 2
+        x: 1277
+        y: 13
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4007a002324d3b70800000000000000
+      internalID: 8880326822771228747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Caju_04_0: -1526639817185227308
+      Caju_04_1: 3114655140559917758
+      Caju_04_10: 21492791079597305
+      Caju_04_11: -8932947714737970092
+      Caju_04_12: -178637724347492655
+      Caju_04_13: 8415543305990757698
+      Caju_04_14: -3507607270386789614
+      Caju_04_15: -8026256963435022118
+      Caju_04_16: 19897444995467430
+      Caju_04_17: -2349344912823958495
+      Caju_04_18: 2217982065439510859
+      Caju_04_19: 1147134484808242167
+      Caju_04_2: 8142889758453633455
+      Caju_04_20: -3611680446253311217
+      Caju_04_21: 3622260484495747411
+      Caju_04_22: 4554968649261967418
+      Caju_04_23: -1736613269363997245
+      Caju_04_24: -1595208420174170221
+      Caju_04_25: -387933795532066002
+      Caju_04_26: -3478862830435895681
+      Caju_04_27: 918516970260938149
+      Caju_04_28: 7955305906219264697
+      Caju_04_29: -8004699238506970384
+      Caju_04_3: -8409707671264036675
+      Caju_04_30: -2977540625282579876
+      Caju_04_31: 5655597206616676883
+      Caju_04_32: 5756951210667931490
+      Caju_04_33: -9215881908024259136
+      Caju_04_34: -8479690245926483134
+      Caju_04_35: 1645500193401716137
+      Caju_04_36: 9075379470239590691
+      Caju_04_37: 7576062037983967778
+      Caju_04_38: -5793191111277836131
+      Caju_04_39: 8880326822771228747
+      Caju_04_4: 3465292214452505132
+      Caju_04_5: -7169326871677006133
+      Caju_04_6: -1119416550415651069
+      Caju_04_7: 1674132597577185857
+      Caju_04_8: 1887831306524745526
+      Caju_04_9: -4520630979786923736
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

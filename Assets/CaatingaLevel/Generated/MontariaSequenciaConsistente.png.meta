@@ -1,0 +1,973 @@
+fileFormatVersion: 2
+guid: d0e9737a176ce714aa52df3c664c9f20
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 164345825929161351
+    second: MontariaSequenciaConsistente_0
+  - first:
+      213: 5827816631443658316
+    second: MontariaSequenciaConsistente_1
+  - first:
+      213: -7510742009972852671
+    second: MontariaSequenciaConsistente_2
+  - first:
+      213: 60567252610591000
+    second: MontariaSequenciaConsistente_3
+  - first:
+      213: 7883868679461099303
+    second: MontariaSequenciaConsistente_4
+  - first:
+      213: -7672838302572475256
+    second: MontariaSequenciaConsistente_5
+  - first:
+      213: 2787507366970780254
+    second: MontariaSequenciaConsistente_6
+  - first:
+      213: 3416876068962109974
+    second: MontariaSequenciaConsistente_7
+  - first:
+      213: 8988015688058367916
+    second: MontariaSequenciaConsistente_8
+  - first:
+      213: -1409509611934150296
+    second: MontariaSequenciaConsistente_9
+  - first:
+      213: -674312437361024029
+    second: MontariaSequenciaConsistente_10
+  - first:
+      213: -1567808326637732324
+    second: MontariaSequenciaConsistente_11
+  - first:
+      213: 2393230324585921530
+    second: MontariaSequenciaConsistente_12
+  - first:
+      213: 8814484608155639798
+    second: MontariaSequenciaConsistente_13
+  - first:
+      213: 3086626250892764043
+    second: MontariaSequenciaConsistente_14
+  - first:
+      213: 2771733218466358207
+    second: MontariaSequenciaConsistente_15
+  - first:
+      213: 2828715612357489246
+    second: MontariaSequenciaConsistente_16
+  - first:
+      213: 6252564637956538292
+    second: MontariaSequenciaConsistente_17
+  - first:
+      213: 8221592792313698896
+    second: MontariaSequenciaConsistente_18
+  - first:
+      213: 3921145632894841872
+    second: MontariaSequenciaConsistente_19
+  - first:
+      213: -8039859652423124295
+    second: MontariaSequenciaConsistente_20
+  - first:
+      213: -2106161700687044570
+    second: MontariaSequenciaConsistente_21
+  - first:
+      213: -1427671538393329652
+    second: MontariaSequenciaConsistente_22
+  - first:
+      213: 2738603687043438354
+    second: MontariaSequenciaConsistente_23
+  - first:
+      213: 6167189350575526965
+    second: MontariaSequenciaConsistente_24
+  - first:
+      213: 7748153318374417590
+    second: MontariaSequenciaConsistente_25
+  - first:
+      213: 4000092950177278888
+    second: MontariaSequenciaConsistente_26
+  - first:
+      213: 8356689818079465357
+    second: MontariaSequenciaConsistente_27
+  - first:
+      213: 4703020410870087071
+    second: MontariaSequenciaConsistente_28
+  - first:
+      213: 4677350212917778696
+    second: MontariaSequenciaConsistente_29
+  - first:
+      213: -491914122025713460
+    second: MontariaSequenciaConsistente_30
+  - first:
+      213: -1554564623615038896
+    second: MontariaSequenciaConsistente_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: MontariaSequenciaConsistente_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 531
+        width: 552
+        height: 459
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78a63de68afd74200800000000000000
+      internalID: 164345825929161351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MontariaSequenciaConsistente_1
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 941
+        width: 21
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c461055695090e050800000000000000
+      internalID: 5827816631443658316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MontariaSequenciaConsistente_2
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 961
+        width: 25
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 148f6ff7feb74c790800000000000000
+      internalID: -7510742009972852671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MontariaSequenciaConsistente_3
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 971
+        width: 27
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81920e8689d27d000800000000000000
+      internalID: 60567252610591000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MontariaSequenciaConsistente_4
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 963
+        width: 39
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7275b1f1bc0296d60800000000000000
+      internalID: 7883868679461099303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MontariaSequenciaConsistente_5
+      rect:
+        serializedVersion: 2
+        x: 966
+        y: 539
+        width: 539
+        height: 464
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88c082c573a948590800000000000000
+      internalID: -7672838302572475256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MontariaSequenciaConsistente_6
+      rect:
+        serializedVersion: 2
+        x: 1372
+        y: 964
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5ae3117e273fa620800000000000000
+      internalID: 2787507366970780254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MontariaSequenciaConsistente_7
+      rect:
+        serializedVersion: 2
+        x: 1381
+        y: 977
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61a050c6eae2b6f20800000000000000
+      internalID: 3416876068962109974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MontariaSequenciaConsistente_8
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 935
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caf6b52d5a8dbbc70800000000000000
+      internalID: 8988015688058367916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MontariaSequenciaConsistente_9
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 937
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8619a21d97a607ce0800000000000000
+      internalID: -1409509611934150296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MontariaSequenciaConsistente_10
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 945
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e3e77f296c54a6f0800000000000000
+      internalID: -674312437361024029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MontariaSequenciaConsistente_11
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 921
+        width: 17
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1ebbde22a60e3ae0800000000000000
+      internalID: -1567808326637732324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MontariaSequenciaConsistente_12
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 539
+        width: 466
+        height: 423
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afbf2a2ec46763120800000000000000
+      internalID: 2393230324585921530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MontariaSequenciaConsistente_13
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 938
+        width: 7
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ffd34bcc07535a70800000000000000
+      internalID: 8814484608155639798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MontariaSequenciaConsistente_14
+      rect:
+        serializedVersion: 2
+        x: 1026
+        y: 913
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b83ebd6b836e5da20800000000000000
+      internalID: 3086626250892764043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MontariaSequenciaConsistente_15
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 839
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb366da4dac277620800000000000000
+      internalID: 2771733218466358207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MontariaSequenciaConsistente_16
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 671
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e527b2dbcdd914720800000000000000
+      internalID: 2828715612357489246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MontariaSequenciaConsistente_17
+      rect:
+        serializedVersion: 2
+        x: 1025
+        y: 667
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bf7194296295c650800000000000000
+      internalID: 6252564637956538292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MontariaSequenciaConsistente_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 47
+        width: 561
+        height: 462
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05a15c1b517f81270800000000000000
+      internalID: 8221592792313698896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MontariaSequenciaConsistente_19
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 37
+        width: 479
+        height: 471
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01475419d25ba6630800000000000000
+      internalID: 3921145632894841872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MontariaSequenciaConsistente_20
+      rect:
+        serializedVersion: 2
+        x: 878
+        y: 477
+        width: 39
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9baf25d3e3eac6090800000000000000
+      internalID: -8039859652423124295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MontariaSequenciaConsistente_21
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 493
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6202407971965c2e0800000000000000
+      internalID: -2106161700687044570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MontariaSequenciaConsistente_22
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 497
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c00512acc44ef2ce0800000000000000
+      internalID: -1427671538393329652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MontariaSequenciaConsistente_23
+      rect:
+        serializedVersion: 2
+        x: 1046
+        y: 0
+        width: 467
+        height: 508
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2179cca2b89710620800000000000000
+      internalID: 2738603687043438354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MontariaSequenciaConsistente_24
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 495
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53450a70a02469550800000000000000
+      internalID: 6167189350575526965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MontariaSequenciaConsistente_25
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 421
+        width: 9
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b4a8fe3468f68b60800000000000000
+      internalID: 7748153318374417590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MontariaSequenciaConsistente_26
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 303
+        width: 43
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ab6cd3485f238730800000000000000
+      internalID: 4000092950177278888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MontariaSequenciaConsistente_27
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 211
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8f00c82d1de8f370800000000000000
+      internalID: 8356689818079465357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MontariaSequenciaConsistente_28
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 203
+        width: 27
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9db251652c744140800000000000000
+      internalID: 4703020410870087071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MontariaSequenciaConsistente_29
+      rect:
+        serializedVersion: 2
+        x: 1010
+        y: 161
+        width: 29
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 809df0bac3949e040800000000000000
+      internalID: 4677350212917778696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MontariaSequenciaConsistente_30
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 195
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc0c8a856be5c29f0800000000000000
+      internalID: -491914122025713460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MontariaSequenciaConsistente_31
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 159
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05a690516b31d6ae0800000000000000
+      internalID: -1554564623615038896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      MontariaSequenciaConsistente_0: 164345825929161351
+      MontariaSequenciaConsistente_1: 5827816631443658316
+      MontariaSequenciaConsistente_10: -674312437361024029
+      MontariaSequenciaConsistente_11: -1567808326637732324
+      MontariaSequenciaConsistente_12: 2393230324585921530
+      MontariaSequenciaConsistente_13: 8814484608155639798
+      MontariaSequenciaConsistente_14: 3086626250892764043
+      MontariaSequenciaConsistente_15: 2771733218466358207
+      MontariaSequenciaConsistente_16: 2828715612357489246
+      MontariaSequenciaConsistente_17: 6252564637956538292
+      MontariaSequenciaConsistente_18: 8221592792313698896
+      MontariaSequenciaConsistente_19: 3921145632894841872
+      MontariaSequenciaConsistente_2: -7510742009972852671
+      MontariaSequenciaConsistente_20: -8039859652423124295
+      MontariaSequenciaConsistente_21: -2106161700687044570
+      MontariaSequenciaConsistente_22: -1427671538393329652
+      MontariaSequenciaConsistente_23: 2738603687043438354
+      MontariaSequenciaConsistente_24: 6167189350575526965
+      MontariaSequenciaConsistente_25: 7748153318374417590
+      MontariaSequenciaConsistente_26: 4000092950177278888
+      MontariaSequenciaConsistente_27: 8356689818079465357
+      MontariaSequenciaConsistente_28: 4703020410870087071
+      MontariaSequenciaConsistente_29: 4677350212917778696
+      MontariaSequenciaConsistente_3: 60567252610591000
+      MontariaSequenciaConsistente_30: -491914122025713460
+      MontariaSequenciaConsistente_31: -1554564623615038896
+      MontariaSequenciaConsistente_4: 7883868679461099303
+      MontariaSequenciaConsistente_5: -7672838302572475256
+      MontariaSequenciaConsistente_6: 2787507366970780254
+      MontariaSequenciaConsistente_7: 3416876068962109974
+      MontariaSequenciaConsistente_8: 8988015688058367916
+      MontariaSequenciaConsistente_9: -1409509611934150296
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

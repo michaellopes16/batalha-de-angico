@@ -1,0 +1,713 @@
+fileFormatVersion: 2
+guid: e12155b3318d5df4dbc510f368fbcdc4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6687532205252413351
+    second: MontariaMovimento_0
+  - first:
+      213: 1664500321163601329
+    second: MontariaMovimento_1
+  - first:
+      213: 371487095356717269
+    second: MontariaMovimento_2
+  - first:
+      213: 5842587930013827388
+    second: MontariaMovimento_3
+  - first:
+      213: -2784917439016716499
+    second: MontariaMovimento_4
+  - first:
+      213: -5056707589533508349
+    second: MontariaMovimento_5
+  - first:
+      213: 977881538296982059
+    second: MontariaMovimento_6
+  - first:
+      213: -6159396730412450761
+    second: MontariaMovimento_7
+  - first:
+      213: 294167577397713993
+    second: MontariaMovimento_8
+  - first:
+      213: 2489304127287976752
+    second: MontariaMovimento_9
+  - first:
+      213: 4143493676646148415
+    second: MontariaMovimento_10
+  - first:
+      213: 4123588155374445486
+    second: MontariaMovimento_11
+  - first:
+      213: 5188220953241694134
+    second: MontariaMovimento_12
+  - first:
+      213: 43042091108017263
+    second: MontariaMovimento_13
+  - first:
+      213: 249759456705066137
+    second: MontariaMovimento_14
+  - first:
+      213: -5849982343761022720
+    second: MontariaMovimento_15
+  - first:
+      213: -7882364622255185268
+    second: MontariaMovimento_16
+  - first:
+      213: 5651842603890635936
+    second: MontariaMovimento_17
+  - first:
+      213: 8875342982076237927
+    second: MontariaMovimento_18
+  - first:
+      213: 122820393556607460
+    second: MontariaMovimento_19
+  - first:
+      213: 6425929000330462414
+    second: MontariaMovimento_20
+  - first:
+      213: -6441871396017178079
+    second: MontariaMovimento_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: MontariaMovimento_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 550
+        width: 359
+        height: 974
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a70e0ecb13eecc50800000000000000
+      internalID: 6687532205252413351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MontariaMovimento_1
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 1425
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b5ea73293e791710800000000000000
+      internalID: 1664500321163601329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MontariaMovimento_2
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 876
+        width: 337
+        height: 653
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d8f0658b89c72500800000000000000
+      internalID: 371487095356717269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MontariaMovimento_3
+      rect:
+        serializedVersion: 2
+        x: 710
+        y: 1190
+        width: 312
+        height: 332
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c31857954ca051150800000000000000
+      internalID: 5842587930013827388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MontariaMovimento_4
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 1365
+        width: 45
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d273e96285cf959d0800000000000000
+      internalID: -2784917439016716499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MontariaMovimento_5
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 1295
+        width: 39
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30d55d82d37f2d9b0800000000000000
+      internalID: -5056707589533508349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MontariaMovimento_6
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 1253
+        width: 39
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2aaa9af312229d00800000000000000
+      internalID: 977881538296982059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MontariaMovimento_7
+      rect:
+        serializedVersion: 2
+        x: 666
+        y: 912
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73c301dbe4d658aa0800000000000000
+      internalID: -6159396730412450761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MontariaMovimento_8
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 871
+        width: 336
+        height: 321
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94c5a336ad7151400800000000000000
+      internalID: 294167577397713993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MontariaMovimento_9
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 545
+        width: 341
+        height: 339
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 033e9e43ae8cb8220800000000000000
+      internalID: 2489304127287976752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MontariaMovimento_10
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 735
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f392295bb85a08930800000000000000
+      internalID: 4143493676646148415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MontariaMovimento_11
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 527
+        width: 332
+        height: 345
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea32a11649de93930800000000000000
+      internalID: 4123588155374445486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MontariaMovimento_12
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 571
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bfa536f773400840800000000000000
+      internalID: 5188220953241694134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MontariaMovimento_13
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 558
+        width: 73
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6422e6cd8ae89000800000000000000
+      internalID: 43042091108017263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MontariaMovimento_14
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 9
+        width: 371
+        height: 537
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 994333017e2577300800000000000000
+      internalID: 249759456705066137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MontariaMovimento_15
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 243
+        width: 319
+        height: 302
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00131d98d00b0dea0800000000000000
+      internalID: -5849982343761022720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MontariaMovimento_16
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 545
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c82af5c73273c9290800000000000000
+      internalID: -7882364622255185268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MontariaMovimento_17
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 240
+        width: 63
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a4f15b47e06f6e40800000000000000
+      internalID: 5651842603890635936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MontariaMovimento_18
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 253
+        width: 19
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 768096a2b6d8b2b70800000000000000
+      internalID: 8875342982076237927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MontariaMovimento_19
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 15
+        width: 328
+        height: 513
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e18d194f7854b100800000000000000
+      internalID: 122820393556607460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MontariaMovimento_20
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 15
+        width: 316
+        height: 229
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec40498316c7d2950800000000000000
+      internalID: 6425929000330462414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MontariaMovimento_21
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 0
+        width: 35
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12a75a78810e996a0800000000000000
+      internalID: -6441871396017178079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      MontariaMovimento_0: 6687532205252413351
+      MontariaMovimento_1: 1664500321163601329
+      MontariaMovimento_10: 4143493676646148415
+      MontariaMovimento_11: 4123588155374445486
+      MontariaMovimento_12: 5188220953241694134
+      MontariaMovimento_13: 43042091108017263
+      MontariaMovimento_14: 249759456705066137
+      MontariaMovimento_15: -5849982343761022720
+      MontariaMovimento_16: -7882364622255185268
+      MontariaMovimento_17: 5651842603890635936
+      MontariaMovimento_18: 8875342982076237927
+      MontariaMovimento_19: 122820393556607460
+      MontariaMovimento_2: 371487095356717269
+      MontariaMovimento_20: 6425929000330462414
+      MontariaMovimento_21: -6441871396017178079
+      MontariaMovimento_3: 5842587930013827388
+      MontariaMovimento_4: -2784917439016716499
+      MontariaMovimento_5: -5056707589533508349
+      MontariaMovimento_6: 977881538296982059
+      MontariaMovimento_7: -6159396730412450761
+      MontariaMovimento_8: 294167577397713993
+      MontariaMovimento_9: 2489304127287976752
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

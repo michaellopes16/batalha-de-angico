@@ -1,0 +1,739 @@
+fileFormatVersion: 2
+guid: d83f9bb657152c1408309452931334a5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -960405530758759973
+    second: JumentoCorrendoSozinho_0
+  - first:
+      213: -3867308326708012312
+    second: JumentoCorrendoSozinho_1
+  - first:
+      213: -7803656465195055231
+    second: JumentoCorrendoSozinho_2
+  - first:
+      213: -918412290834500819
+    second: JumentoCorrendoSozinho_3
+  - first:
+      213: -648747084961078695
+    second: JumentoCorrendoSozinho_4
+  - first:
+      213: 3512488269220504417
+    second: JumentoCorrendoSozinho_5
+  - first:
+      213: -901999649301694107
+    second: JumentoCorrendoSozinho_6
+  - first:
+      213: 2195572081497938750
+    second: JumentoCorrendoSozinho_7
+  - first:
+      213: -8494505210195805175
+    second: JumentoCorrendoSozinho_8
+  - first:
+      213: -5921531246436017341
+    second: JumentoCorrendoSozinho_9
+  - first:
+      213: 6768001274443185583
+    second: JumentoCorrendoSozinho_10
+  - first:
+      213: -2341847707274148249
+    second: JumentoCorrendoSozinho_11
+  - first:
+      213: 794593748616513862
+    second: JumentoCorrendoSozinho_12
+  - first:
+      213: 1887460003241811959
+    second: JumentoCorrendoSozinho_13
+  - first:
+      213: -994265627747650328
+    second: JumentoCorrendoSozinho_14
+  - first:
+      213: -4384752973391106666
+    second: JumentoCorrendoSozinho_15
+  - first:
+      213: -7307957183834671984
+    second: JumentoCorrendoSozinho_16
+  - first:
+      213: 7140549117212741450
+    second: JumentoCorrendoSozinho_17
+  - first:
+      213: 1356351413296089904
+    second: JumentoCorrendoSozinho_18
+  - first:
+      213: -8937459826147275175
+    second: JumentoCorrendoSozinho_19
+  - first:
+      213: -3694503933498213018
+    second: JumentoCorrendoSozinho_20
+  - first:
+      213: 3792604082831276108
+    second: JumentoCorrendoSozinho_21
+  - first:
+      213: -16883996514825721
+    second: JumentoCorrendoSozinho_22
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: JumentoCorrendoSozinho_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 466
+        width: 513
+        height: 534
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd9bdca1244fba2f0800000000000000
+      internalID: -960405530758759973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JumentoCorrendoSozinho_1
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 455
+        width: 502
+        height: 547
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ea98a5119f845ac0800000000000000
+      internalID: -3867308326708012312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JumentoCorrendoSozinho_2
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 989
+        width: 29
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1874eda5ac7d3b390800000000000000
+      internalID: -7803656465195055231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JumentoCorrendoSozinho_3
+      rect:
+        serializedVersion: 2
+        x: 1006
+        y: 486
+        width: 530
+        height: 504
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d23f47f23e42143f0800000000000000
+      internalID: -918412290834500819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JumentoCorrendoSozinho_4
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 927
+        width: 31
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95223d3a6ff2ff6f0800000000000000
+      internalID: -648747084961078695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JumentoCorrendoSozinho_5
+      rect:
+        serializedVersion: 2
+        x: 654
+        y: 953
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1636d9c887ddeb030800000000000000
+      internalID: 3512488269220504417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JumentoCorrendoSozinho_6
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 968
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56978d319147b73f0800000000000000
+      internalID: -901999649301694107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JumentoCorrendoSozinho_7
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 945
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3b137cec2d387e10800000000000000
+      internalID: 2195572081497938750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JumentoCorrendoSozinho_8
+      rect:
+        serializedVersion: 2
+        x: 983
+        y: 925
+        width: 32
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90cf29364847d1a80800000000000000
+      internalID: -8494505210195805175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JumentoCorrendoSozinho_9
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 533
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34b1ec974be72dda0800000000000000
+      internalID: -5921531246436017341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JumentoCorrendoSozinho_10
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 547
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fadb39afc45cced50800000000000000
+      internalID: 6768001274443185583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JumentoCorrendoSozinho_11
+      rect:
+        serializedVersion: 2
+        x: 1397
+        y: 547
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7668cd9fae5108fd0800000000000000
+      internalID: -2341847707274148249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JumentoCorrendoSozinho_12
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 509
+        width: 37
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 649880fedc6f60b00800000000000000
+      internalID: 794593748616513862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JumentoCorrendoSozinho_13
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 521
+        height: 464
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ff5cfc6fda913a10800000000000000
+      internalID: 1887460003241811959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JumentoCorrendoSozinho_14
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 23
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e478bdeda8a332f0800000000000000
+      internalID: -994265627747650328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JumentoCorrendoSozinho_15
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 52
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69d6f21f66a3623c0800000000000000
+      internalID: -4384752973391106666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JumentoCorrendoSozinho_16
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 37
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09435c719abe49a90800000000000000
+      internalID: -7307957183834671984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JumentoCorrendoSozinho_17
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 17
+        width: 491
+        height: 431
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4fc1b00793581360800000000000000
+      internalID: 7140549117212741450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JumentoCorrendoSozinho_18
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 14
+        width: 29
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03bcc149c6ab2d210800000000000000
+      internalID: 1356351413296089904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JumentoCorrendoSozinho_19
+      rect:
+        serializedVersion: 2
+        x: 678
+        y: 53
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95eca2c04a3c7f380800000000000000
+      internalID: -8937459826147275175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JumentoCorrendoSozinho_20
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 63
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66d3e8e2f3c7abcc0800000000000000
+      internalID: -3694503933498213018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JumentoCorrendoSozinho_21
+      rect:
+        serializedVersion: 2
+        x: 1006
+        y: 23
+        width: 514
+        height: 443
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c48badab15902a430800000000000000
+      internalID: 3792604082831276108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JumentoCorrendoSozinho_22
+      rect:
+        serializedVersion: 2
+        x: 1156
+        y: 33
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70a4859381404cff0800000000000000
+      internalID: -16883996514825721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      JumentoCorrendoSozinho_0: -960405530758759973
+      JumentoCorrendoSozinho_1: -3867308326708012312
+      JumentoCorrendoSozinho_10: 6768001274443185583
+      JumentoCorrendoSozinho_11: -2341847707274148249
+      JumentoCorrendoSozinho_12: 794593748616513862
+      JumentoCorrendoSozinho_13: 1887460003241811959
+      JumentoCorrendoSozinho_14: -994265627747650328
+      JumentoCorrendoSozinho_15: -4384752973391106666
+      JumentoCorrendoSozinho_16: -7307957183834671984
+      JumentoCorrendoSozinho_17: 7140549117212741450
+      JumentoCorrendoSozinho_18: 1356351413296089904
+      JumentoCorrendoSozinho_19: -8937459826147275175
+      JumentoCorrendoSozinho_2: -7803656465195055231
+      JumentoCorrendoSozinho_20: -3694503933498213018
+      JumentoCorrendoSozinho_21: 3792604082831276108
+      JumentoCorrendoSozinho_22: -16883996514825721
+      JumentoCorrendoSozinho_3: -918412290834500819
+      JumentoCorrendoSozinho_4: -648747084961078695
+      JumentoCorrendoSozinho_5: 3512488269220504417
+      JumentoCorrendoSozinho_6: -901999649301694107
+      JumentoCorrendoSozinho_7: 2195572081497938750
+      JumentoCorrendoSozinho_8: -8494505210195805175
+      JumentoCorrendoSozinho_9: -5921531246436017341
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

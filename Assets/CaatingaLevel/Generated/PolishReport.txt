@@ -1,0 +1,1 @@
+Enemy animation states mapped from each controller; timed attacks, hurt and full death clips. HUD with health, 3 lives, coins and power charges. 2 moving platforms; 2 jump walls; 24 coins; 3 powers; dust particles. Scene saved in place.

@@ -1,0 +1,7057 @@
+fileFormatVersion: 2
+guid: e3ef4db35e7f26346b42608dd157b4d3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8952863679725856547
+    second: 02_Intermediaria_0
+  - first:
+      213: 81258948374960492
+    second: 02_Intermediaria_1
+  - first:
+      213: 6038550010685141101
+    second: 02_Intermediaria_2
+  - first:
+      213: 593553869013966552
+    second: 02_Intermediaria_3
+  - first:
+      213: -6267856625714669735
+    second: 02_Intermediaria_4
+  - first:
+      213: 7463952483124881451
+    second: 02_Intermediaria_5
+  - first:
+      213: 8949915993651255065
+    second: 02_Intermediaria_6
+  - first:
+      213: 6252184588234821889
+    second: 02_Intermediaria_7
+  - first:
+      213: -5609810317172186986
+    second: 02_Intermediaria_8
+  - first:
+      213: -531593185299102032
+    second: 02_Intermediaria_9
+  - first:
+      213: -4201296090663122498
+    second: 02_Intermediaria_10
+  - first:
+      213: -6226205966448937076
+    second: 02_Intermediaria_11
+  - first:
+      213: -1376453710267333823
+    second: 02_Intermediaria_12
+  - first:
+      213: 6960830964987927027
+    second: 02_Intermediaria_13
+  - first:
+      213: -888920581206300138
+    second: 02_Intermediaria_14
+  - first:
+      213: 3819245160195380156
+    second: 02_Intermediaria_15
+  - first:
+      213: 5871030723053049374
+    second: 02_Intermediaria_16
+  - first:
+      213: 8929175775593456279
+    second: 02_Intermediaria_17
+  - first:
+      213: 8666643002249516376
+    second: 02_Intermediaria_18
+  - first:
+      213: 5488546876211105011
+    second: 02_Intermediaria_19
+  - first:
+      213: 6330145525973684048
+    second: 02_Intermediaria_20
+  - first:
+      213: -667679083812882673
+    second: 02_Intermediaria_21
+  - first:
+      213: 2238481342873793831
+    second: 02_Intermediaria_22
+  - first:
+      213: 1046687424749925884
+    second: 02_Intermediaria_23
+  - first:
+      213: 724518927695418093
+    second: 02_Intermediaria_24
+  - first:
+      213: -8251390819294076225
+    second: 02_Intermediaria_25
+  - first:
+      213: 8149783954994573326
+    second: 02_Intermediaria_26
+  - first:
+      213: 432149808701249034
+    second: 02_Intermediaria_27
+  - first:
+      213: 924194598345601803
+    second: 02_Intermediaria_28
+  - first:
+      213: -6754938208914826456
+    second: 02_Intermediaria_29
+  - first:
+      213: 3362479294736623653
+    second: 02_Intermediaria_30
+  - first:
+      213: -701964065107644505
+    second: 02_Intermediaria_31
+  - first:
+      213: 4725122671753949387
+    second: 02_Intermediaria_32
+  - first:
+      213: -7747455165077364326
+    second: 02_Intermediaria_33
+  - first:
+      213: -3036775721507757343
+    second: 02_Intermediaria_34
+  - first:
+      213: 4920555659952651543
+    second: 02_Intermediaria_35
+  - first:
+      213: -7349502666504308060
+    second: 02_Intermediaria_36
+  - first:
+      213: 6576876339417825236
+    second: 02_Intermediaria_37
+  - first:
+      213: 6216573527486915019
+    second: 02_Intermediaria_38
+  - first:
+      213: 4826886242220848843
+    second: 02_Intermediaria_39
+  - first:
+      213: 8021475971569456725
+    second: 02_Intermediaria_40
+  - first:
+      213: -2967010691420109680
+    second: 02_Intermediaria_41
+  - first:
+      213: 3694937547471698333
+    second: 02_Intermediaria_42
+  - first:
+      213: -4742540115588285584
+    second: 02_Intermediaria_43
+  - first:
+      213: -411569839756941270
+    second: 02_Intermediaria_44
+  - first:
+      213: -4819749376565603625
+    second: 02_Intermediaria_45
+  - first:
+      213: -6756035327472072684
+    second: 02_Intermediaria_46
+  - first:
+      213: 4155270587739918429
+    second: 02_Intermediaria_47
+  - first:
+      213: -6604908107963698924
+    second: 02_Intermediaria_48
+  - first:
+      213: -2868839256188322877
+    second: 02_Intermediaria_49
+  - first:
+      213: 3801097320967729273
+    second: 02_Intermediaria_50
+  - first:
+      213: -4809905404331178924
+    second: 02_Intermediaria_51
+  - first:
+      213: 4139765973161694730
+    second: 02_Intermediaria_52
+  - first:
+      213: 7623768874649690596
+    second: 02_Intermediaria_53
+  - first:
+      213: -1240213525401578638
+    second: 02_Intermediaria_54
+  - first:
+      213: 8292553279662597056
+    second: 02_Intermediaria_55
+  - first:
+      213: 3216762856151406895
+    second: 02_Intermediaria_56
+  - first:
+      213: -7246627721655491189
+    second: 02_Intermediaria_57
+  - first:
+      213: -8784555459525728172
+    second: 02_Intermediaria_58
+  - first:
+      213: -6740889764573603952
+    second: 02_Intermediaria_59
+  - first:
+      213: 2175554886100576645
+    second: 02_Intermediaria_60
+  - first:
+      213: -6461395319890496717
+    second: 02_Intermediaria_61
+  - first:
+      213: -3324909536472785585
+    second: 02_Intermediaria_62
+  - first:
+      213: 1068460417802420631
+    second: 02_Intermediaria_63
+  - first:
+      213: 5297454899345155199
+    second: 02_Intermediaria_64
+  - first:
+      213: 7659703493343623909
+    second: 02_Intermediaria_65
+  - first:
+      213: 5587382340730568574
+    second: 02_Intermediaria_66
+  - first:
+      213: 6365958006167569066
+    second: 02_Intermediaria_67
+  - first:
+      213: -17872129539357070
+    second: 02_Intermediaria_68
+  - first:
+      213: -6897761871805577925
+    second: 02_Intermediaria_69
+  - first:
+      213: 3133566283024106412
+    second: 02_Intermediaria_70
+  - first:
+      213: 3805661603423568474
+    second: 02_Intermediaria_71
+  - first:
+      213: 5305497245663065199
+    second: 02_Intermediaria_72
+  - first:
+      213: -1559431099000034781
+    second: 02_Intermediaria_73
+  - first:
+      213: -8163610471471093952
+    second: 02_Intermediaria_74
+  - first:
+      213: 6697059270598274251
+    second: 02_Intermediaria_75
+  - first:
+      213: 331886234566664139
+    second: 02_Intermediaria_76
+  - first:
+      213: -303398036327255210
+    second: 02_Intermediaria_77
+  - first:
+      213: 1112571806723657165
+    second: 02_Intermediaria_78
+  - first:
+      213: 4393561160931681179
+    second: 02_Intermediaria_79
+  - first:
+      213: -7959368996084206081
+    second: 02_Intermediaria_80
+  - first:
+      213: -6930871500194040155
+    second: 02_Intermediaria_81
+  - first:
+      213: -6489967343790994501
+    second: 02_Intermediaria_82
+  - first:
+      213: 4171435158613701000
+    second: 02_Intermediaria_83
+  - first:
+      213: 5170329762237817252
+    second: 02_Intermediaria_84
+  - first:
+      213: 9113010942837473103
+    second: 02_Intermediaria_85
+  - first:
+      213: 6492276757441480861
+    second: 02_Intermediaria_86
+  - first:
+      213: 6157258075344359058
+    second: 02_Intermediaria_87
+  - first:
+      213: -3431872901915552323
+    second: 02_Intermediaria_88
+  - first:
+      213: 7144118453304825141
+    second: 02_Intermediaria_89
+  - first:
+      213: -7090810859413188918
+    second: 02_Intermediaria_90
+  - first:
+      213: -2185499454738777630
+    second: 02_Intermediaria_91
+  - first:
+      213: -15683630170765043
+    second: 02_Intermediaria_92
+  - first:
+      213: 7422740255933219682
+    second: 02_Intermediaria_93
+  - first:
+      213: 2467560133413879464
+    second: 02_Intermediaria_94
+  - first:
+      213: -2360099020443474935
+    second: 02_Intermediaria_95
+  - first:
+      213: 7704775422751343128
+    second: 02_Intermediaria_96
+  - first:
+      213: 9041664563159004526
+    second: 02_Intermediaria_97
+  - first:
+      213: 1431138071324384480
+    second: 02_Intermediaria_98
+  - first:
+      213: 8486313563171907159
+    second: 02_Intermediaria_99
+  - first:
+      213: 683855620365913549
+    second: 02_Intermediaria_100
+  - first:
+      213: -6561745436158438118
+    second: 02_Intermediaria_101
+  - first:
+      213: -2886432713737670649
+    second: 02_Intermediaria_102
+  - first:
+      213: 280460313941616850
+    second: 02_Intermediaria_103
+  - first:
+      213: 4453823313614711040
+    second: 02_Intermediaria_104
+  - first:
+      213: -7117297131239962082
+    second: 02_Intermediaria_105
+  - first:
+      213: 939754669317151886
+    second: 02_Intermediaria_106
+  - first:
+      213: -4826689523438810268
+    second: 02_Intermediaria_107
+  - first:
+      213: 8412749044227194416
+    second: 02_Intermediaria_108
+  - first:
+      213: 752515021181281756
+    second: 02_Intermediaria_109
+  - first:
+      213: 3677400511200408887
+    second: 02_Intermediaria_110
+  - first:
+      213: 1487249572891632496
+    second: 02_Intermediaria_111
+  - first:
+      213: -8598613368157962623
+    second: 02_Intermediaria_112
+  - first:
+      213: 2500438601806167092
+    second: 02_Intermediaria_113
+  - first:
+      213: -70667319171163765
+    second: 02_Intermediaria_114
+  - first:
+      213: 5668225518236244760
+    second: 02_Intermediaria_115
+  - first:
+      213: 3769106414552165685
+    second: 02_Intermediaria_116
+  - first:
+      213: -4701023798089358235
+    second: 02_Intermediaria_117
+  - first:
+      213: 6434846956431545159
+    second: 02_Intermediaria_118
+  - first:
+      213: -5627866399816158748
+    second: 02_Intermediaria_119
+  - first:
+      213: -7095738060901176640
+    second: 02_Intermediaria_120
+  - first:
+      213: -739020448416948176
+    second: 02_Intermediaria_121
+  - first:
+      213: 3657731008298474228
+    second: 02_Intermediaria_122
+  - first:
+      213: 1286737804543898420
+    second: 02_Intermediaria_123
+  - first:
+      213: -2251558277373527514
+    second: 02_Intermediaria_124
+  - first:
+      213: -8405842123791911776
+    second: 02_Intermediaria_125
+  - first:
+      213: -4202489421482288662
+    second: 02_Intermediaria_126
+  - first:
+      213: 2321837187745852644
+    second: 02_Intermediaria_127
+  - first:
+      213: -440786748877449145
+    second: 02_Intermediaria_128
+  - first:
+      213: 6096976889544620635
+    second: 02_Intermediaria_129
+  - first:
+      213: 4025553669330129534
+    second: 02_Intermediaria_130
+  - first:
+      213: -3459600092674586840
+    second: 02_Intermediaria_131
+  - first:
+      213: 3672609027434559312
+    second: 02_Intermediaria_132
+  - first:
+      213: -4169956328575166653
+    second: 02_Intermediaria_133
+  - first:
+      213: 4685723842097417696
+    second: 02_Intermediaria_134
+  - first:
+      213: 7024706335962335685
+    second: 02_Intermediaria_135
+  - first:
+      213: -1358427285733718488
+    second: 02_Intermediaria_136
+  - first:
+      213: 455858656646765096
+    second: 02_Intermediaria_137
+  - first:
+      213: -1591683664452277902
+    second: 02_Intermediaria_138
+  - first:
+      213: 7502159420429543149
+    second: 02_Intermediaria_139
+  - first:
+      213: -9052496597590046956
+    second: 02_Intermediaria_140
+  - first:
+      213: 3092972435245241997
+    second: 02_Intermediaria_141
+  - first:
+      213: -8428720712751849576
+    second: 02_Intermediaria_142
+  - first:
+      213: -4999697068665109765
+    second: 02_Intermediaria_143
+  - first:
+      213: 1199107868247274119
+    second: 02_Intermediaria_144
+  - first:
+      213: 3265870016934948358
+    second: 02_Intermediaria_145
+  - first:
+      213: 3431275130712911807
+    second: 02_Intermediaria_146
+  - first:
+      213: 7247585809775526123
+    second: 02_Intermediaria_147
+  - first:
+      213: -5161981642353175178
+    second: 02_Intermediaria_148
+  - first:
+      213: 5131157512235272758
+    second: 02_Intermediaria_149
+  - first:
+      213: -7248064223691004888
+    second: 02_Intermediaria_150
+  - first:
+      213: -2953269383201266417
+    second: 02_Intermediaria_151
+  - first:
+      213: 98536145073938389
+    second: 02_Intermediaria_152
+  - first:
+      213: 8663873118096833861
+    second: 02_Intermediaria_153
+  - first:
+      213: -1680806571758964785
+    second: 02_Intermediaria_154
+  - first:
+      213: 8490529472341425266
+    second: 02_Intermediaria_155
+  - first:
+      213: -3912442030658058996
+    second: 02_Intermediaria_156
+  - first:
+      213: 7272402583495120599
+    second: 02_Intermediaria_157
+  - first:
+      213: 7239387080651208563
+    second: 02_Intermediaria_158
+  - first:
+      213: -4797359937504796841
+    second: 02_Intermediaria_159
+  - first:
+      213: -7363755962279733153
+    second: 02_Intermediaria_160
+  - first:
+      213: 3554003634845725417
+    second: 02_Intermediaria_161
+  - first:
+      213: -3859558281584720946
+    second: 02_Intermediaria_162
+  - first:
+      213: -3121812082178240722
+    second: 02_Intermediaria_163
+  - first:
+      213: 4301137926915038813
+    second: 02_Intermediaria_164
+  - first:
+      213: -8163932566188698850
+    second: 02_Intermediaria_165
+  - first:
+      213: -3014668035218653239
+    second: 02_Intermediaria_166
+  - first:
+      213: -3590267888952588820
+    second: 02_Intermediaria_167
+  - first:
+      213: 5215904910211220759
+    second: 02_Intermediaria_168
+  - first:
+      213: 103888833262243814
+    second: 02_Intermediaria_169
+  - first:
+      213: 7746560546850092474
+    second: 02_Intermediaria_170
+  - first:
+      213: -1140196755046101594
+    second: 02_Intermediaria_171
+  - first:
+      213: 4885214687775772496
+    second: 02_Intermediaria_172
+  - first:
+      213: 4465328138557057482
+    second: 02_Intermediaria_173
+  - first:
+      213: 776203587203256373
+    second: 02_Intermediaria_174
+  - first:
+      213: -4464431353415118121
+    second: 02_Intermediaria_175
+  - first:
+      213: -8935519955131356134
+    second: 02_Intermediaria_176
+  - first:
+      213: 1025923558236451848
+    second: 02_Intermediaria_177
+  - first:
+      213: -5157284413265911669
+    second: 02_Intermediaria_178
+  - first:
+      213: -3172564087852811890
+    second: 02_Intermediaria_179
+  - first:
+      213: -1666422821978656293
+    second: 02_Intermediaria_180
+  - first:
+      213: 4758444981469669035
+    second: 02_Intermediaria_181
+  - first:
+      213: -7991756101792168437
+    second: 02_Intermediaria_182
+  - first:
+      213: -8715883425834621191
+    second: 02_Intermediaria_183
+  - first:
+      213: -3325115113390176395
+    second: 02_Intermediaria_184
+  - first:
+      213: -4508956327795573548
+    second: 02_Intermediaria_185
+  - first:
+      213: -9216009537144128261
+    second: 02_Intermediaria_186
+  - first:
+      213: 918319700674605325
+    second: 02_Intermediaria_187
+  - first:
+      213: 940029465046301365
+    second: 02_Intermediaria_188
+  - first:
+      213: -6631857577252005634
+    second: 02_Intermediaria_189
+  - first:
+      213: 8197754303102110155
+    second: 02_Intermediaria_190
+  - first:
+      213: -6893474926712528155
+    second: 02_Intermediaria_191
+  - first:
+      213: -7554245304301080809
+    second: 02_Intermediaria_192
+  - first:
+      213: 6140168710262030891
+    second: 02_Intermediaria_193
+  - first:
+      213: -4214899871785853583
+    second: 02_Intermediaria_194
+  - first:
+      213: -5337721204439846730
+    second: 02_Intermediaria_195
+  - first:
+      213: -7050978877772939441
+    second: 02_Intermediaria_196
+  - first:
+      213: 175775013863903538
+    second: 02_Intermediaria_197
+  - first:
+      213: 7598672176996955836
+    second: 02_Intermediaria_198
+  - first:
+      213: -2767489758722681393
+    second: 02_Intermediaria_199
+  - first:
+      213: 2816894848564900726
+    second: 02_Intermediaria_200
+  - first:
+      213: -203545521083050202
+    second: 02_Intermediaria_201
+  - first:
+      213: -2868603711317929265
+    second: 02_Intermediaria_202
+  - first:
+      213: -4864472370683664281
+    second: 02_Intermediaria_203
+  - first:
+      213: -3415290606750709323
+    second: 02_Intermediaria_204
+  - first:
+      213: 6029190478863483343
+    second: 02_Intermediaria_205
+  - first:
+      213: 3912718626799662344
+    second: 02_Intermediaria_206
+  - first:
+      213: 8152408852639356239
+    second: 02_Intermediaria_207
+  - first:
+      213: 3329028062435033224
+    second: 02_Intermediaria_208
+  - first:
+      213: -7303684071170506393
+    second: 02_Intermediaria_209
+  - first:
+      213: -3246574189340748704
+    second: 02_Intermediaria_210
+  - first:
+      213: 7483978677711393739
+    second: 02_Intermediaria_211
+  - first:
+      213: -7143660104076398585
+    second: 02_Intermediaria_212
+  - first:
+      213: -95230275469791078
+    second: 02_Intermediaria_213
+  - first:
+      213: 9073320353269400590
+    second: 02_Intermediaria_214
+  - first:
+      213: -1438648587349349225
+    second: 02_Intermediaria_215
+  - first:
+      213: -5009520468705780056
+    second: 02_Intermediaria_216
+  - first:
+      213: 2005129941995146090
+    second: 02_Intermediaria_217
+  - first:
+      213: -5810414034719947598
+    second: 02_Intermediaria_218
+  - first:
+      213: -2084890693218586292
+    second: 02_Intermediaria_219
+  - first:
+      213: -8381920810721790557
+    second: 02_Intermediaria_220
+  - first:
+      213: -2662727920244326839
+    second: 02_Intermediaria_221
+  - first:
+      213: -1350525494921045592
+    second: 02_Intermediaria_222
+  - first:
+      213: -4646550898831620941
+    second: 02_Intermediaria_223
+  - first:
+      213: 1563769952937257319
+    second: 02_Intermediaria_224
+  - first:
+      213: -5280570575264460462
+    second: 02_Intermediaria_225
+  - first:
+      213: -3956472929009275773
+    second: 02_Intermediaria_226
+  - first:
+      213: 633913735454161966
+    second: 02_Intermediaria_227
+  - first:
+      213: 5891519080946453817
+    second: 02_Intermediaria_228
+  - first:
+      213: 7657533775496028703
+    second: 02_Intermediaria_229
+  - first:
+      213: -6486213824236780819
+    second: 02_Intermediaria_230
+  - first:
+      213: 376513371822609438
+    second: 02_Intermediaria_231
+  - first:
+      213: -6224179002873567030
+    second: 02_Intermediaria_232
+  - first:
+      213: 83060752600656118
+    second: 02_Intermediaria_233
+  - first:
+      213: 1335402437139315291
+    second: 02_Intermediaria_234
+  - first:
+      213: 4338865441359800865
+    second: 02_Intermediaria_235
+  - first:
+      213: -4833525969543673248
+    second: 02_Intermediaria_236
+  - first:
+      213: -2078083255560744387
+    second: 02_Intermediaria_237
+  - first:
+      213: 6422077949039658622
+    second: 02_Intermediaria_238
+  - first:
+      213: 1522699860821415283
+    second: 02_Intermediaria_239
+  - first:
+      213: -1234485289186110739
+    second: 02_Intermediaria_240
+  - first:
+      213: 6004354637195737216
+    second: 02_Intermediaria_241
+  - first:
+      213: 3124983641230802606
+    second: 02_Intermediaria_242
+  - first:
+      213: 8576362343266299387
+    second: 02_Intermediaria_243
+  - first:
+      213: 1046903062250187486
+    second: 02_Intermediaria_244
+  - first:
+      213: -6271208901255527775
+    second: 02_Intermediaria_245
+  - first:
+      213: 8547265828684966493
+    second: 02_Intermediaria_246
+  - first:
+      213: -3135674798937423452
+    second: 02_Intermediaria_247
+  - first:
+      213: 5753739457335108509
+    second: 02_Intermediaria_248
+  - first:
+      213: 1910106757888379259
+    second: 02_Intermediaria_249
+  - first:
+      213: 948953494249381121
+    second: 02_Intermediaria_250
+  - first:
+      213: 437125253841122976
+    second: 02_Intermediaria_251
+  - first:
+      213: 7123208258279043028
+    second: 02_Intermediaria_252
+  - first:
+      213: 4282087094549852508
+    second: 02_Intermediaria_253
+  - first:
+      213: -3473286531329547677
+    second: 02_Intermediaria_254
+  - first:
+      213: -3977779931475421048
+    second: 02_Intermediaria_255
+  - first:
+      213: 8673051502033681516
+    second: 02_Intermediaria_256
+  - first:
+      213: -1364852959204150121
+    second: 02_Intermediaria_257
+  - first:
+      213: -8965491829817543853
+    second: 02_Intermediaria_258
+  - first:
+      213: -2720460989025890540
+    second: 02_Intermediaria_259
+  - first:
+      213: -8184395650061529860
+    second: 02_Intermediaria_260
+  - first:
+      213: -436527539064815271
+    second: 02_Intermediaria_261
+  - first:
+      213: 1423398392490425803
+    second: 02_Intermediaria_262
+  - first:
+      213: 3659257766314260405
+    second: 02_Intermediaria_263
+  - first:
+      213: 262805753604129349
+    second: 02_Intermediaria_264
+  - first:
+      213: -4021441118553399769
+    second: 02_Intermediaria_265
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 50
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 02_Intermediaria_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 483
+        width: 891
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd89177eae901c380800000000000000
+      internalID: -8952863679725856547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 444
+        width: 5
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6916b04590b02100800000000000000
+      internalID: 81258948374960492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_2
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 367
+        width: 5
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d60b159bd3d3dc350800000000000000
+      internalID: 6038550010685141101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_3
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 456
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ded2ad591abc3800800000000000000
+      internalID: 593553869013966552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_4
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 478
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 957d2318b991409a0800000000000000
+      internalID: -6267856625714669735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_5
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 424
+        width: 30
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b28ad09dc39459760800000000000000
+      internalID: 7463952483124881451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_6
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 444
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9179b237d2d743c70800000000000000
+      internalID: 8949915993651255065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_7
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 464
+        width: 19
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10198ebe1c834c650800000000000000
+      internalID: 6252184588234821889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_8
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 398
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69061a31d33f522b0800000000000000
+      internalID: -5609810317172186986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_9
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 473
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b68a3180d66f98f0800000000000000
+      internalID: -531593185299102032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_10
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 417
+        width: 24
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb989c7077ff1b5c0800000000000000
+      internalID: -4201296090663122498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_11
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 434
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c87b46f49a21899a0800000000000000
+      internalID: -6226205966448937076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_12
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 414
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1434fbda4aad5ece0800000000000000
+      internalID: -1376453710267333823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_13
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 427
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f915a1f1e6d99060800000000000000
+      internalID: 6960830964987927027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_14
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 444
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61a2aabe07be9a3f0800000000000000
+      internalID: -888920581206300138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_15
+      rect:
+        serializedVersion: 2
+        x: 363
+        y: 454
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb3539bec3fa00530800000000000000
+      internalID: 3819245160195380156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_16
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 357
+        width: 52
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e165bf826571a7150800000000000000
+      internalID: 5871030723053049374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_17
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 379
+        width: 27
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79265412f0ecaeb70800000000000000
+      internalID: 8929175775593456279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_18
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 394
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 855153884e9164870800000000000000
+      internalID: 8666643002249516376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_19
+      rect:
+        serializedVersion: 2
+        x: 565
+        y: 410
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fc84a9ed4c3b2c40800000000000000
+      internalID: 5488546876211105011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_20
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 396
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05f803c31d139d750800000000000000
+      internalID: 6330145525973684048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_21
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 401
+        width: 14
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f07ff59296debb6f0800000000000000
+      internalID: -667679083812882673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_22
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 392
+        width: 30
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 725f45edbeea01f10800000000000000
+      internalID: 2238481342873793831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_23
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 454
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf5761fcaa4968e00800000000000000
+      internalID: 1046687424749925884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_24
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 376
+        width: 38
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de2155640220e0a00800000000000000
+      internalID: 724518927695418093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_25
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 441
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb2ae0184cb2d7d80800000000000000
+      internalID: -8251390819294076225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_26
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 422
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0031a1e359d91170800000000000000
+      internalID: 8149783954994573326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_27
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 441
+        width: 42
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a06146d16fd4ff500800000000000000
+      internalID: 432149808701249034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_28
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 473
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0379b1371663dc00800000000000000
+      internalID: 924194598345601803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_29
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 405
+        width: 19
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82b1be9fc73a142a0800000000000000
+      internalID: -6754938208914826456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_30
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 414
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 528e1677a1de9ae20800000000000000
+      internalID: 3362479294736623653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_31
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 423
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7af6b26e66f1246f0800000000000000
+      internalID: -701964065107644505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_32
+      rect:
+        serializedVersion: 2
+        x: 758
+        y: 473
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc0f9020902039140800000000000000
+      internalID: 4725122671753949387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_33
+      rect:
+        serializedVersion: 2
+        x: 775
+        y: 414
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a916c4c33928b7490800000000000000
+      internalID: -7747455165077364326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_34
+      rect:
+        serializedVersion: 2
+        x: 807
+        y: 403
+        width: 22
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e2eff022943bd5d0800000000000000
+      internalID: -3036775721507757343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_35
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 396
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71df3017d43594440800000000000000
+      internalID: 4920555659952651543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_36
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 379
+        width: 10
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4aa793f9342510a90800000000000000
+      internalID: -7349502666504308060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_37
+      rect:
+        serializedVersion: 2
+        x: 885
+        y: 432
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dfbba65f22c54b50800000000000000
+      internalID: 6576876339417825236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_38
+      rect:
+        serializedVersion: 2
+        x: 885
+        y: 407
+        width: 28
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc164f9bfa4b54650800000000000000
+      internalID: 6216573527486915019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_39
+      rect:
+        serializedVersion: 2
+        x: 905
+        y: 401
+        width: 1262
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc63bce967b8cf240800000000000000
+      internalID: 4826886242220848843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_40
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 412
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5569ab385e1025f60800000000000000
+      internalID: 8021475971569456725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_41
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 464
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0944e1dfe7f03d6d0800000000000000
+      internalID: -2967010691420109680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_42
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 422
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d99bd407f1e074330800000000000000
+      internalID: 3694937547471698333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_43
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 461
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07bf15554ec1f2eb0800000000000000
+      internalID: -4742540115588285584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_44
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 414
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a28e50d496fc94af0800000000000000
+      internalID: -411569839756941270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_45
+      rect:
+        serializedVersion: 2
+        x: 935
+        y: 395
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d295676a7fcc1db0800000000000000
+      internalID: -4819749376565603625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_46
+      rect:
+        serializedVersion: 2
+        x: 955
+        y: 403
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41889082aadbd32a0800000000000000
+      internalID: -6756035327472072684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_47
+      rect:
+        serializedVersion: 2
+        x: 968
+        y: 386
+        width: 11
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d50dddf759c7aa930800000000000000
+      internalID: 4155270587739918429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_48
+      rect:
+        serializedVersion: 2
+        x: 974
+        y: 464
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 411f9b2f117a654a0800000000000000
+      internalID: -6604908107963698924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_49
+      rect:
+        serializedVersion: 2
+        x: 994
+        y: 396
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cbf23175e5df28d0800000000000000
+      internalID: -2868839256188322877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_50
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 414
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97078f4dfd530c430800000000000000
+      internalID: 3801097320967729273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_51
+      rect:
+        serializedVersion: 2
+        x: 1114
+        y: 429
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 454cb9bc488cf3db0800000000000000
+      internalID: -4809905404331178924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_52
+      rect:
+        serializedVersion: 2
+        x: 1143
+        y: 394
+        width: 21
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a065d8b1837637930800000000000000
+      internalID: 4139765973161694730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_53
+      rect:
+        serializedVersion: 2
+        x: 1153
+        y: 429
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e1ac2726611dc960800000000000000
+      internalID: 7623768874649690596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_54
+      rect:
+        serializedVersion: 2
+        x: 1161
+        y: 427
+        width: 25
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 273ddcc9e50e9cee0800000000000000
+      internalID: -1240213525401578638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_55
+      rect:
+        serializedVersion: 2
+        x: 1201
+        y: 439
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c32a43a541151370800000000000000
+      internalID: 8292553279662597056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_56
+      rect:
+        serializedVersion: 2
+        x: 1204
+        y: 449
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f29539746cc34ac20800000000000000
+      internalID: 3216762856151406895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_57
+      rect:
+        serializedVersion: 2
+        x: 1208
+        y: 434
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b85e93f3b7ece6b90800000000000000
+      internalID: -7246627721655491189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_58
+      rect:
+        serializedVersion: 2
+        x: 1235
+        y: 432
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45820452a5df61680800000000000000
+      internalID: -8784555459525728172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_59
+      rect:
+        serializedVersion: 2
+        x: 1260
+        y: 437
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0971680597c8372a0800000000000000
+      internalID: -6740889764573603952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_60
+      rect:
+        serializedVersion: 2
+        x: 1360
+        y: 396
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 589e36f64af113e10800000000000000
+      internalID: 2175554886100576645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_61
+      rect:
+        serializedVersion: 2
+        x: 1433
+        y: 352
+        width: 70
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3333e84c0338456a0800000000000000
+      internalID: -6461395319890496717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_62
+      rect:
+        serializedVersion: 2
+        x: 1435
+        y: 417
+        width: 39
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4d1b38846c8bd1d0800000000000000
+      internalID: -3324909536472785585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_63
+      rect:
+        serializedVersion: 2
+        x: 1472
+        y: 422
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 791cdabc61fe3de00800000000000000
+      internalID: 1068460417802420631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_64
+      rect:
+        serializedVersion: 2
+        x: 1484
+        y: 417
+        width: 19
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f74ee11f927548940800000000000000
+      internalID: 5297454899345155199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_65
+      rect:
+        serializedVersion: 2
+        x: 1486
+        y: 424
+        width: 32
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5eab09d8ebbbc4a60800000000000000
+      internalID: 7659703493343623909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_66
+      rect:
+        serializedVersion: 2
+        x: 1554
+        y: 424
+        width: 32
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7f398bb2ae5a8d40800000000000000
+      internalID: 5587382340730568574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_67
+      rect:
+        serializedVersion: 2
+        x: 1569
+        y: 417
+        width: 19
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa20cac041d685850800000000000000
+      internalID: 6365958006167569066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_68
+      rect:
+        serializedVersion: 2
+        x: 1569
+        y: 352
+        width: 70
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2764d63946180cff0800000000000000
+      internalID: -17872129539357070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_69
+      rect:
+        serializedVersion: 2
+        x: 1593
+        y: 422
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b358bcd9f1a3640a0800000000000000
+      internalID: -6897761871805577925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_70
+      rect:
+        serializedVersion: 2
+        x: 1598
+        y: 417
+        width: 39
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca30bcb9ee9ac7b20800000000000000
+      internalID: 3133566283024106412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_71
+      rect:
+        serializedVersion: 2
+        x: 1702
+        y: 396
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a52c767a01d60d430800000000000000
+      internalID: 3805661603423568474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_72
+      rect:
+        serializedVersion: 2
+        x: 1796
+        y: 437
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f647f8c92a9e0a940800000000000000
+      internalID: 5305497245663065199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_73
+      rect:
+        serializedVersion: 2
+        x: 1829
+        y: 432
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32ae76c7da9cb5ae0800000000000000
+      internalID: -1559431099000034781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_74
+      rect:
+        serializedVersion: 2
+        x: 1851
+        y: 434
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0476e43678705be80800000000000000
+      internalID: -8163610471471093952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_75
+      rect:
+        serializedVersion: 2
+        x: 1860
+        y: 449
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcc2fbf8cebb0fc50800000000000000
+      internalID: 6697059270598274251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_76
+      rect:
+        serializedVersion: 2
+        x: 1864
+        y: 439
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcf103d95c81b9400800000000000000
+      internalID: 331886234566664139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_77
+      rect:
+        serializedVersion: 2
+        x: 1878
+        y: 424
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 653b92be71d1acbf0800000000000000
+      internalID: -303398036327255210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_78
+      rect:
+        serializedVersion: 2
+        x: 1908
+        y: 429
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcdc0eed926a07f00800000000000000
+      internalID: 1112571806723657165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_79
+      rect:
+        serializedVersion: 2
+        x: 1908
+        y: 394
+        width: 21
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b932948099019fc30800000000000000
+      internalID: 4393561160931681179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_80
+      rect:
+        serializedVersion: 2
+        x: 1951
+        y: 429
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff5b4209114aa8190800000000000000
+      internalID: -7959368996084206081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_81
+      rect:
+        serializedVersion: 2
+        x: 2046
+        y: 414
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a63e07871990df90800000000000000
+      internalID: -6930871500194040155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_82
+      rect:
+        serializedVersion: 2
+        x: 2071
+        y: 396
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbbc37d06110fe5a0800000000000000
+      internalID: -6489967343790994501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_83
+      rect:
+        serializedVersion: 2
+        x: 2088
+        y: 464
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 881beb0fc2ae3e930800000000000000
+      internalID: 4171435158613701000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_84
+      rect:
+        serializedVersion: 2
+        x: 2093
+        y: 386
+        width: 11
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a1a0d17683b0c740800000000000000
+      internalID: 5170329762237817252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_85
+      rect:
+        serializedVersion: 2
+        x: 2110
+        y: 403
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4f33127b2be77e70800000000000000
+      internalID: 9113010942837473103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_86
+      rect:
+        serializedVersion: 2
+        x: 2122
+        y: 414
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9803d63053391a50800000000000000
+      internalID: 6492276757441480861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_87
+      rect:
+        serializedVersion: 2
+        x: 2122
+        y: 395
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29e4e43d899f27550800000000000000
+      internalID: 6157258075344359058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_88
+      rect:
+        serializedVersion: 2
+        x: 2127
+        y: 461
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db5d80f47c98f50d0800000000000000
+      internalID: -3431872901915552323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_89
+      rect:
+        serializedVersion: 2
+        x: 2130
+        y: 422
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5351c82d1e1052360800000000000000
+      internalID: 7144118453304825141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_90
+      rect:
+        serializedVersion: 2
+        x: 2142
+        y: 464
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acec1339711689d90800000000000000
+      internalID: -7090810859413188918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_91
+      rect:
+        serializedVersion: 2
+        x: 2142
+        y: 412
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e93c7f33db8ba1e0800000000000000
+      internalID: -2185499454738777630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_92
+      rect:
+        serializedVersion: 2
+        x: 2159
+        y: 407
+        width: 28
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0902ea42d748cff0800000000000000
+      internalID: -15683630170765043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_93
+      rect:
+        serializedVersion: 2
+        x: 2171
+        y: 432
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26344e67feed20760800000000000000
+      internalID: 7422740255933219682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_94
+      rect:
+        serializedVersion: 2
+        x: 2181
+        y: 483
+        width: 891
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8aebc0e1ed88e3220800000000000000
+      internalID: 2467560133413879464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_95
+      rect:
+        serializedVersion: 2
+        x: 2204
+        y: 379
+        width: 10
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90428bbf17e3f3fd0800000000000000
+      internalID: -2360099020443474935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_96
+      rect:
+        serializedVersion: 2
+        x: 2243
+        y: 403
+        width: 22
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8120143ec6cdcea60800000000000000
+      internalID: 7704775422751343128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_97
+      rect:
+        serializedVersion: 2
+        x: 2246
+        y: 396
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e657451f3027a7d70800000000000000
+      internalID: 9041664563159004526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_98
+      rect:
+        serializedVersion: 2
+        x: 2290
+        y: 414
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ecd3dd4e7c6cd310800000000000000
+      internalID: 1431138071324384480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_99
+      rect:
+        serializedVersion: 2
+        x: 2305
+        y: 473
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 756e079293175c570800000000000000
+      internalID: 8486313563171907159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_100
+      rect:
+        serializedVersion: 2
+        x: 2346
+        y: 423
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcd8091401b8d7900800000000000000
+      internalID: 683855620365913549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_101
+      rect:
+        serializedVersion: 2
+        x: 2359
+        y: 414
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a155c3b9a4fffe4a0800000000000000
+      internalID: -6561745436158438118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_102
+      rect:
+        serializedVersion: 2
+        x: 2371
+        y: 405
+        width: 19
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70079956db451f7d0800000000000000
+      internalID: -2886432713737670649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_103
+      rect:
+        serializedVersion: 2
+        x: 2400
+        y: 441
+        width: 42
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d8a51a6b2564e300800000000000000
+      internalID: 280460313941616850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_104
+      rect:
+        serializedVersion: 2
+        x: 2422
+        y: 473
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 009ab54d4b82fcd30800000000000000
+      internalID: 4453823313614711040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_105
+      rect:
+        serializedVersion: 2
+        x: 2425
+        y: 376
+        width: 38
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1a098bd7f74a3d90800000000000000
+      internalID: -7117297131239962082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_106
+      rect:
+        serializedVersion: 2
+        x: 2437
+        y: 422
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8cd9a884edaa0d00800000000000000
+      internalID: 939754669317151886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_107
+      rect:
+        serializedVersion: 2
+        x: 2442
+        y: 441
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46b845a8377240db0800000000000000
+      internalID: -4826689523438810268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_108
+      rect:
+        serializedVersion: 2
+        x: 2447
+        y: 392
+        width: 30
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03e3baddea610c470800000000000000
+      internalID: 8412749044227194416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_109
+      rect:
+        serializedVersion: 2
+        x: 2460
+        y: 454
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd5e7adbc68717a00800000000000000
+      internalID: 752515021181281756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_110
+      rect:
+        serializedVersion: 2
+        x: 2480
+        y: 401
+        width: 14
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 735b0fef740c80330800000000000000
+      internalID: 3677400511200408887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_111
+      rect:
+        serializedVersion: 2
+        x: 2497
+        y: 410
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 073ae845b95c3a410800000000000000
+      internalID: 1487249572891632496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_112
+      rect:
+        serializedVersion: 2
+        x: 2497
+        y: 396
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18ef406f2b69ba880800000000000000
+      internalID: -8598613368157962623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_113
+      rect:
+        serializedVersion: 2
+        x: 2539
+        y: 394
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43cb45319a753b220800000000000000
+      internalID: 2500438601806167092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_114
+      rect:
+        serializedVersion: 2
+        x: 2605
+        y: 379
+        width: 27
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b89d2979270f40ff0800000000000000
+      internalID: -70667319171163765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_115
+      rect:
+        serializedVersion: 2
+        x: 2654
+        y: 357
+        width: 52
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81b9649c31599ae40800000000000000
+      internalID: 5668225518236244760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_116
+      rect:
+        serializedVersion: 2
+        x: 2700
+        y: 454
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53d2700805e8e4430800000000000000
+      internalID: 3769106414552165685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_117
+      rect:
+        serializedVersion: 2
+        x: 2728
+        y: 444
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 564e93243cb92ceb0800000000000000
+      internalID: -4701023798089358235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_118
+      rect:
+        serializedVersion: 2
+        x: 2755
+        y: 427
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7431b1ea63b2d4950800000000000000
+      internalID: 6434846956431545159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_119
+      rect:
+        serializedVersion: 2
+        x: 2812
+        y: 414
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e1f99bb35dc5e1b0800000000000000
+      internalID: -5627866399816158748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_120
+      rect:
+        serializedVersion: 2
+        x: 2871
+        y: 417
+        width: 24
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ca24c414dfd68d90800000000000000
+      internalID: -7095738060901176640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_121
+      rect:
+        serializedVersion: 2
+        x: 2875
+        y: 434
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 030ab5251d87eb5f0800000000000000
+      internalID: -739020448416948176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_122
+      rect:
+        serializedVersion: 2
+        x: 2900
+        y: 473
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fadf89f8fed2c230800000000000000
+      internalID: 3657731008298474228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_123
+      rect:
+        serializedVersion: 2
+        x: 2907
+        y: 464
+        width: 19
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 433b7ee37396bd110800000000000000
+      internalID: 1286737804543898420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_124
+      rect:
+        serializedVersion: 2
+        x: 2907
+        y: 398
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62a7f0e0dabd0c0e0800000000000000
+      internalID: -2251558277373527514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_125
+      rect:
+        serializedVersion: 2
+        x: 2915
+        y: 424
+        width: 30
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a43e5ddf13785b80800000000000000
+      internalID: -8405842123791911776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_126
+      rect:
+        serializedVersion: 2
+        x: 2929
+        y: 444
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae9163c0322cda5c0800000000000000
+      internalID: -4202489421482288662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_127
+      rect:
+        serializedVersion: 2
+        x: 2951
+        y: 478
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ec22e1ee92d83020800000000000000
+      internalID: 2321837187745852644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_128
+      rect:
+        serializedVersion: 2
+        x: 3009
+        y: 456
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 748d57b89c202e9f0800000000000000
+      internalID: -440786748877449145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_129
+      rect:
+        serializedVersion: 2
+        x: 3067
+        y: 444
+        width: 5
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5ab2198d20dc9450800000000000000
+      internalID: 6096976889544620635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_130
+      rect:
+        serializedVersion: 2
+        x: 3067
+        y: 367
+        width: 5
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7251b4ebb3add730800000000000000
+      internalID: 4025553669330129534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_131
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 391
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8270933ab080dffc0800000000000000
+      internalID: -3459600092674586840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_132
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 375
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 057312fb37ab7f230800000000000000
+      internalID: 3672609027434559312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_133
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 371
+        width: 25
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 347926200d65126c0800000000000000
+      internalID: -4169956328575166653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_134
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 389
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ed8bc32209070140800000000000000
+      internalID: 4685723842097417696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_135
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 384
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c9887ea135cc7160800000000000000
+      internalID: 7024706335962335685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_136
+      rect:
+        serializedVersion: 2
+        x: 821
+        y: 389
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 826c4a4b495e52de0800000000000000
+      internalID: -1358427285733718488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_137
+      rect:
+        serializedVersion: 2
+        x: 2243
+        y: 389
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82a97317809835600800000000000000
+      internalID: 455858656646765096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_138
+      rect:
+        serializedVersion: 2
+        x: 2354
+        y: 384
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 279a789e32439e9e0800000000000000
+      internalID: -1591683664452277902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_139
+      rect:
+        serializedVersion: 2
+        x: 2361
+        y: 389
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de6ad07ae360d1860800000000000000
+      internalID: 7502159420429543149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_140
+      rect:
+        serializedVersion: 2
+        x: 2580
+        y: 371
+        width: 25
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41786328e421f5280800000000000000
+      internalID: -9052496597590046956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_141
+      rect:
+        serializedVersion: 2
+        x: 2628
+        y: 375
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d861ed6ea027cea20800000000000000
+      internalID: 3092972435245241997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_142
+      rect:
+        serializedVersion: 2
+        x: 2686
+        y: 391
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89fd2754b2b270b80800000000000000
+      internalID: -8428720712751849576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_143
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 362
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf287ad61028d9ab0800000000000000
+      internalID: -4999697068665109765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_144
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 358
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7823146c04614a010800000000000000
+      internalID: 1199107868247274119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_145
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 362
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60ea1022a73b25d20800000000000000
+      internalID: 3265870016934948358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_146
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 371
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbf66cc3d865e9f20800000000000000
+      internalID: 3431275130712911807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_147
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 373
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be005d605e8949460800000000000000
+      internalID: 7247585809775526123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_148
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 364
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 675937eab05fc58b0800000000000000
+      internalID: -5161981642353175178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_149
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 371
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63a4c534298853740800000000000000
+      internalID: 5131157512235272758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_150
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 379
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8242ead8df3b96b90800000000000000
+      internalID: -7248064223691004888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_151
+      rect:
+        serializedVersion: 2
+        x: 602
+        y: 359
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f056040a421e307d0800000000000000
+      internalID: -2953269383201266417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_152
+      rect:
+        serializedVersion: 2
+        x: 605
+        y: 324
+        width: 47
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5df1ba41a121e5100800000000000000
+      internalID: 98536145073938389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_153
+      rect:
+        serializedVersion: 2
+        x: 733
+        y: 371
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54db73f92b24c3870800000000000000
+      internalID: 8663873118096833861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_154
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 369
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcf2a2a04539ca8e0800000000000000
+      internalID: -1680806571758964785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_155
+      rect:
+        serializedVersion: 2
+        x: 972
+        y: 332
+        width: 51
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27c35e1029b64d570800000000000000
+      internalID: 8490529472341425266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_156
+      rect:
+        serializedVersion: 2
+        x: 1021
+        y: 374
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c05815eb3b634b9c0800000000000000
+      internalID: -3912442030658058996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_157
+      rect:
+        serializedVersion: 2
+        x: 1087
+        y: 344
+        width: 50
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d61cdc6e93cce460800000000000000
+      internalID: 7272402583495120599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_158
+      rect:
+        serializedVersion: 2
+        x: 1156
+        y: 381
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37774c5a138777460800000000000000
+      internalID: 7239387080651208563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_159
+      rect:
+        serializedVersion: 2
+        x: 1206
+        y: 340
+        width: 39
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75f1659ed8a5c6db0800000000000000
+      internalID: -4797359937504796841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_160
+      rect:
+        serializedVersion: 2
+        x: 1827
+        y: 340
+        width: 39
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f58d6a797feaec990800000000000000
+      internalID: -7363755962279733153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_161
+      rect:
+        serializedVersion: 2
+        x: 1910
+        y: 381
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e23d69d97b525130800000000000000
+      internalID: 3554003634845725417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_162
+      rect:
+        serializedVersion: 2
+        x: 1935
+        y: 344
+        width: 50
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec3c9341138107ac0800000000000000
+      internalID: -3859558281584720946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_163
+      rect:
+        serializedVersion: 2
+        x: 2044
+        y: 374
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2f4e3a83781da4d0800000000000000
+      internalID: -3121812082178240722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_164
+      rect:
+        serializedVersion: 2
+        x: 2049
+        y: 332
+        width: 51
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5e1bb7f726b0bb30800000000000000
+      internalID: 4301137926915038813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_165
+      rect:
+        serializedVersion: 2
+        x: 2117
+        y: 369
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e13541ed592e3be80800000000000000
+      internalID: -8163932566188698850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_166
+      rect:
+        serializedVersion: 2
+        x: 2324
+        y: 371
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cf3115f46fb926d0800000000000000
+      internalID: -3014668035218653239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_167
+      rect:
+        serializedVersion: 2
+        x: 2420
+        y: 324
+        width: 47
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce54d76806ecc2ec0800000000000000
+      internalID: -3590267888952588820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_168
+      rect:
+        serializedVersion: 2
+        x: 2460
+        y: 359
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7150b5b71ed926840800000000000000
+      internalID: 5215904910211220759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_169
+      rect:
+        serializedVersion: 2
+        x: 2539
+        y: 379
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6efc9bae756117100800000000000000
+      internalID: 103888833262243814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_170
+      rect:
+        serializedVersion: 2
+        x: 2579
+        y: 371
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab53e0a36cf418b60800000000000000
+      internalID: 7746560546850092474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_171
+      rect:
+        serializedVersion: 2
+        x: 2584
+        y: 364
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ad8c61a7153d20f0800000000000000
+      internalID: -1140196755046101594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_172
+      rect:
+        serializedVersion: 2
+        x: 2961
+        y: 373
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05f456420e4cbc340800000000000000
+      internalID: 4885214687775772496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_173
+      rect:
+        serializedVersion: 2
+        x: 2970
+        y: 362
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac9ef30a84808fd30800000000000000
+      internalID: 4465328138557057482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_174
+      rect:
+        serializedVersion: 2
+        x: 2972
+        y: 371
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53052a0dc01a5ca00800000000000000
+      internalID: 776203587203256373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_175
+      rect:
+        serializedVersion: 2
+        x: 3011
+        y: 358
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d2539f66572b02c0800000000000000
+      internalID: -4464431353415118121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_176
+      rect:
+        serializedVersion: 2
+        x: 3033
+        y: 362
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1c2bf671f7aef380800000000000000
+      internalID: -8935519955131356134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_177
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 342
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80473676a00dc3e00800000000000000
+      internalID: 1025923558236451848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_178
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 358
+        width: 30
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8060ad8625ad68b0800000000000000
+      internalID: -5157284413265911669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_179
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 309
+        width: 46
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e893f5465c9c8f3d0800000000000000
+      internalID: -3172564087852811890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_180
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 362
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd1bb52c54dafd8e0800000000000000
+      internalID: -1666422821978656293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_181
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 344
+        width: 20
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba66db3df74690240800000000000000
+      internalID: 4758444981469669035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_182
+      rect:
+        serializedVersion: 2
+        x: 1170
+        y: 362
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b060e15ea24971190800000000000000
+      internalID: -7991756101792168437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_183
+      rect:
+        serializedVersion: 2
+        x: 1896
+        y: 362
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f6a963f336fa0780800000000000000
+      internalID: -8715883425834621191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_184
+      rect:
+        serializedVersion: 2
+        x: 2492
+        y: 344
+        width: 20
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 577881deb61dad1d0800000000000000
+      internalID: -3325115113390176395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_185
+      rect:
+        serializedVersion: 2
+        x: 2524
+        y: 309
+        width: 46
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dcbefdfb18fc61c0800000000000000
+      internalID: -4508956327795573548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_186
+      rect:
+        serializedVersion: 2
+        x: 2561
+        y: 362
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfc79eb87282a1080800000000000000
+      internalID: -9216009537144128261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_187
+      rect:
+        serializedVersion: 2
+        x: 2885
+        y: 358
+        width: 30
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d01f3fcf6e68ebc00800000000000000
+      internalID: 918319700674605325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_188
+      rect:
+        serializedVersion: 2
+        x: 2994
+        y: 342
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ba3c7661d7ab0d00800000000000000
+      internalID: 940029465046301365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_189
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 340
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef859eaaba8e6f3a0800000000000000
+      internalID: -6631857577252005634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_190
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 315
+        width: 68
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc9c458ea1644c170800000000000000
+      internalID: 8197754303102110155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_191
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 342
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e2ec3dc3157550a0800000000000000
+      internalID: -6893474926712528155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_192
+      rect:
+        serializedVersion: 2
+        x: 689
+        y: 344
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71fa8fa7bede92790800000000000000
+      internalID: -7554245304301080809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_193
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 337
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b220324f8e2463550800000000000000
+      internalID: 6140168710262030891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_194
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 315
+        width: 27
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17d5d5ae5eaa185c0800000000000000
+      internalID: -4214899871785853583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_195
+      rect:
+        serializedVersion: 2
+        x: 745
+        y: 335
+        width: 39
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b0fa4358da9ce5b0800000000000000
+      internalID: -5337721204439846730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_196
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 322
+        width: 38
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4fbf8f7114e52e90800000000000000
+      internalID: -7050978877772939441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_197
+      rect:
+        serializedVersion: 2
+        x: 935
+        y: 315
+        width: 37
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2315fbd917a707200800000000000000
+      internalID: 175775013863903538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_198
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 325
+        width: 46
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb63c82e518e37960800000000000000
+      internalID: 7598672176996955836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_199
+      rect:
+        serializedVersion: 2
+        x: 1191
+        y: 335
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc59dcb2ab6e799d0800000000000000
+      internalID: -2767489758722681393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_200
+      rect:
+        serializedVersion: 2
+        x: 1257
+        y: 315
+        width: 30
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 673b652b0fe971720800000000000000
+      internalID: 2816894848564900726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_201
+      rect:
+        serializedVersion: 2
+        x: 1328
+        y: 338
+        width: 47
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62719305d6cdc2df0800000000000000
+      internalID: -203545521083050202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_202
+      rect:
+        serializedVersion: 2
+        x: 1435
+        y: 344
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc217818f1ca038d0800000000000000
+      internalID: -2868603711317929265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_203
+      rect:
+        serializedVersion: 2
+        x: 1442
+        y: 343
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 768a2b5e62ced7cb0800000000000000
+      internalID: -4864472370683664281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_204
+      rect:
+        serializedVersion: 2
+        x: 1622
+        y: 343
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b945e3c9437a90d0800000000000000
+      internalID: -3415290606750709323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_205
+      rect:
+        serializedVersion: 2
+        x: 1630
+        y: 344
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc143d7ebccfba350800000000000000
+      internalID: 6029190478863483343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_206
+      rect:
+        serializedVersion: 2
+        x: 1697
+        y: 338
+        width: 47
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 805b2705cd4cc4630800000000000000
+      internalID: 3912718626799662344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_207
+      rect:
+        serializedVersion: 2
+        x: 1785
+        y: 315
+        width: 30
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f45915d78ac232170800000000000000
+      internalID: 8152408852639356239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_208
+      rect:
+        serializedVersion: 2
+        x: 1869
+        y: 335
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8804fb48265133e20800000000000000
+      internalID: 3329028062435033224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_209
+      rect:
+        serializedVersion: 2
+        x: 1985
+        y: 325
+        width: 46
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 761043aa80a14aa90800000000000000
+      internalID: -7303684071170506393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_210
+      rect:
+        serializedVersion: 2
+        x: 2100
+        y: 315
+        width: 37
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0649463d9f9d1f2d0800000000000000
+      internalID: -3246574189340748704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_211
+      rect:
+        serializedVersion: 2
+        x: 2171
+        y: 322
+        width: 38
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc3d59f94fe6cd760800000000000000
+      internalID: 7483978677711393739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_212
+      rect:
+        serializedVersion: 2
+        x: 2288
+        y: 335
+        width: 39
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 700756cebfe9cdc90800000000000000
+      internalID: -7143660104076398585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_213
+      rect:
+        serializedVersion: 2
+        x: 2344
+        y: 315
+        width: 27
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a90b2caa19cadaef0800000000000000
+      internalID: -95230275469791078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_214
+      rect:
+        serializedVersion: 2
+        x: 2366
+        y: 337
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e04c1fde9c8eaed70800000000000000
+      internalID: 9073320353269400590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_215
+      rect:
+        serializedVersion: 2
+        x: 2376
+        y: 344
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79cac6a6bb4e80ce0800000000000000
+      internalID: -1438648587349349225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_216
+      rect:
+        serializedVersion: 2
+        x: 2497
+        y: 342
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ae5ebfdcab9a7ab0800000000000000
+      internalID: -5009520468705780056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_217
+      rect:
+        serializedVersion: 2
+        x: 2741
+        y: 315
+        width: 68
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6bce110f07a3db10800000000000000
+      internalID: 2005129941995146090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_218
+      rect:
+        serializedVersion: 2
+        x: 2912
+        y: 340
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b4c29668334d5fa0800000000000000
+      internalID: -5810414034719947598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_219
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 331
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c413033f5faf013e0800000000000000
+      internalID: -2084890693218586292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_220
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 315
+        width: 48
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a539759e6f6dab80800000000000000
+      internalID: -8381920810721790557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_221
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 308
+        width: 34
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94e725470171c0bd0800000000000000
+      internalID: -2662727920244326839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_222
+      rect:
+        serializedVersion: 2
+        x: 694
+        y: 330
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a95f1fb738f14de0800000000000000
+      internalID: -1350525494921045592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_223
+      rect:
+        serializedVersion: 2
+        x: 1218
+        y: 322
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b48e547392248fb0800000000000000
+      internalID: -4646550898831620941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_224
+      rect:
+        serializedVersion: 2
+        x: 1292
+        y: 325
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 769214bac70a3b510800000000000000
+      internalID: 1563769952937257319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_225
+      rect:
+        serializedVersion: 2
+        x: 1402
+        y: 322
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2515bf91a05a7b6b0800000000000000
+      internalID: -5280570575264460462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_226
+      rect:
+        serializedVersion: 2
+        x: 1422
+        y: 330
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38ce3f655d8c719c0800000000000000
+      internalID: -3956472929009275773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_227
+      rect:
+        serializedVersion: 2
+        x: 1437
+        y: 335
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2c7cfb0f2d1cc800800000000000000
+      internalID: 633913735454161966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_228
+      rect:
+        serializedVersion: 2
+        x: 1627
+        y: 335
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93dcf37b361e2c150800000000000000
+      internalID: 5891519080946453817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_229
+      rect:
+        serializedVersion: 2
+        x: 1642
+        y: 330
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f122fffb566054a60800000000000000
+      internalID: 7657533775496028703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_230
+      rect:
+        serializedVersion: 2
+        x: 1662
+        y: 322
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de2832d64e65cf5a0800000000000000
+      internalID: -6486213824236780819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_231
+      rect:
+        serializedVersion: 2
+        x: 1773
+        y: 325
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e14dba4bae4a93500800000000000000
+      internalID: 376513371822609438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_232
+      rect:
+        serializedVersion: 2
+        x: 1839
+        y: 322
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac8a64b8c264f99a0800000000000000
+      internalID: -6224179002873567030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_233
+      rect:
+        serializedVersion: 2
+        x: 2371
+        y: 330
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f8e98d7057172100800000000000000
+      internalID: 83060752600656118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_234
+      rect:
+        serializedVersion: 2
+        x: 2497
+        y: 308
+        width: 34
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5a31e9f07d488210800000000000000
+      internalID: 1335402437139315291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_235
+      rect:
+        serializedVersion: 2
+        x: 2671
+        y: 315
+        width: 48
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12a2870712fb63c30800000000000000
+      internalID: 4338865441359800865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_236
+      rect:
+        serializedVersion: 2
+        x: 2736
+        y: 331
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06a49b46dbddbecb0800000000000000
+      internalID: -4833525969543673248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_237
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 3072
+        height: 330
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d325d9a0a4a2923e0800000000000000
+      internalID: -2078083255560744387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_238
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 315
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e76c0687eddcf1950800000000000000
+      internalID: 6422077949039658622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_239
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 322
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3751ccfa477b12510800000000000000
+      internalID: 1522699860821415283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_240
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 325
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de2dd998b2a3edee0800000000000000
+      internalID: -1234485289186110739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_241
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 299
+        width: 29
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0887587eab0c35350800000000000000
+      internalID: 6004354637195737216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_242
+      rect:
+        serializedVersion: 2
+        x: 1827
+        y: 299
+        width: 29
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaef778901c2e5b20800000000000000
+      internalID: 3124983641230802606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_243
+      rect:
+        serializedVersion: 2
+        x: 2368
+        y: 325
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfdac679c1c550770800000000000000
+      internalID: 8576362343266299387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_244
+      rect:
+        serializedVersion: 2
+        x: 2381
+        y: 322
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edae0b3d9c8578e00800000000000000
+      internalID: 1046903062250187486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_245
+      rect:
+        serializedVersion: 2
+        x: 2390
+        y: 315
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a285680bb038f8a0800000000000000
+      internalID: -6271208901255527775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_246
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 303
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5a2a9f5cfcfd9670800000000000000
+      internalID: 8547265828684966493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_247
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 293
+        width: 83
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a1c0364268db74d0800000000000000
+      internalID: -3135674798937423452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_248
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 300
+        width: 19
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d93ab944d8369df40800000000000000
+      internalID: 5753739457335108509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_249
+      rect:
+        serializedVersion: 2
+        x: 636
+        y: 309
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b798203e9ff028a10800000000000000
+      internalID: 1910106757888379259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_250
+      rect:
+        serializedVersion: 2
+        x: 718
+        y: 303
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10d991ddc2c5b2d00800000000000000
+      internalID: 948953494249381121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_251
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 295
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a67d853a1bf01600800000000000000
+      internalID: 437125253841122976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_252
+      rect:
+        serializedVersion: 2
+        x: 846
+        y: 309
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dfe9d7ab28bad260800000000000000
+      internalID: 7123208258279043028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_253
+      rect:
+        serializedVersion: 2
+        x: 925
+        y: 305
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c51bde766870d6b30800000000000000
+      internalID: 4282087094549852508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_254
+      rect:
+        serializedVersion: 2
+        x: 982
+        y: 276
+        width: 46
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36224f05d486ccfc0800000000000000
+      internalID: -3473286531329547677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_255
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 305
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 888dabd3a361cc8c0800000000000000
+      internalID: -3977779931475421048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_256
+      rect:
+        serializedVersion: 2
+        x: 1903
+        y: 305
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6cb269a36edc5870800000000000000
+      internalID: 8673051502033681516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_257
+      rect:
+        serializedVersion: 2
+        x: 2044
+        y: 276
+        width: 46
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 794fef307711f0de0800000000000000
+      internalID: -1364852959204150121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_258
+      rect:
+        serializedVersion: 2
+        x: 2132
+        y: 305
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 353fe079eac249380800000000000000
+      internalID: -8965491829817543853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_259
+      rect:
+        serializedVersion: 2
+        x: 2214
+        y: 309
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41fcdc3e42bfe3ad0800000000000000
+      internalID: -2720460989025890540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_260
+      rect:
+        serializedVersion: 2
+        x: 2243
+        y: 295
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfc84d0e48f2b6e80800000000000000
+      internalID: -8184395650061529860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_261
+      rect:
+        serializedVersion: 2
+        x: 2344
+        y: 303
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 951cd5b148421f9f0800000000000000
+      internalID: -436527539064815271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_262
+      rect:
+        serializedVersion: 2
+        x: 2427
+        y: 309
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcdf046eb4de0c310800000000000000
+      internalID: 1423398392490425803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_263
+      rect:
+        serializedVersion: 2
+        x: 2485
+        y: 300
+        width: 19
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b730c60d8b48c230800000000000000
+      internalID: 3659257766314260405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_264
+      rect:
+        serializedVersion: 2
+        x: 2539
+        y: 293
+        width: 83
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 542c084c07ca5a300800000000000000
+      internalID: 262805753604129349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Intermediaria_265
+      rect:
+        serializedVersion: 2
+        x: 2888
+        y: 303
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72e9973fb98f038c0800000000000000
+      internalID: -4021441118553399769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      02_Intermediaria_0: -8952863679725856547
+      02_Intermediaria_1: 81258948374960492
+      02_Intermediaria_10: -4201296090663122498
+      02_Intermediaria_100: 683855620365913549
+      02_Intermediaria_101: -6561745436158438118
+      02_Intermediaria_102: -2886432713737670649
+      02_Intermediaria_103: 280460313941616850
+      02_Intermediaria_104: 4453823313614711040
+      02_Intermediaria_105: -7117297131239962082
+      02_Intermediaria_106: 939754669317151886
+      02_Intermediaria_107: -4826689523438810268
+      02_Intermediaria_108: 8412749044227194416
+      02_Intermediaria_109: 752515021181281756
+      02_Intermediaria_11: -6226205966448937076
+      02_Intermediaria_110: 3677400511200408887
+      02_Intermediaria_111: 1487249572891632496
+      02_Intermediaria_112: -8598613368157962623
+      02_Intermediaria_113: 2500438601806167092
+      02_Intermediaria_114: -70667319171163765
+      02_Intermediaria_115: 5668225518236244760
+      02_Intermediaria_116: 3769106414552165685
+      02_Intermediaria_117: -4701023798089358235
+      02_Intermediaria_118: 6434846956431545159
+      02_Intermediaria_119: -5627866399816158748
+      02_Intermediaria_12: -1376453710267333823
+      02_Intermediaria_120: -7095738060901176640
+      02_Intermediaria_121: -739020448416948176
+      02_Intermediaria_122: 3657731008298474228
+      02_Intermediaria_123: 1286737804543898420
+      02_Intermediaria_124: -2251558277373527514
+      02_Intermediaria_125: -8405842123791911776
+      02_Intermediaria_126: -4202489421482288662
+      02_Intermediaria_127: 2321837187745852644
+      02_Intermediaria_128: -440786748877449145
+      02_Intermediaria_129: 6096976889544620635
+      02_Intermediaria_13: 6960830964987927027
+      02_Intermediaria_130: 4025553669330129534
+      02_Intermediaria_131: -3459600092674586840
+      02_Intermediaria_132: 3672609027434559312
+      02_Intermediaria_133: -4169956328575166653
+      02_Intermediaria_134: 4685723842097417696
+      02_Intermediaria_135: 7024706335962335685
+      02_Intermediaria_136: -1358427285733718488
+      02_Intermediaria_137: 455858656646765096
+      02_Intermediaria_138: -1591683664452277902
+      02_Intermediaria_139: 7502159420429543149
+      02_Intermediaria_14: -888920581206300138
+      02_Intermediaria_140: -9052496597590046956
+      02_Intermediaria_141: 3092972435245241997
+      02_Intermediaria_142: -8428720712751849576
+      02_Intermediaria_143: -4999697068665109765
+      02_Intermediaria_144: 1199107868247274119
+      02_Intermediaria_145: 3265870016934948358
+      02_Intermediaria_146: 3431275130712911807
+      02_Intermediaria_147: 7247585809775526123
+      02_Intermediaria_148: -5161981642353175178
+      02_Intermediaria_149: 5131157512235272758
+      02_Intermediaria_15: 3819245160195380156
+      02_Intermediaria_150: -7248064223691004888
+      02_Intermediaria_151: -2953269383201266417
+      02_Intermediaria_152: 98536145073938389
+      02_Intermediaria_153: 8663873118096833861
+      02_Intermediaria_154: -1680806571758964785
+      02_Intermediaria_155: 8490529472341425266
+      02_Intermediaria_156: -3912442030658058996
+      02_Intermediaria_157: 7272402583495120599
+      02_Intermediaria_158: 7239387080651208563
+      02_Intermediaria_159: -4797359937504796841
+      02_Intermediaria_16: 5871030723053049374
+      02_Intermediaria_160: -7363755962279733153
+      02_Intermediaria_161: 3554003634845725417
+      02_Intermediaria_162: -3859558281584720946
+      02_Intermediaria_163: -3121812082178240722
+      02_Intermediaria_164: 4301137926915038813
+      02_Intermediaria_165: -8163932566188698850
+      02_Intermediaria_166: -3014668035218653239
+      02_Intermediaria_167: -3590267888952588820
+      02_Intermediaria_168: 5215904910211220759
+      02_Intermediaria_169: 103888833262243814
+      02_Intermediaria_17: 8929175775593456279
+      02_Intermediaria_170: 7746560546850092474
+      02_Intermediaria_171: -1140196755046101594
+      02_Intermediaria_172: 4885214687775772496
+      02_Intermediaria_173: 4465328138557057482
+      02_Intermediaria_174: 776203587203256373
+      02_Intermediaria_175: -4464431353415118121
+      02_Intermediaria_176: -8935519955131356134
+      02_Intermediaria_177: 1025923558236451848
+      02_Intermediaria_178: -5157284413265911669
+      02_Intermediaria_179: -3172564087852811890
+      02_Intermediaria_18: 8666643002249516376
+      02_Intermediaria_180: -1666422821978656293
+      02_Intermediaria_181: 4758444981469669035
+      02_Intermediaria_182: -7991756101792168437
+      02_Intermediaria_183: -8715883425834621191
+      02_Intermediaria_184: -3325115113390176395
+      02_Intermediaria_185: -4508956327795573548
+      02_Intermediaria_186: -9216009537144128261
+      02_Intermediaria_187: 918319700674605325
+      02_Intermediaria_188: 940029465046301365
+      02_Intermediaria_189: -6631857577252005634
+      02_Intermediaria_19: 5488546876211105011
+      02_Intermediaria_190: 8197754303102110155
+      02_Intermediaria_191: -6893474926712528155
+      02_Intermediaria_192: -7554245304301080809
+      02_Intermediaria_193: 6140168710262030891
+      02_Intermediaria_194: -4214899871785853583
+      02_Intermediaria_195: -5337721204439846730
+      02_Intermediaria_196: -7050978877772939441
+      02_Intermediaria_197: 175775013863903538
+      02_Intermediaria_198: 7598672176996955836
+      02_Intermediaria_199: -2767489758722681393
+      02_Intermediaria_2: 6038550010685141101
+      02_Intermediaria_20: 6330145525973684048
+      02_Intermediaria_200: 2816894848564900726
+      02_Intermediaria_201: -203545521083050202
+      02_Intermediaria_202: -2868603711317929265
+      02_Intermediaria_203: -4864472370683664281
+      02_Intermediaria_204: -3415290606750709323
+      02_Intermediaria_205: 6029190478863483343
+      02_Intermediaria_206: 3912718626799662344
+      02_Intermediaria_207: 8152408852639356239
+      02_Intermediaria_208: 3329028062435033224
+      02_Intermediaria_209: -7303684071170506393
+      02_Intermediaria_21: -667679083812882673
+      02_Intermediaria_210: -3246574189340748704
+      02_Intermediaria_211: 7483978677711393739
+      02_Intermediaria_212: -7143660104076398585
+      02_Intermediaria_213: -95230275469791078
+      02_Intermediaria_214: 9073320353269400590
+      02_Intermediaria_215: -1438648587349349225
+      02_Intermediaria_216: -5009520468705780056
+      02_Intermediaria_217: 2005129941995146090
+      02_Intermediaria_218: -5810414034719947598
+      02_Intermediaria_219: -2084890693218586292
+      02_Intermediaria_22: 2238481342873793831
+      02_Intermediaria_220: -8381920810721790557
+      02_Intermediaria_221: -2662727920244326839
+      02_Intermediaria_222: -1350525494921045592
+      02_Intermediaria_223: -4646550898831620941
+      02_Intermediaria_224: 1563769952937257319
+      02_Intermediaria_225: -5280570575264460462
+      02_Intermediaria_226: -3956472929009275773
+      02_Intermediaria_227: 633913735454161966
+      02_Intermediaria_228: 5891519080946453817
+      02_Intermediaria_229: 7657533775496028703
+      02_Intermediaria_23: 1046687424749925884
+      02_Intermediaria_230: -6486213824236780819
+      02_Intermediaria_231: 376513371822609438
+      02_Intermediaria_232: -6224179002873567030
+      02_Intermediaria_233: 83060752600656118
+      02_Intermediaria_234: 1335402437139315291
+      02_Intermediaria_235: 4338865441359800865
+      02_Intermediaria_236: -4833525969543673248
+      02_Intermediaria_237: -2078083255560744387
+      02_Intermediaria_238: 6422077949039658622
+      02_Intermediaria_239: 1522699860821415283
+      02_Intermediaria_24: 724518927695418093
+      02_Intermediaria_240: -1234485289186110739
+      02_Intermediaria_241: 6004354637195737216
+      02_Intermediaria_242: 3124983641230802606
+      02_Intermediaria_243: 8576362343266299387
+      02_Intermediaria_244: 1046903062250187486
+      02_Intermediaria_245: -6271208901255527775
+      02_Intermediaria_246: 8547265828684966493
+      02_Intermediaria_247: -3135674798937423452
+      02_Intermediaria_248: 5753739457335108509
+      02_Intermediaria_249: 1910106757888379259
+      02_Intermediaria_25: -8251390819294076225
+      02_Intermediaria_250: 948953494249381121
+      02_Intermediaria_251: 437125253841122976
+      02_Intermediaria_252: 7123208258279043028
+      02_Intermediaria_253: 4282087094549852508
+      02_Intermediaria_254: -3473286531329547677
+      02_Intermediaria_255: -3977779931475421048
+      02_Intermediaria_256: 8673051502033681516
+      02_Intermediaria_257: -1364852959204150121
+      02_Intermediaria_258: -8965491829817543853
+      02_Intermediaria_259: -2720460989025890540
+      02_Intermediaria_26: 8149783954994573326
+      02_Intermediaria_260: -8184395650061529860
+      02_Intermediaria_261: -436527539064815271
+      02_Intermediaria_262: 1423398392490425803
+      02_Intermediaria_263: 3659257766314260405
+      02_Intermediaria_264: 262805753604129349
+      02_Intermediaria_265: -4021441118553399769
+      02_Intermediaria_27: 432149808701249034
+      02_Intermediaria_28: 924194598345601803
+      02_Intermediaria_29: -6754938208914826456
+      02_Intermediaria_3: 593553869013966552
+      02_Intermediaria_30: 3362479294736623653
+      02_Intermediaria_31: -701964065107644505
+      02_Intermediaria_32: 4725122671753949387
+      02_Intermediaria_33: -7747455165077364326
+      02_Intermediaria_34: -3036775721507757343
+      02_Intermediaria_35: 4920555659952651543
+      02_Intermediaria_36: -7349502666504308060
+      02_Intermediaria_37: 6576876339417825236
+      02_Intermediaria_38: 6216573527486915019
+      02_Intermediaria_39: 4826886242220848843
+      02_Intermediaria_4: -6267856625714669735
+      02_Intermediaria_40: 8021475971569456725
+      02_Intermediaria_41: -2967010691420109680
+      02_Intermediaria_42: 3694937547471698333
+      02_Intermediaria_43: -4742540115588285584
+      02_Intermediaria_44: -411569839756941270
+      02_Intermediaria_45: -4819749376565603625
+      02_Intermediaria_46: -6756035327472072684
+      02_Intermediaria_47: 4155270587739918429
+      02_Intermediaria_48: -6604908107963698924
+      02_Intermediaria_49: -2868839256188322877
+      02_Intermediaria_5: 7463952483124881451
+      02_Intermediaria_50: 3801097320967729273
+      02_Intermediaria_51: -4809905404331178924
+      02_Intermediaria_52: 4139765973161694730
+      02_Intermediaria_53: 7623768874649690596
+      02_Intermediaria_54: -1240213525401578638
+      02_Intermediaria_55: 8292553279662597056
+      02_Intermediaria_56: 3216762856151406895
+      02_Intermediaria_57: -7246627721655491189
+      02_Intermediaria_58: -8784555459525728172
+      02_Intermediaria_59: -6740889764573603952
+      02_Intermediaria_6: 8949915993651255065
+      02_Intermediaria_60: 2175554886100576645
+      02_Intermediaria_61: -6461395319890496717
+      02_Intermediaria_62: -3324909536472785585
+      02_Intermediaria_63: 1068460417802420631
+      02_Intermediaria_64: 5297454899345155199
+      02_Intermediaria_65: 7659703493343623909
+      02_Intermediaria_66: 5587382340730568574
+      02_Intermediaria_67: 6365958006167569066
+      02_Intermediaria_68: -17872129539357070
+      02_Intermediaria_69: -6897761871805577925
+      02_Intermediaria_7: 6252184588234821889
+      02_Intermediaria_70: 3133566283024106412
+      02_Intermediaria_71: 3805661603423568474
+      02_Intermediaria_72: 5305497245663065199
+      02_Intermediaria_73: -1559431099000034781
+      02_Intermediaria_74: -8163610471471093952
+      02_Intermediaria_75: 6697059270598274251
+      02_Intermediaria_76: 331886234566664139
+      02_Intermediaria_77: -303398036327255210
+      02_Intermediaria_78: 1112571806723657165
+      02_Intermediaria_79: 4393561160931681179
+      02_Intermediaria_8: -5609810317172186986
+      02_Intermediaria_80: -7959368996084206081
+      02_Intermediaria_81: -6930871500194040155
+      02_Intermediaria_82: -6489967343790994501
+      02_Intermediaria_83: 4171435158613701000
+      02_Intermediaria_84: 5170329762237817252
+      02_Intermediaria_85: 9113010942837473103
+      02_Intermediaria_86: 6492276757441480861
+      02_Intermediaria_87: 6157258075344359058
+      02_Intermediaria_88: -3431872901915552323
+      02_Intermediaria_89: 7144118453304825141
+      02_Intermediaria_9: -531593185299102032
+      02_Intermediaria_90: -7090810859413188918
+      02_Intermediaria_91: -2185499454738777630
+      02_Intermediaria_92: -15683630170765043
+      02_Intermediaria_93: 7422740255933219682
+      02_Intermediaria_94: 2467560133413879464
+      02_Intermediaria_95: -2360099020443474935
+      02_Intermediaria_96: 7704775422751343128
+      02_Intermediaria_97: 9041664563159004526
+      02_Intermediaria_98: 1431138071324384480
+      02_Intermediaria_99: 8486313563171907159
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

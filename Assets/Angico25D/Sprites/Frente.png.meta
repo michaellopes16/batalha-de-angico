@@ -1,0 +1,2273 @@
+fileFormatVersion: 2
+guid: fb041a202b7d8de4e94f70f37b4bac27
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8822703049168019118
+    second: Frente_0
+  - first:
+      213: -280612411676225550
+    second: Frente_1
+  - first:
+      213: -1912988380760335533
+    second: Frente_2
+  - first:
+      213: -6584694256860116166
+    second: Frente_3
+  - first:
+      213: -4148293223632280729
+    second: Frente_4
+  - first:
+      213: 2276857238422030245
+    second: Frente_5
+  - first:
+      213: 328095817066878216
+    second: Frente_6
+  - first:
+      213: 4500773655085970607
+    second: Frente_7
+  - first:
+      213: 143303435252181678
+    second: Frente_8
+  - first:
+      213: -7890609865874164393
+    second: Frente_9
+  - first:
+      213: -4830366331073119996
+    second: Frente_10
+  - first:
+      213: -4288255891796324774
+    second: Frente_11
+  - first:
+      213: -6598698507552006260
+    second: Frente_12
+  - first:
+      213: 6685421875357087735
+    second: Frente_13
+  - first:
+      213: -3665428436681170076
+    second: Frente_14
+  - first:
+      213: -1915479577748235232
+    second: Frente_15
+  - first:
+      213: -4843377556524524812
+    second: Frente_16
+  - first:
+      213: -1454171804214263943
+    second: Frente_17
+  - first:
+      213: -1284318010883919092
+    second: Frente_18
+  - first:
+      213: -5208271538467472049
+    second: Frente_19
+  - first:
+      213: 8135792994801335606
+    second: Frente_20
+  - first:
+      213: -5949239572143359199
+    second: Frente_21
+  - first:
+      213: -8348022518885925441
+    second: Frente_22
+  - first:
+      213: 5201532340196344460
+    second: Frente_23
+  - first:
+      213: -7132985647373528801
+    second: Frente_24
+  - first:
+      213: -5497094440815169033
+    second: Frente_25
+  - first:
+      213: -4001173034774527119
+    second: Frente_26
+  - first:
+      213: -8911832741463993507
+    second: Frente_27
+  - first:
+      213: -8982826507816268963
+    second: Frente_28
+  - first:
+      213: 1729119084135626449
+    second: Frente_29
+  - first:
+      213: -5357598514923058139
+    second: Frente_30
+  - first:
+      213: -2633419390310673294
+    second: Frente_31
+  - first:
+      213: -3667393985319684812
+    second: Frente_32
+  - first:
+      213: -9017902372095268903
+    second: Frente_33
+  - first:
+      213: 2173964515349087540
+    second: Frente_34
+  - first:
+      213: -8321779283930654074
+    second: Frente_35
+  - first:
+      213: -1102162922174937362
+    second: Frente_36
+  - first:
+      213: -8876453224483711050
+    second: Frente_37
+  - first:
+      213: -4795939711648688473
+    second: Frente_38
+  - first:
+      213: 6739031699806535203
+    second: Frente_39
+  - first:
+      213: -1455933812215965080
+    second: Frente_40
+  - first:
+      213: 2735302625344963895
+    second: Frente_41
+  - first:
+      213: 2522042926603647259
+    second: Frente_42
+  - first:
+      213: 4441656278968684288
+    second: Frente_43
+  - first:
+      213: -2127875969827602328
+    second: Frente_44
+  - first:
+      213: 3325161758204257834
+    second: Frente_45
+  - first:
+      213: 8307725505091235502
+    second: Frente_46
+  - first:
+      213: 2710586846336531409
+    second: Frente_47
+  - first:
+      213: -1219595362214701717
+    second: Frente_48
+  - first:
+      213: 7229666706277758366
+    second: Frente_49
+  - first:
+      213: 19692461710577271
+    second: Frente_50
+  - first:
+      213: -2860618093100880725
+    second: Frente_51
+  - first:
+      213: -6554253585007230045
+    second: Frente_52
+  - first:
+      213: 3902141031091630947
+    second: Frente_53
+  - first:
+      213: -7692421667977775896
+    second: Frente_54
+  - first:
+      213: 4420026296224074178
+    second: Frente_55
+  - first:
+      213: 2397687956457778957
+    second: Frente_56
+  - first:
+      213: 8453258500502393003
+    second: Frente_57
+  - first:
+      213: -5809954204375071207
+    second: Frente_58
+  - first:
+      213: 8792463221889105756
+    second: Frente_59
+  - first:
+      213: 5025120241714158748
+    second: Frente_60
+  - first:
+      213: 366696855655295857
+    second: Frente_61
+  - first:
+      213: 9172133724581644776
+    second: Frente_62
+  - first:
+      213: 8537511074370516262
+    second: Frente_63
+  - first:
+      213: -1632665950758242880
+    second: Frente_64
+  - first:
+      213: 2446358415625576957
+    second: Frente_65
+  - first:
+      213: 7111107167375909625
+    second: Frente_66
+  - first:
+      213: 3631449825062246902
+    second: Frente_67
+  - first:
+      213: -3197425491787603632
+    second: Frente_68
+  - first:
+      213: 8595514791962572847
+    second: Frente_69
+  - first:
+      213: -7184990130236368915
+    second: Frente_70
+  - first:
+      213: -8820011044818019577
+    second: Frente_71
+  - first:
+      213: -7139772136738825418
+    second: Frente_72
+  - first:
+      213: 2644991831806448564
+    second: Frente_73
+  - first:
+      213: 5734944419040868777
+    second: Frente_74
+  - first:
+      213: 5966796048240381092
+    second: Frente_75
+  - first:
+      213: -2104633017238898431
+    second: Frente_76
+  - first:
+      213: -7512320261568148616
+    second: Frente_77
+  - first:
+      213: 8022238881798730951
+    second: Frente_78
+  - first:
+      213: 1622856104225994295
+    second: Frente_79
+  - first:
+      213: -881194823740079650
+    second: Frente_80
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Win64
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Frente_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 278
+        height: 1402
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 251a59b42567f8580800000000000000
+      internalID: -8822703049168019118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frente_1
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 17
+        width: 321
+        height: 1385
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ff09729f701b1cf0800000000000000
+      internalID: -280612411676225550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frente_2
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 1276
+        width: 25
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35b94510433b375e0800000000000000
+      internalID: -1912988380760335533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frente_3
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 39
+        width: 286
+        height: 1363
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3b4c49e5777e94a0800000000000000
+      internalID: -6584694256860116166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frente_4
+      rect:
+        serializedVersion: 2
+        x: 799
+        y: 1274
+        width: 36
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 763ec3daa4d4e66c0800000000000000
+      internalID: -4148293223632280729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frente_5
+      rect:
+        serializedVersion: 2
+        x: 831
+        y: 565
+        width: 277
+        height: 837
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a70c645895099f10800000000000000
+      internalID: 2276857238422030245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frente_6
+      rect:
+        serializedVersion: 2
+        x: 581
+        y: 1123
+        width: 31
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80510944861ad8400800000000000000
+      internalID: 328095817066878216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frente_7
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 1079
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa4f5dd0bc5f57e30800000000000000
+      internalID: 4500773655085970607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frente_8
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 1065
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaaac4117bd1df100800000000000000
+      internalID: 143303435252181678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frente_9
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 1070
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 755b06b122cee7290800000000000000
+      internalID: -7890609865874164393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frente_10
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 1034
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 409316d0a6717fcb0800000000000000
+      internalID: -4830366331073119996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frente_11
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 1056
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5e018f8cfd0d74c0800000000000000
+      internalID: -4288255891796324774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frente_12
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 990
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8f56753ba6bc64a0800000000000000
+      internalID: -6598698507552006260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frente_13
+      rect:
+        serializedVersion: 2
+        x: 823
+        y: 970
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f7f84656c367cc50800000000000000
+      internalID: 6685421875357087735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frente_14
+      rect:
+        serializedVersion: 2
+        x: 855
+        y: 936
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 463e002d148c12dc0800000000000000
+      internalID: -3665428436681170076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frente_15
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 774
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02c1dc10979da65e0800000000000000
+      internalID: -1915479577748235232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frente_16
+      rect:
+        serializedVersion: 2
+        x: 855
+        y: 774
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fa914e06cdd8ccb0800000000000000
+      internalID: -4843377556524524812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frente_17
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 740
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97f7b67d27eb1dbe0800000000000000
+      internalID: -1454171804214263943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frente_18
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 740
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c03b0aed29f2d2ee0800000000000000
+      internalID: -1284318010883919092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frente_19
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 724
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4d7edf51a088b7b0800000000000000
+      internalID: -5208271538467472049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frente_20
+      rect:
+        serializedVersion: 2
+        x: 813
+        y: 722
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63dbe3d9f9428e070800000000000000
+      internalID: 8135792994801335606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frente_21
+      rect:
+        serializedVersion: 2
+        x: 821
+        y: 708
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12bb2ba212e007da0800000000000000
+      internalID: -5949239572143359199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frente_22
+      rect:
+        serializedVersion: 2
+        x: 823
+        y: 722
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbdb7d0bfbdd52c80800000000000000
+      internalID: -8348022518885925441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frente_23
+      rect:
+        serializedVersion: 2
+        x: 833
+        y: 684
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c820c11ca1e8f2840800000000000000
+      internalID: 5201532340196344460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frente_24
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 664
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f11575c885b820d90800000000000000
+      internalID: -7132985647373528801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frente_25
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 591
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f1ff6e1bb566b3b0800000000000000
+      internalID: -5497094440815169033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frente_26
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 569
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1738461f25af878c0800000000000000
+      internalID: -4001173034774527119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frente_27
+      rect:
+        serializedVersion: 2
+        x: 831
+        y: 569
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d53d75ba65fc25480800000000000000
+      internalID: -8911832741463993507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frente_28
+      rect:
+        serializedVersion: 2
+        x: 817
+        y: 539
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5b06aa52e6965380800000000000000
+      internalID: -8982826507816268963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frente_29
+      rect:
+        serializedVersion: 2
+        x: 857
+        y: 501
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d6b04055a01ff710800000000000000
+      internalID: 1729119084135626449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frente_30
+      rect:
+        serializedVersion: 2
+        x: 878
+        y: 32
+        width: 229
+        height: 500
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52cc9d4598cf5a5b0800000000000000
+      internalID: -5357598514923058139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frente_31
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 474
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27418e75407347bd0800000000000000
+      internalID: -2633419390310673294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frente_32
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 466
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 435bd9dd99cca1dc0800000000000000
+      internalID: -3667393985319684812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frente_33
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 456
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d7eb1c4299f9d280800000000000000
+      internalID: -9017902372095268903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frente_34
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 452
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 435cfa365397b2e10800000000000000
+      internalID: 2173964515349087540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frente_35
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 452
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68adb1af4d9138c80800000000000000
+      internalID: -8321779283930654074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frente_36
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 460
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee6082b69a454b0f0800000000000000
+      internalID: -1102162922174937362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frente_37
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 452
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b7174162d080d480800000000000000
+      internalID: -8876453224483711050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frente_38
+      rect:
+        serializedVersion: 2
+        x: 833
+        y: 444
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a69df20e36617db0800000000000000
+      internalID: -4795939711648688473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frente_39
+      rect:
+        serializedVersion: 2
+        x: 857
+        y: 442
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32eb01540a9d58d50800000000000000
+      internalID: 6739031699806535203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frente_40
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 436
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86a136269eb7bcbe0800000000000000
+      internalID: -1455933812215965080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frente_41
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 418
+        width: 22
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73541e8de3fb5f520800000000000000
+      internalID: 2735302625344963895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frente_42
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 424
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b193f7ceda8100320800000000000000
+      internalID: 2522042926603647259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frente_43
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 348
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00fcf425adee3ad30800000000000000
+      internalID: 4441656278968684288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frente_44
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 281
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 860065454144872e0800000000000000
+      internalID: -2127875969827602328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frente_45
+      rect:
+        serializedVersion: 2
+        x: 562
+        y: 279
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a266a7a6009552e20800000000000000
+      internalID: 3325161758204257834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frente_46
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 255
+        width: 27
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eae6a66a458fa4370800000000000000
+      internalID: 8307725505091235502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frente_47
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 214
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1db3cbc1060fd9520800000000000000
+      internalID: 2710586846336531409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frente_48
+      rect:
+        serializedVersion: 2
+        x: 1082
+        y: 200
+        width: 21
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b659a71da70231fe0800000000000000
+      internalID: -1219595362214701717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frente_49
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 178
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e957720a09fe45460800000000000000
+      internalID: 7229666706277758366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frente_50
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 176
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77e03098036f54000800000000000000
+      internalID: 19692461710577271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frente_51
+      rect:
+        serializedVersion: 2
+        x: 857
+        y: 184
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bacaaa2200b0d48d0800000000000000
+      internalID: -2860618093100880725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frente_52
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 160
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a340d1271d9a05a0800000000000000
+      internalID: -6554253585007230045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frente_53
+      rect:
+        serializedVersion: 2
+        x: 517
+        y: 156
+        width: 27
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36371b5e790372630800000000000000
+      internalID: 3902141031091630947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frente_54
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 168
+        width: 21
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e4baa9cf370f3590800000000000000
+      internalID: -7692421667977775896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frente_55
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 144
+        width: 29
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c942548f76175d30800000000000000
+      internalID: 4420026296224074178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frente_56
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 152
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0fe5ee2e7c464120800000000000000
+      internalID: 2397687956457778957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frente_57
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 131
+        width: 11
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba01ff4a1d1005570800000000000000
+      internalID: 8453258500502393003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frente_58
+      rect:
+        serializedVersion: 2
+        x: 691
+        y: 124
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 916cfeefe65ee5fa0800000000000000
+      internalID: -5809954204375071207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frente_59
+      rect:
+        serializedVersion: 2
+        x: 713
+        y: 128
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5ff26147ba150a70800000000000000
+      internalID: 8792463221889105756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frente_60
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 128
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9c5ff05c30dcb540800000000000000
+      internalID: 5025120241714158748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frente_61
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 134
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17b269de8d4c61500800000000000000
+      internalID: 366696855655295857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frente_62
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 122
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e9c116c607f94f70800000000000000
+      internalID: 9172133724581644776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frente_63
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 114
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62571d5a6155b7670800000000000000
+      internalID: 8537511074370516262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frente_64
+      rect:
+        serializedVersion: 2
+        x: 781
+        y: 118
+        width: 16
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c5fd20d7fa9759e0800000000000000
+      internalID: -1632665950758242880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frente_65
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 110
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df166a4840633f120800000000000000
+      internalID: 2446358415625576957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frente_66
+      rect:
+        serializedVersion: 2
+        x: 904
+        y: 114
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f2ec2fda4abfa260800000000000000
+      internalID: 7111107167375909625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frente_67
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 112
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f95d7a2060856230800000000000000
+      internalID: 3631449825062246902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frente_68
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 86
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 051a836b47670a3d0800000000000000
+      internalID: -3197425491787603632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frente_69
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 96
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f287b8c8927694770800000000000000
+      internalID: 8595514791962572847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frente_70
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 57
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de7d2945b89c94c90800000000000000
+      internalID: -7184990130236368915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frente_71
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 61
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70b99966fa6099580800000000000000
+      internalID: -8820011044818019577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frente_72
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 67
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63b537cd11f6aec90800000000000000
+      internalID: -7139772136738825418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frente_73
+      rect:
+        serializedVersion: 2
+        x: 801
+        y: 51
+        width: 20
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b312a8ae06e4b420800000000000000
+      internalID: 2644991831806448564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frente_74
+      rect:
+        serializedVersion: 2
+        x: 823
+        y: 63
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a93a87609d969f40800000000000000
+      internalID: 5734944419040868777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frente_75
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 55
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ac829674615ec250800000000000000
+      internalID: 5966796048240381092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frente_76
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 48
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 109bae0fb67dac2e0800000000000000
+      internalID: -2104633017238898431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frente_77
+      rect:
+        serializedVersion: 2
+        x: 801
+        y: 39
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87bc24a2680eeb790800000000000000
+      internalID: -7512320261568148616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frente_78
+      rect:
+        serializedVersion: 2
+        x: 805
+        y: 43
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c4b0f462c7b45f60800000000000000
+      internalID: 8022238881798730951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frente_79
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 23
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 736f6fd470b858610800000000000000
+      internalID: 1622856104225994295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frente_80
+      rect:
+        serializedVersion: 2
+        x: 799
+        y: 19
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed14f010afd55c3f0800000000000000
+      internalID: -881194823740079650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Frente_0: -8822703049168019118
+      Frente_1: -280612411676225550
+      Frente_10: -4830366331073119996
+      Frente_11: -4288255891796324774
+      Frente_12: -6598698507552006260
+      Frente_13: 6685421875357087735
+      Frente_14: -3665428436681170076
+      Frente_15: -1915479577748235232
+      Frente_16: -4843377556524524812
+      Frente_17: -1454171804214263943
+      Frente_18: -1284318010883919092
+      Frente_19: -5208271538467472049
+      Frente_2: -1912988380760335533
+      Frente_20: 8135792994801335606
+      Frente_21: -5949239572143359199
+      Frente_22: -8348022518885925441
+      Frente_23: 5201532340196344460
+      Frente_24: -7132985647373528801
+      Frente_25: -5497094440815169033
+      Frente_26: -4001173034774527119
+      Frente_27: -8911832741463993507
+      Frente_28: -8982826507816268963
+      Frente_29: 1729119084135626449
+      Frente_3: -6584694256860116166
+      Frente_30: -5357598514923058139
+      Frente_31: -2633419390310673294
+      Frente_32: -3667393985319684812
+      Frente_33: -9017902372095268903
+      Frente_34: 2173964515349087540
+      Frente_35: -8321779283930654074
+      Frente_36: -1102162922174937362
+      Frente_37: -8876453224483711050
+      Frente_38: -4795939711648688473
+      Frente_39: 6739031699806535203
+      Frente_4: -4148293223632280729
+      Frente_40: -1455933812215965080
+      Frente_41: 2735302625344963895
+      Frente_42: 2522042926603647259
+      Frente_43: 4441656278968684288
+      Frente_44: -2127875969827602328
+      Frente_45: 3325161758204257834
+      Frente_46: 8307725505091235502
+      Frente_47: 2710586846336531409
+      Frente_48: -1219595362214701717
+      Frente_49: 7229666706277758366
+      Frente_5: 2276857238422030245
+      Frente_50: 19692461710577271
+      Frente_51: -2860618093100880725
+      Frente_52: -6554253585007230045
+      Frente_53: 3902141031091630947
+      Frente_54: -7692421667977775896
+      Frente_55: 4420026296224074178
+      Frente_56: 2397687956457778957
+      Frente_57: 8453258500502393003
+      Frente_58: -5809954204375071207
+      Frente_59: 8792463221889105756
+      Frente_6: 328095817066878216
+      Frente_60: 5025120241714158748
+      Frente_61: 366696855655295857
+      Frente_62: 9172133724581644776
+      Frente_63: 8537511074370516262
+      Frente_64: -1632665950758242880
+      Frente_65: 2446358415625576957
+      Frente_66: 7111107167375909625
+      Frente_67: 3631449825062246902
+      Frente_68: -3197425491787603632
+      Frente_69: 8595514791962572847
+      Frente_7: 4500773655085970607
+      Frente_70: -7184990130236368915
+      Frente_71: -8820011044818019577
+      Frente_72: -7139772136738825418
+      Frente_73: 2644991831806448564
+      Frente_74: 5734944419040868777
+      Frente_75: 5966796048240381092
+      Frente_76: -2104633017238898431
+      Frente_77: -7512320261568148616
+      Frente_78: 8022238881798730951
+      Frente_79: 1622856104225994295
+      Frente_8: 143303435252181678
+      Frente_80: -881194823740079650
+      Frente_9: -7890609865874164393
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

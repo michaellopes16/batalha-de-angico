@@ -1,0 +1,557 @@
+fileFormatVersion: 2
+guid: 9e995c6e78dbc1b45a0d4b3f9322a8ac
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4141717717360123830
+    second: MontariaAcoes_0
+  - first:
+      213: -5103579112620350828
+    second: MontariaAcoes_1
+  - first:
+      213: -2524217506066221502
+    second: MontariaAcoes_2
+  - first:
+      213: 5682476282045224771
+    second: MontariaAcoes_3
+  - first:
+      213: 5364346650079842155
+    second: MontariaAcoes_4
+  - first:
+      213: 2251704746233565359
+    second: MontariaAcoes_5
+  - first:
+      213: 2846698917287246634
+    second: MontariaAcoes_6
+  - first:
+      213: -2007694714328681018
+    second: MontariaAcoes_7
+  - first:
+      213: 8218120776314984453
+    second: MontariaAcoes_8
+  - first:
+      213: -3365548244600232843
+    second: MontariaAcoes_9
+  - first:
+      213: -5626472084969908505
+    second: MontariaAcoes_10
+  - first:
+      213: -3468860849261046603
+    second: MontariaAcoes_11
+  - first:
+      213: 2583588814671517204
+    second: MontariaAcoes_12
+  - first:
+      213: -2697307767388286230
+    second: MontariaAcoes_13
+  - first:
+      213: -6808373884642546851
+    second: MontariaAcoes_14
+  - first:
+      213: 8865072316015877242
+    second: MontariaAcoes_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: MontariaAcoes_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1259
+        width: 361
+        height: 261
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a40eec80ea9a586c0800000000000000
+      internalID: -4141717717360123830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MontariaAcoes_1
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 655
+        width: 678
+        height: 850
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 492292546d17c29b0800000000000000
+      internalID: -5103579112620350828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MontariaAcoes_2
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 1263
+        width: 321
+        height: 248
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 246b9175d8d28fcd0800000000000000
+      internalID: -2524217506066221502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MontariaAcoes_3
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 963
+        width: 342
+        height: 297
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34753eb42163cde40800000000000000
+      internalID: 5682476282045224771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MontariaAcoes_4
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 661
+        width: 311
+        height: 325
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6fc0125bdcf17a40800000000000000
+      internalID: 5364346650079842155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MontariaAcoes_5
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 773
+        width: 5
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa010526989af3f10800000000000000
+      internalID: 2251704746233565359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MontariaAcoes_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 327
+        width: 355
+        height: 343
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2b35633591818720800000000000000
+      internalID: 2846698917287246634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MontariaAcoes_7
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 497
+        width: 6
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c572076b4c3324e0800000000000000
+      internalID: -2007694714328681018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MontariaAcoes_8
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 307
+        width: 325
+        height: 349
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5081389fd41ac0270800000000000000
+      internalID: 8218120776314984453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MontariaAcoes_9
+      rect:
+        serializedVersion: 2
+        x: 686
+        y: 290
+        width: 325
+        height: 365
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 574e926f3bb2b41d0800000000000000
+      internalID: -3365548244600232843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MontariaAcoes_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 343
+        height: 311
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e697b4f271cae1b0800000000000000
+      internalID: -5626472084969908505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MontariaAcoes_11
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 0
+        width: 357
+        height: 308
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b41988bf612cdfc0800000000000000
+      internalID: -3468860849261046603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MontariaAcoes_12
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 0
+        width: 329
+        height: 282
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4161b28a650cad320800000000000000
+      internalID: 2583588814671517204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MontariaAcoes_13
+      rect:
+        serializedVersion: 2
+        x: 774
+        y: 273
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae25be260ec319ad0800000000000000
+      internalID: -2697307767388286230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MontariaAcoes_14
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 274
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5ba5d3360cc381a0800000000000000
+      internalID: -6808373884642546851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MontariaAcoes_15
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 15
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7c96406d40170b70800000000000000
+      internalID: 8865072316015877242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      MontariaAcoes_0: -4141717717360123830
+      MontariaAcoes_1: -5103579112620350828
+      MontariaAcoes_10: -5626472084969908505
+      MontariaAcoes_11: -3468860849261046603
+      MontariaAcoes_12: 2583588814671517204
+      MontariaAcoes_13: -2697307767388286230
+      MontariaAcoes_14: -6808373884642546851
+      MontariaAcoes_15: 8865072316015877242
+      MontariaAcoes_2: -2524217506066221502
+      MontariaAcoes_3: 5682476282045224771
+      MontariaAcoes_4: 5364346650079842155
+      MontariaAcoes_5: 2251704746233565359
+      MontariaAcoes_6: 2846698917287246634
+      MontariaAcoes_7: -2007694714328681018
+      MontariaAcoes_8: 8218120776314984453
+      MontariaAcoes_9: -3365548244600232843
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

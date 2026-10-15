@@ -1,0 +1,1311 @@
+fileFormatVersion: 2
+guid: e8aa07993b7eac74c88612dcfa21a5a0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5926779037726188748
+    second: Costas_0
+  - first:
+      213: 7065456441714814093
+    second: Costas_1
+  - first:
+      213: -1636089171699668319
+    second: Costas_2
+  - first:
+      213: -4979508170645377936
+    second: Costas_3
+  - first:
+      213: -7479984252796988987
+    second: Costas_4
+  - first:
+      213: 6041818238908940246
+    second: Costas_5
+  - first:
+      213: -2176233696164553752
+    second: Costas_6
+  - first:
+      213: -1135317976937961785
+    second: Costas_7
+  - first:
+      213: 5485196191674739479
+    second: Costas_8
+  - first:
+      213: -5986528370132373890
+    second: Costas_9
+  - first:
+      213: -6627074580428990738
+    second: Costas_10
+  - first:
+      213: -7592125990615768656
+    second: Costas_11
+  - first:
+      213: 5675340404600496283
+    second: Costas_12
+  - first:
+      213: 4585159158286378406
+    second: Costas_13
+  - first:
+      213: -512943918918041932
+    second: Costas_14
+  - first:
+      213: 325475963086960656
+    second: Costas_15
+  - first:
+      213: 6639574011339325985
+    second: Costas_16
+  - first:
+      213: 8348077764216634693
+    second: Costas_17
+  - first:
+      213: -2150784796159624054
+    second: Costas_18
+  - first:
+      213: 3671127496191885169
+    second: Costas_19
+  - first:
+      213: -5017471876628327589
+    second: Costas_20
+  - first:
+      213: -4186549481721657457
+    second: Costas_21
+  - first:
+      213: -8810914899867174244
+    second: Costas_22
+  - first:
+      213: 5752290406722922988
+    second: Costas_23
+  - first:
+      213: 9075809740940967948
+    second: Costas_24
+  - first:
+      213: 3463689744164493923
+    second: Costas_25
+  - first:
+      213: 4049360925883118931
+    second: Costas_26
+  - first:
+      213: 6685926206322213659
+    second: Costas_27
+  - first:
+      213: -8267885855630165219
+    second: Costas_28
+  - first:
+      213: 4208977420373951435
+    second: Costas_29
+  - first:
+      213: -6193075678791125487
+    second: Costas_30
+  - first:
+      213: 4172372791163919564
+    second: Costas_31
+  - first:
+      213: 1956016340276654887
+    second: Costas_32
+  - first:
+      213: -8471942934423086531
+    second: Costas_33
+  - first:
+      213: 5656666795123938737
+    second: Costas_34
+  - first:
+      213: 4029169138347388193
+    second: Costas_35
+  - first:
+      213: -1095873506824454810
+    second: Costas_36
+  - first:
+      213: -3407642748095028824
+    second: Costas_37
+  - first:
+      213: -2775787332925197030
+    second: Costas_38
+  - first:
+      213: -1168741131528357965
+    second: Costas_39
+  - first:
+      213: -8787819246856374281
+    second: Costas_40
+  - first:
+      213: -6327897313139665470
+    second: Costas_41
+  - first:
+      213: 4516308047600381962
+    second: Costas_42
+  - first:
+      213: -8640676306719173144
+    second: Costas_43
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Win64
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Costas_0
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 0
+        width: 270
+        height: 1397
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43b591addd9dfbda0800000000000000
+      internalID: -5926779037726188748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Costas_1
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 0
+        width: 293
+        height: 1402
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8c2868033b8d0260800000000000000
+      internalID: 7065456441714814093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Costas_2
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 1191
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1aa6af311917b49e0800000000000000
+      internalID: -1636089171699668319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Costas_3
+      rect:
+        serializedVersion: 2
+        x: 581
+        y: 565
+        width: 234
+        height: 837
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07ce68c83bb35eab0800000000000000
+      internalID: -4979508170645377936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Costas_4
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 27
+        width: 334
+        height: 1375
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c11586e3f1c13890800000000000000
+      internalID: -7479984252796988987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Costas_5
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 1129
+        width: 24
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dfb4a76da9d8d350800000000000000
+      internalID: 6041818238908940246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Costas_6
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 1143
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8eb50e7cbf67cc1e0800000000000000
+      internalID: -2176233696164553752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Costas_7
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 1007
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c66f7da05a8e30f0800000000000000
+      internalID: -1135317976937961785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Costas_8
+      rect:
+        serializedVersion: 2
+        x: 849
+        y: 988
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71b2910efd45f1c40800000000000000
+      internalID: 5485196191674739479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Costas_9
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 988
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7e26745a249beca0800000000000000
+      internalID: -5986528370132373890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Costas_10
+      rect:
+        serializedVersion: 2
+        x: 857
+        y: 839
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee65285e7c6e704a0800000000000000
+      internalID: -6627074580428990738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Costas_11
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 764
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b12657e2a953a690800000000000000
+      internalID: -7592125990615768656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Costas_12
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 722
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9062ab570cd2ce40800000000000000
+      internalID: 5675340404600496283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Costas_13
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 726
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a5e94416f1c1af30800000000000000
+      internalID: 4585159158286378406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Costas_14
+      rect:
+        serializedVersion: 2
+        x: 849
+        y: 724
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4be71333938a1e8f0800000000000000
+      internalID: -512943918918041932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Costas_15
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 718
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 018f9baf9a2548400800000000000000
+      internalID: 325475963086960656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Costas_16
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 666
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 122cbc5a261842c50800000000000000
+      internalID: 6639574011339325985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Costas_17
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 55
+        width: 224
+        height: 511
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54d387d1f745ad370800000000000000
+      internalID: 8348077764216634693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Costas_18
+      rect:
+        serializedVersion: 2
+        x: 817
+        y: 489
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8c389c8f90e622e0800000000000000
+      internalID: -2150784796159624054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Costas_19
+      rect:
+        serializedVersion: 2
+        x: 822
+        y: 482
+        width: 11
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17fbfafd10772f230800000000000000
+      internalID: 3671127496191885169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Costas_20
+      rect:
+        serializedVersion: 2
+        x: 813
+        y: 460
+        width: 20
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b535e0379eb5e5ab0800000000000000
+      internalID: -5017471876628327589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Costas_21
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 480
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f87826b7d6366e5c0800000000000000
+      internalID: -4186549481721657457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Costas_22
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 456
+        width: 21
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9a783fa49759b580800000000000000
+      internalID: -8810914899867174244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Costas_23
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 468
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce96b91e5ad34df40800000000000000
+      internalID: 5752290406722922988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Costas_24
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 457
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0001d9afd0c3fd70800000000000000
+      internalID: 9075809740940967948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Costas_25
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 460
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36a961d887f711030800000000000000
+      internalID: 3463689744164493923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Costas_26
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 440
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3553c92ce48323830800000000000000
+      internalID: 4049360925883118931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Costas_27
+      rect:
+        serializedVersion: 2
+        x: 801
+        y: 357
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b138f4a067e29cc50800000000000000
+      internalID: 6685926206322213659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Costas_28
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 337
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1bffa39e91924d80800000000000000
+      internalID: -8267885855630165219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Costas_29
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 313
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc38709e9aa496a30800000000000000
+      internalID: 4208977420373951435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Costas_30
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 263
+        width: 45
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1163b828b76cd0aa0800000000000000
+      internalID: -6193075678791125487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Costas_31
+      rect:
+        serializedVersion: 2
+        x: 873
+        y: 261
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccc94d782fe37e930800000000000000
+      internalID: 4172372791163919564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Costas_32
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 224
+        width: 23
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 723bc018f7a252b10800000000000000
+      internalID: 1956016340276654887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Costas_33
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 160
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3ad45499cc9d6a80800000000000000
+      internalID: -8471942934423086531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Costas_34
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 159
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b51c18da74808e40800000000000000
+      internalID: 5656666795123938737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Costas_35
+      rect:
+        serializedVersion: 2
+        x: 695
+        y: 160
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12da92fdbfb7ae730800000000000000
+      internalID: 4029169138347388193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Costas_36
+      rect:
+        serializedVersion: 2
+        x: 968
+        y: 166
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66d77fa0adcaac0f0800000000000000
+      internalID: -1095873506824454810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Costas_37
+      rect:
+        serializedVersion: 2
+        x: 823
+        y: 135
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a12c5e99fe95b0d0800000000000000
+      internalID: -3407642748095028824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Costas_38
+      rect:
+        serializedVersion: 2
+        x: 1015
+        y: 146
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a15f6f0a02c6a79d0800000000000000
+      internalID: -2775787332925197030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Costas_39
+      rect:
+        serializedVersion: 2
+        x: 499
+        y: 86
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b73dd4122cc7cfe0800000000000000
+      internalID: -1168741131528357965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Costas_40
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 53
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f7f8c074f46b0680800000000000000
+      internalID: -8787819246856374281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Costas_41
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 66
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c5592b9beace28a0800000000000000
+      internalID: -6327897313139665470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Costas_42
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 59
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a007579ad362dae30800000000000000
+      internalID: 4516308047600381962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Costas_43
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 33
+        width: 39
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e59ed6eda6261880800000000000000
+      internalID: -8640676306719173144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Costas_0: -5926779037726188748
+      Costas_1: 7065456441714814093
+      Costas_10: -6627074580428990738
+      Costas_11: -7592125990615768656
+      Costas_12: 5675340404600496283
+      Costas_13: 4585159158286378406
+      Costas_14: -512943918918041932
+      Costas_15: 325475963086960656
+      Costas_16: 6639574011339325985
+      Costas_17: 8348077764216634693
+      Costas_18: -2150784796159624054
+      Costas_19: 3671127496191885169
+      Costas_2: -1636089171699668319
+      Costas_20: -5017471876628327589
+      Costas_21: -4186549481721657457
+      Costas_22: -8810914899867174244
+      Costas_23: 5752290406722922988
+      Costas_24: 9075809740940967948
+      Costas_25: 3463689744164493923
+      Costas_26: 4049360925883118931
+      Costas_27: 6685926206322213659
+      Costas_28: -8267885855630165219
+      Costas_29: 4208977420373951435
+      Costas_3: -4979508170645377936
+      Costas_30: -6193075678791125487
+      Costas_31: 4172372791163919564
+      Costas_32: 1956016340276654887
+      Costas_33: -8471942934423086531
+      Costas_34: 5656666795123938737
+      Costas_35: 4029169138347388193
+      Costas_36: -1095873506824454810
+      Costas_37: -3407642748095028824
+      Costas_38: -2775787332925197030
+      Costas_39: -1168741131528357965
+      Costas_4: -7479984252796988987
+      Costas_40: -8787819246856374281
+      Costas_41: -6327897313139665470
+      Costas_42: 4516308047600381962
+      Costas_43: -8640676306719173144
+      Costas_5: 6041818238908940246
+      Costas_6: -2176233696164553752
+      Costas_7: -1135317976937961785
+      Costas_8: 5485196191674739479
+      Costas_9: -5986528370132373890
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

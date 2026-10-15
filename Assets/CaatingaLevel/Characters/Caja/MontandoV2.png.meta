@@ -1,0 +1,791 @@
+fileFormatVersion: 2
+guid: 369a03628cd0260458ddbd2e36b60b5c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2666180891245668903
+    second: MontandoV2_0
+  - first:
+      213: -1007079605631018985
+    second: MontandoV2_1
+  - first:
+      213: -9215141265606737068
+    second: MontandoV2_2
+  - first:
+      213: 7188928560723878668
+    second: MontandoV2_3
+  - first:
+      213: 2126731190752267700
+    second: MontandoV2_4
+  - first:
+      213: -2934131163187746115
+    second: MontandoV2_5
+  - first:
+      213: -3473186555956237215
+    second: MontandoV2_6
+  - first:
+      213: -986245883167881449
+    second: MontandoV2_7
+  - first:
+      213: -5142405101426932463
+    second: MontandoV2_8
+  - first:
+      213: 1355606546693149587
+    second: MontandoV2_9
+  - first:
+      213: 2800296818019028869
+    second: MontandoV2_10
+  - first:
+      213: -7309764927782283915
+    second: MontandoV2_11
+  - first:
+      213: -6619589972472612373
+    second: MontandoV2_12
+  - first:
+      213: 3097766947163161751
+    second: MontandoV2_13
+  - first:
+      213: -1331880668245572829
+    second: MontandoV2_14
+  - first:
+      213: 4800534364694909005
+    second: MontandoV2_15
+  - first:
+      213: -3141186229749906374
+    second: MontandoV2_16
+  - first:
+      213: -4919414556655049383
+    second: MontandoV2_17
+  - first:
+      213: -4300224689767425752
+    second: MontandoV2_18
+  - first:
+      213: 2066638424970432567
+    second: MontandoV2_19
+  - first:
+      213: -2521577716293774160
+    second: MontandoV2_20
+  - first:
+      213: 6260799035123041016
+    second: MontandoV2_21
+  - first:
+      213: -748043785253661903
+    second: MontandoV2_22
+  - first:
+      213: -6978026758442088170
+    second: MontandoV2_23
+  - first:
+      213: -4840738756211782944
+    second: MontandoV2_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: MontandoV2_0
+      rect:
+        serializedVersion: 2
+        x: 1504
+        y: 1015
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d51e5efa92dffad0800000000000000
+      internalID: -2666180891245668903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MontandoV2_1
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 513
+        width: 506
+        height: 487
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71892d53f622602f0800000000000000
+      internalID: -1007079605631018985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MontandoV2_2
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 521
+        width: 463
+        height: 487
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4538774c7dd3d1080800000000000000
+      internalID: -9215141265606737068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MontandoV2_3
+      rect:
+        serializedVersion: 2
+        x: 1010
+        y: 523
+        width: 507
+        height: 485
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c036b99ff6434c360800000000000000
+      internalID: 7188928560723878668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MontandoV2_4
+      rect:
+        serializedVersion: 2
+        x: 1318
+        y: 974
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bd488500caa38d10800000000000000
+      internalID: 2126731190752267700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MontandoV2_5
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 961
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dba6ac5b04fd747d0800000000000000
+      internalID: -2934131163187746115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MontandoV2_6
+      rect:
+        serializedVersion: 2
+        x: 845
+        y: 941
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16ce095aa33cccfc0800000000000000
+      internalID: -3473186555956237215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MontandoV2_7
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 925
+        width: 19
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 717469838962052f0800000000000000
+      internalID: -986245883167881449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MontandoV2_8
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 837
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1158a4e4ec182a8b0800000000000000
+      internalID: -5142405101426932463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MontandoV2_9
+      rect:
+        serializedVersion: 2
+        x: 542
+        y: 765
+        width: 21
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 393d6dec8f410d210800000000000000
+      internalID: 1355606546693149587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MontandoV2_10
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 627
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58f4eaf8e17acd620800000000000000
+      internalID: 2800296818019028869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MontandoV2_11
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 605
+        width: 11
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5759de7e68f7e8a90800000000000000
+      internalID: -7309764927782283915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MontandoV2_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 571
+        height: 498
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be9380cfdfd7224a0800000000000000
+      internalID: -6619589972472612373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MontandoV2_13
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 51
+        width: 449
+        height: 450
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7944b9230aa7dfa20800000000000000
+      internalID: 3097766947163161751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MontandoV2_14
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 390
+        width: 33
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 323430eb695348de0800000000000000
+      internalID: -1331880668245572829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MontandoV2_15
+      rect:
+        serializedVersion: 2
+        x: 1006
+        y: 381
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4012b3029cee9240800000000000000
+      internalID: 4800534364694909005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MontandoV2_16
+      rect:
+        serializedVersion: 2
+        x: 1018
+        y: 23
+        width: 503
+        height: 493
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a34886a44c34864d0800000000000000
+      internalID: -3141186229749906374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MontandoV2_17
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 349
+        width: 13
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 955a0bf568ababbb0800000000000000
+      internalID: -4919414556655049383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MontandoV2_18
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 323
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8295c00ad688254c0800000000000000
+      internalID: -4300224689767425752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MontandoV2_19
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 289
+        width: 27
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 730198fa2bc2eac10800000000000000
+      internalID: 2066638424970432567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MontandoV2_20
+      rect:
+        serializedVersion: 2
+        x: 1016
+        y: 315
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b4d4ca4d6e810dd0800000000000000
+      internalID: -2521577716293774160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MontandoV2_21
+      rect:
+        serializedVersion: 2
+        x: 1042
+        y: 309
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f20e922d83d2e650800000000000000
+      internalID: 6260799035123041016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MontandoV2_22
+      rect:
+        serializedVersion: 2
+        x: 1042
+        y: 285
+        width: 33
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 133548ff32a6e95f0800000000000000
+      internalID: -748043785253661903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MontandoV2_23
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 274
+        width: 13
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61983e562a1192f90800000000000000
+      internalID: -6978026758442088170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MontandoV2_24
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 33
+        width: 25
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0eac781afbd32dcb0800000000000000
+      internalID: -4840738756211782944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      MontandoV2_0: -2666180891245668903
+      MontandoV2_1: -1007079605631018985
+      MontandoV2_10: 2800296818019028869
+      MontandoV2_11: -7309764927782283915
+      MontandoV2_12: -6619589972472612373
+      MontandoV2_13: 3097766947163161751
+      MontandoV2_14: -1331880668245572829
+      MontandoV2_15: 4800534364694909005
+      MontandoV2_16: -3141186229749906374
+      MontandoV2_17: -4919414556655049383
+      MontandoV2_18: -4300224689767425752
+      MontandoV2_19: 2066638424970432567
+      MontandoV2_2: -9215141265606737068
+      MontandoV2_20: -2521577716293774160
+      MontandoV2_21: 6260799035123041016
+      MontandoV2_22: -748043785253661903
+      MontandoV2_23: -6978026758442088170
+      MontandoV2_24: -4840738756211782944
+      MontandoV2_3: 7188928560723878668
+      MontandoV2_4: 2126731190752267700
+      MontandoV2_5: -2934131163187746115
+      MontandoV2_6: -3473186555956237215
+      MontandoV2_7: -986245883167881449
+      MontandoV2_8: -5142405101426932463
+      MontandoV2_9: 1355606546693149587
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

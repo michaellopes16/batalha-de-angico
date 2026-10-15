@@ -1,0 +1,522 @@
+[
+  {
+    "id": "Terra_A",
+    "source": "terrenos.png",
+    "source_rect": [
+      42,
+      49,
+      739,
+      231
+    ],
+    "tile_width": 224,
+    "tile_height": 184,
+    "ppu": 100,
+    "pivot": [
+      0.5,
+      1.0
+    ],
+    "surface_pixel_y": 0,
+    "depth_pixels": 175,
+    "strip": "Assets/Sprites/ScenesSprites/CajuPlataformas/Faixas/Terra_A.png",
+    "tiles": [
+      "Assets/Sprites/ScenesSprites/CajuPlataformas/Tiles/Terra_A_Esquerda.png",
+      "Assets/Sprites/ScenesSprites/CajuPlataformas/Tiles/Terra_A_Centro.png",
+      "Assets/Sprites/ScenesSprites/CajuPlataformas/Tiles/Terra_A_Direita.png"
+    ],
+    "type": "solid"
+  },
+  {
+    "id": "Terra_B",
+    "source": "terrenos.png",
+    "source_rect": [
+      754,
+      48,
+      1424,
+      227
+    ],
+    "tile_width": 224,
+    "tile_height": 184,
+    "ppu": 100,
+    "pivot": [
+      0.5,
+      1.0
+    ],
+    "surface_pixel_y": 0,
+    "depth_pixels": 180,
+    "strip": "Assets/Sprites/ScenesSprites/CajuPlataformas/Faixas/Terra_B.png",
+    "tiles": [
+      "Assets/Sprites/ScenesSprites/CajuPlataformas/Tiles/Terra_B_Esquerda.png",
+      "Assets/Sprites/ScenesSprites/CajuPlataformas/Tiles/Terra_B_Centro.png",
+      "Assets/Sprites/ScenesSprites/CajuPlataformas/Tiles/Terra_B_Direita.png"
+    ],
+    "type": "solid"
+  },
+  {
+    "id": "Terra_Fina_A",
+    "source": "terrenos.png",
+    "source_rect": [
+      42,
+      247,
+      736,
+      381
+    ],
+    "tile_width": 224,
+    "tile_height": 184,
+    "ppu": 100,
+    "pivot": [
+      0.5,
+      1.0
+    ],
+    "surface_pixel_y": 0,
+    "depth_pixels": 130,
+    "strip": "Assets/Sprites/ScenesSprites/CajuPlataformas/Faixas/Terra_Fina_A.png",
+    "tiles": [
+      "Assets/Sprites/ScenesSprites/CajuPlataformas/Tiles/Terra_Fina_A_Esquerda.png",
+      "Assets/Sprites/ScenesSprites/CajuPlataformas/Tiles/Terra_Fina_A_Centro.png",
+      "Assets/Sprites/ScenesSprites/CajuPlataformas/Tiles/Terra_Fina_A_Direita.png"
+    ],
+    "type": "thin"
+  },
+  {
+    "id": "Terra_Fina_B",
+    "source": "terrenos.png",
+    "source_rect": [
+      754,
+      250,
+      1421,
+      347
+    ],
+    "tile_width": 224,
+    "tile_height": 184,
+    "ppu": 100,
+    "pivot": [
+      0.5,
+      1.0
+    ],
+    "surface_pixel_y": 0,
+    "depth_pixels": 98,
+    "strip": "Assets/Sprites/ScenesSprites/CajuPlataformas/Faixas/Terra_Fina_B.png",
+    "tiles": [
+      "Assets/Sprites/ScenesSprites/CajuPlataformas/Tiles/Terra_Fina_B_Esquerda.png",
+      "Assets/Sprites/ScenesSprites/CajuPlataformas/Tiles/Terra_Fina_B_Centro.png",
+      "Assets/Sprites/ScenesSprites/CajuPlataformas/Tiles/Terra_Fina_B_Direita.png"
+    ],
+    "type": "thin"
+  },
+  {
+    "id": "Ruinas_A",
+    "source": "terrenos.png",
+    "source_rect": [
+      40,
+      390,
+      737,
+      573
+    ],
+    "tile_width": 224,
+    "tile_height": 184,
+    "ppu": 100,
+    "pivot": [
+      0.5,
+      1.0
+    ],
+    "surface_pixel_y": 0,
+    "depth_pixels": 176,
+    "strip": "Assets/Sprites/ScenesSprites/CajuPlataformas/Faixas/Ruinas_A.png",
+    "tiles": [
+      "Assets/Sprites/ScenesSprites/CajuPlataformas/Tiles/Ruinas_A_Esquerda.png",
+      "Assets/Sprites/ScenesSprites/CajuPlataformas/Tiles/Ruinas_A_Centro.png",
+      "Assets/Sprites/ScenesSprites/CajuPlataformas/Tiles/Ruinas_A_Direita.png"
+    ],
+    "type": "solid"
+  },
+  {
+    "id": "Ruinas_B",
+    "source": "terrenos.png",
+    "source_rect": [
+      753,
+      389,
+      1424,
+      569
+    ],
+    "tile_width": 224,
+    "tile_height": 184,
+    "ppu": 100,
+    "pivot": [
+      0.5,
+      1.0
+    ],
+    "surface_pixel_y": 0,
+    "depth_pixels": 180,
+    "strip": "Assets/Sprites/ScenesSprites/CajuPlataformas/Faixas/Ruinas_B.png",
+    "tiles": [
+      "Assets/Sprites/ScenesSprites/CajuPlataformas/Tiles/Ruinas_B_Esquerda.png",
+      "Assets/Sprites/ScenesSprites/CajuPlataformas/Tiles/Ruinas_B_Centro.png",
+      "Assets/Sprites/ScenesSprites/CajuPlataformas/Tiles/Ruinas_B_Direita.png"
+    ],
+    "type": "solid"
+  },
+  {
+    "id": "Ruinas_Finas_A",
+    "source": "terrenos.png",
+    "source_rect": [
+      40,
+      586,
+      733,
+      717
+    ],
+    "tile_width": 224,
+    "tile_height": 184,
+    "ppu": 100,
+    "pivot": [
+      0.5,
+      1.0
+    ],
+    "surface_pixel_y": 0,
+    "depth_pixels": 127,
+    "strip": "Assets/Sprites/ScenesSprites/CajuPlataformas/Faixas/Ruinas_Finas_A.png",
+    "tiles": [
+      "Assets/Sprites/ScenesSprites/CajuPlataformas/Tiles/Ruinas_Finas_A_Esquerda.png",
+      "Assets/Sprites/ScenesSprites/CajuPlataformas/Tiles/Ruinas_Finas_A_Centro.png",
+      "Assets/Sprites/ScenesSprites/CajuPlataformas/Tiles/Ruinas_Finas_A_Direita.png"
+    ],
+    "type": "thin"
+  },
+  {
+    "id": "Ruinas_Finas_B",
+    "source": "terrenos.png",
+    "source_rect": [
+      754,
+      593,
+      1421,
+      688
+    ],
+    "tile_width": 224,
+    "tile_height": 184,
+    "ppu": 100,
+    "pivot": [
+      0.5,
+      1.0
+    ],
+    "surface_pixel_y": 0,
+    "depth_pixels": 96,
+    "strip": "Assets/Sprites/ScenesSprites/CajuPlataformas/Faixas/Ruinas_Finas_B.png",
+    "tiles": [
+      "Assets/Sprites/ScenesSprites/CajuPlataformas/Tiles/Ruinas_Finas_B_Esquerda.png",
+      "Assets/Sprites/ScenesSprites/CajuPlataformas/Tiles/Ruinas_Finas_B_Centro.png",
+      "Assets/Sprites/ScenesSprites/CajuPlataformas/Tiles/Ruinas_Finas_B_Direita.png"
+    ],
+    "type": "thin"
+  },
+  {
+    "id": "Caverna_A",
+    "source": "terrenos.png",
+    "source_rect": [
+      42,
+      730,
+      735,
+      914
+    ],
+    "tile_width": 224,
+    "tile_height": 184,
+    "ppu": 100,
+    "pivot": [
+      0.5,
+      1.0
+    ],
+    "surface_pixel_y": 0,
+    "depth_pixels": 178,
+    "strip": "Assets/Sprites/ScenesSprites/CajuPlataformas/Faixas/Caverna_A.png",
+    "tiles": [
+      "Assets/Sprites/ScenesSprites/CajuPlataformas/Tiles/Caverna_A_Esquerda.png",
+      "Assets/Sprites/ScenesSprites/CajuPlataformas/Tiles/Caverna_A_Centro.png",
+      "Assets/Sprites/ScenesSprites/CajuPlataformas/Tiles/Caverna_A_Direita.png"
+    ],
+    "type": "solid"
+  },
+  {
+    "id": "Caverna_B",
+    "source": "terrenos.png",
+    "source_rect": [
+      755,
+      727,
+      1424,
+      909
+    ],
+    "tile_width": 224,
+    "tile_height": 184,
+    "ppu": 100,
+    "pivot": [
+      0.5,
+      1.0
+    ],
+    "surface_pixel_y": 0,
+    "depth_pixels": 183,
+    "strip": "Assets/Sprites/ScenesSprites/CajuPlataformas/Faixas/Caverna_B.png",
+    "tiles": [
+      "Assets/Sprites/ScenesSprites/CajuPlataformas/Tiles/Caverna_B_Esquerda.png",
+      "Assets/Sprites/ScenesSprites/CajuPlataformas/Tiles/Caverna_B_Centro.png",
+      "Assets/Sprites/ScenesSprites/CajuPlataformas/Tiles/Caverna_B_Direita.png"
+    ],
+    "type": "solid"
+  },
+  {
+    "id": "Caverna_Fina_A",
+    "source": "terrenos.png",
+    "source_rect": [
+      42,
+      933,
+      737,
+      1074
+    ],
+    "tile_width": 224,
+    "tile_height": 184,
+    "ppu": 100,
+    "pivot": [
+      0.5,
+      1.0
+    ],
+    "surface_pixel_y": 0,
+    "depth_pixels": 136,
+    "strip": "Assets/Sprites/ScenesSprites/CajuPlataformas/Faixas/Caverna_Fina_A.png",
+    "tiles": [
+      "Assets/Sprites/ScenesSprites/CajuPlataformas/Tiles/Caverna_Fina_A_Esquerda.png",
+      "Assets/Sprites/ScenesSprites/CajuPlataformas/Tiles/Caverna_Fina_A_Centro.png",
+      "Assets/Sprites/ScenesSprites/CajuPlataformas/Tiles/Caverna_Fina_A_Direita.png"
+    ],
+    "type": "thin"
+  },
+  {
+    "id": "Caverna_Fina_B",
+    "source": "terrenos.png",
+    "source_rect": [
+      755,
+      941,
+      1423,
+      1044
+    ],
+    "tile_width": 224,
+    "tile_height": 184,
+    "ppu": 100,
+    "pivot": [
+      0.5,
+      1.0
+    ],
+    "surface_pixel_y": 0,
+    "depth_pixels": 104,
+    "strip": "Assets/Sprites/ScenesSprites/CajuPlataformas/Faixas/Caverna_Fina_B.png",
+    "tiles": [
+      "Assets/Sprites/ScenesSprites/CajuPlataformas/Tiles/Caverna_Fina_B_Esquerda.png",
+      "Assets/Sprites/ScenesSprites/CajuPlataformas/Tiles/Caverna_Fina_B_Centro.png",
+      "Assets/Sprites/ScenesSprites/CajuPlataformas/Tiles/Caverna_Fina_B_Direita.png"
+    ],
+    "type": "thin"
+  },
+  {
+    "id": "Caatinga",
+    "source": "Imagem do ChatGPT 3 de out. de 2026, 20_00_09-1.png",
+    "source_rect": [
+      21,
+      2,
+      1154,
+      178
+    ],
+    "tile_width": 224,
+    "tile_height": 184,
+    "ppu": 100,
+    "pivot": [
+      0.5,
+      0.79891304
+    ],
+    "surface_pixel_y": 37,
+    "depth_pixels": 67,
+    "strip": "Assets/Sprites/ScenesSprites/CajuPlataformas/Faixas/Caatinga.png",
+    "tiles": [
+      "Assets/Sprites/ScenesSprites/CajuPlataformas/Tiles/Caatinga_Esquerda.png",
+      "Assets/Sprites/ScenesSprites/CajuPlataformas/Tiles/Caatinga_Centro.png",
+      "Assets/Sprites/ScenesSprites/CajuPlataformas/Tiles/Caatinga_Direita.png"
+    ],
+    "type": "solid"
+  },
+  {
+    "id": "Caatinga_Fina",
+    "source": "Imagem do ChatGPT 3 de out. de 2026, 20_00_09-1.png",
+    "source_rect": [
+      24,
+      183,
+      1061,
+      345
+    ],
+    "tile_width": 224,
+    "tile_height": 184,
+    "ppu": 100,
+    "pivot": [
+      0.5,
+      0.94565217
+    ],
+    "surface_pixel_y": 10,
+    "depth_pixels": 95,
+    "strip": "Assets/Sprites/ScenesSprites/CajuPlataformas/Faixas/Caatinga_Fina.png",
+    "tiles": [
+      "Assets/Sprites/ScenesSprites/CajuPlataformas/Tiles/Caatinga_Fina_Esquerda.png",
+      "Assets/Sprites/ScenesSprites/CajuPlataformas/Tiles/Caatinga_Fina_Centro.png",
+      "Assets/Sprites/ScenesSprites/CajuPlataformas/Tiles/Caatinga_Fina_Direita.png"
+    ],
+    "type": "thin"
+  },
+  {
+    "id": "Serra",
+    "source": "Imagem do ChatGPT 3 de out. de 2026, 20_00_10-2.png",
+    "source_rect": [
+      24,
+      10,
+      880,
+      176
+    ],
+    "tile_width": 224,
+    "tile_height": 184,
+    "ppu": 100,
+    "pivot": [
+      0.5,
+      0.75
+    ],
+    "surface_pixel_y": 46,
+    "depth_pixels": 84,
+    "strip": "Assets/Sprites/ScenesSprites/CajuPlataformas/Faixas/Serra.png",
+    "tiles": [
+      "Assets/Sprites/ScenesSprites/CajuPlataformas/Tiles/Serra_Esquerda.png",
+      "Assets/Sprites/ScenesSprites/CajuPlataformas/Tiles/Serra_Centro.png",
+      "Assets/Sprites/ScenesSprites/CajuPlataformas/Tiles/Serra_Direita.png"
+    ],
+    "type": "solid"
+  },
+  {
+    "id": "Serra_Fina",
+    "source": "Imagem do ChatGPT 3 de out. de 2026, 20_00_10-2.png",
+    "source_rect": [
+      24,
+      187,
+      873,
+      341
+    ],
+    "tile_width": 224,
+    "tile_height": 184,
+    "ppu": 100,
+    "pivot": [
+      0.5,
+      0.91847826
+    ],
+    "surface_pixel_y": 15,
+    "depth_pixels": 107,
+    "strip": "Assets/Sprites/ScenesSprites/CajuPlataformas/Faixas/Serra_Fina.png",
+    "tiles": [
+      "Assets/Sprites/ScenesSprites/CajuPlataformas/Tiles/Serra_Fina_Esquerda.png",
+      "Assets/Sprites/ScenesSprites/CajuPlataformas/Tiles/Serra_Fina_Centro.png",
+      "Assets/Sprites/ScenesSprites/CajuPlataformas/Tiles/Serra_Fina_Direita.png"
+    ],
+    "type": "thin"
+  },
+  {
+    "id": "Vila",
+    "source": "Imagem do ChatGPT 3 de out. de 2026, 20_00_11-3.png",
+    "source_rect": [
+      16,
+      7,
+      817,
+      132
+    ],
+    "tile_width": 224,
+    "tile_height": 184,
+    "ppu": 100,
+    "pivot": [
+      0.5,
+      0.77717391
+    ],
+    "surface_pixel_y": 41,
+    "depth_pixels": 64,
+    "strip": "Assets/Sprites/ScenesSprites/CajuPlataformas/Faixas/Vila.png",
+    "tiles": [
+      "Assets/Sprites/ScenesSprites/CajuPlataformas/Tiles/Vila_Esquerda.png",
+      "Assets/Sprites/ScenesSprites/CajuPlataformas/Tiles/Vila_Centro.png",
+      "Assets/Sprites/ScenesSprites/CajuPlataformas/Tiles/Vila_Direita.png"
+    ],
+    "type": "solid"
+  },
+  {
+    "id": "Vila_Fina",
+    "source": "Imagem do ChatGPT 3 de out. de 2026, 20_00_11-3.png",
+    "source_rect": [
+      18,
+      135,
+      685,
+      212
+    ],
+    "tile_width": 224,
+    "tile_height": 184,
+    "ppu": 100,
+    "pivot": [
+      0.5,
+      0.95108696
+    ],
+    "surface_pixel_y": 9,
+    "depth_pixels": 69,
+    "strip": "Assets/Sprites/ScenesSprites/CajuPlataformas/Faixas/Vila_Fina.png",
+    "tiles": [
+      "Assets/Sprites/ScenesSprites/CajuPlataformas/Tiles/Vila_Fina_Esquerda.png",
+      "Assets/Sprites/ScenesSprites/CajuPlataformas/Tiles/Vila_Fina_Centro.png",
+      "Assets/Sprites/ScenesSprites/CajuPlataformas/Tiles/Vila_Fina_Direita.png"
+    ],
+    "type": "thin"
+  },
+  {
+    "id": "Gruta",
+    "source": "image-gen-4.png",
+    "source_rect": [
+      19,
+      32,
+      892,
+      153
+    ],
+    "tile_width": 224,
+    "tile_height": 184,
+    "ppu": 100,
+    "pivot": [
+      0.5,
+      0.96195652
+    ],
+    "surface_pixel_y": 7,
+    "depth_pixels": 86,
+    "strip": "Assets/Sprites/ScenesSprites/CajuPlataformas/Faixas/Gruta.png",
+    "tiles": [
+      "Assets/Sprites/ScenesSprites/CajuPlataformas/Tiles/Gruta_Esquerda.png",
+      "Assets/Sprites/ScenesSprites/CajuPlataformas/Tiles/Gruta_Centro.png",
+      "Assets/Sprites/ScenesSprites/CajuPlataformas/Tiles/Gruta_Direita.png"
+    ],
+    "type": "solid"
+  },
+  {
+    "id": "Gruta_Fina",
+    "source": "image-gen-4.png",
+    "source_rect": [
+      23,
+      161,
+      901,
+      355
+    ],
+    "tile_width": 224,
+    "tile_height": 184,
+    "ppu": 100,
+    "pivot": [
+      0.5,
+      0.97282609
+    ],
+    "surface_pixel_y": 5,
+    "depth_pixels": 143,
+    "strip": "Assets/Sprites/ScenesSprites/CajuPlataformas/Faixas/Gruta_Fina.png",
+    "tiles": [
+      "Assets/Sprites/ScenesSprites/CajuPlataformas/Tiles/Gruta_Fina_Esquerda.png",
+      "Assets/Sprites/ScenesSprites/CajuPlataformas/Tiles/Gruta_Fina_Centro.png",
+      "Assets/Sprites/ScenesSprites/CajuPlataformas/Tiles/Gruta_Fina_Direita.png"
+    ],
+    "type": "thin"
+  }
+]

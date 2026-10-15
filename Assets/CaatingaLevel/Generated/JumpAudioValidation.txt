@@ -1,0 +1,17 @@
+PASS Ground below first raised platform is reachable
+PASS Baião loop playing
+PASS Music duration exceeds 70 seconds
+PASS Jump passes through first raised platform from below
+PASS Second jump available in air
+PASS Double jump rises above first platform
+PASS Air jump consumed exactly once
+PASS Both jumps emit sound
+PASS Third jump is rejected before landing
+PASS Player lands on first raised platform
+PASS Landing replenishes second jump
+PASS Player slides down a solid wall
+PASS Wall scrape loop starts during slide
+PASS Wall scrape stops after leaving wall
+PASS Collectible collision works
+PASS Collectible collision emits sound
+PASS 13 sound effects assigned

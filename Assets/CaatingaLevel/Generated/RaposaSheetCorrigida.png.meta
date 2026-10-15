@@ -1,0 +1,895 @@
+fileFormatVersion: 2
+guid: 1dcbba2d48ba46d4681da98e9693dc51
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8371445240620265648
+    second: RaposaSheetCorrigida_0
+  - first:
+      213: -1852915123308516815
+    second: RaposaSheetCorrigida_1
+  - first:
+      213: 1582961009204444040
+    second: RaposaSheetCorrigida_2
+  - first:
+      213: 9068644050490596626
+    second: RaposaSheetCorrigida_3
+  - first:
+      213: 1870742542682033944
+    second: RaposaSheetCorrigida_4
+  - first:
+      213: -4596324101002170714
+    second: RaposaSheetCorrigida_5
+  - first:
+      213: -7166705318814691587
+    second: RaposaSheetCorrigida_6
+  - first:
+      213: 5852638440082867428
+    second: RaposaSheetCorrigida_7
+  - first:
+      213: 4235840573163757341
+    second: RaposaSheetCorrigida_8
+  - first:
+      213: 8907526430668026407
+    second: RaposaSheetCorrigida_9
+  - first:
+      213: -513498335287493307
+    second: RaposaSheetCorrigida_10
+  - first:
+      213: -8667718812437272735
+    second: RaposaSheetCorrigida_11
+  - first:
+      213: -2164810285960998431
+    second: RaposaSheetCorrigida_12
+  - first:
+      213: -7889382736816528429
+    second: RaposaSheetCorrigida_13
+  - first:
+      213: 1210666068128610501
+    second: RaposaSheetCorrigida_14
+  - first:
+      213: 8592925812190360392
+    second: RaposaSheetCorrigida_15
+  - first:
+      213: 39539732558825407
+    second: RaposaSheetCorrigida_16
+  - first:
+      213: -153152453764789325
+    second: RaposaSheetCorrigida_17
+  - first:
+      213: -3497440950028028244
+    second: RaposaSheetCorrigida_18
+  - first:
+      213: -7190737419000502213
+    second: RaposaSheetCorrigida_19
+  - first:
+      213: 5891004333652114445
+    second: RaposaSheetCorrigida_20
+  - first:
+      213: 1854460839297866305
+    second: RaposaSheetCorrigida_21
+  - first:
+      213: -3963266582099777178
+    second: RaposaSheetCorrigida_22
+  - first:
+      213: 2984287949340674081
+    second: RaposaSheetCorrigida_23
+  - first:
+      213: -5492507934538640610
+    second: RaposaSheetCorrigida_24
+  - first:
+      213: 7851546793465968546
+    second: RaposaSheetCorrigida_25
+  - first:
+      213: 5756033809320021376
+    second: RaposaSheetCorrigida_26
+  - first:
+      213: -1399965995454913742
+    second: RaposaSheetCorrigida_27
+  - first:
+      213: 6819541419481180980
+    second: RaposaSheetCorrigida_28
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: RaposaSheetCorrigida_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 721
+        width: 274
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b03ecfa7195d2470800000000000000
+      internalID: 8371445240620265648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RaposaSheetCorrigida_1
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 721
+        width: 274
+        height: 198
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13a2f34338f1946e0800000000000000
+      internalID: -1852915123308516815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RaposaSheetCorrigida_2
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 721
+        width: 260
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88bbce6a6aec7f510800000000000000
+      internalID: 1582961009204444040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RaposaSheetCorrigida_3
+      rect:
+        serializedVersion: 2
+        x: 835
+        y: 724
+        width: 262
+        height: 189
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21d93f757bb4add70800000000000000
+      internalID: 9068644050490596626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RaposaSheetCorrigida_4
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 721
+        width: 262
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81f06c25e6636f910800000000000000
+      internalID: 1870742542682033944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RaposaSheetCorrigida_5
+      rect:
+        serializedVersion: 2
+        x: 1405
+        y: 724
+        width: 264
+        height: 190
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6aee23f15939630c0800000000000000
+      internalID: -4596324101002170714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RaposaSheetCorrigida_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 533
+        width: 290
+        height: 184
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfec52ebb7fba8c90800000000000000
+      internalID: -7166705318814691587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RaposaSheetCorrigida_7
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 529
+        width: 555
+        height: 185
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e48fe317afb83150800000000000000
+      internalID: 5852638440082867428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RaposaSheetCorrigida_8
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 533
+        width: 853
+        height: 186
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1fdc901f8ab8ca30800000000000000
+      internalID: 4235840573163757341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RaposaSheetCorrigida_9
+      rect:
+        serializedVersion: 2
+        x: 1405
+        y: 348
+        width: 267
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 722fe573814ed9b70800000000000000
+      internalID: 8907526430668026407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RaposaSheetCorrigida_10
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 311
+        width: 587
+        height: 207
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54d3f641cffafd8f0800000000000000
+      internalID: -513498335287493307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RaposaSheetCorrigida_11
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 517
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 167a4b3e9a316b780800000000000000
+      internalID: -8667718812437272735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RaposaSheetCorrigida_12
+      rect:
+        serializedVersion: 2
+        x: 865
+        y: 515
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e1de2bb38c05f1e0800000000000000
+      internalID: -2164810285960998431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RaposaSheetCorrigida_13
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 517
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d3a3fa5338438290800000000000000
+      internalID: -7889382736816528429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RaposaSheetCorrigida_14
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 354
+        width: 278
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c8bc64ef562dc010800000000000000
+      internalID: 1210666068128610501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RaposaSheetCorrigida_15
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 351
+        width: 270
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84334e8bf74304770800000000000000
+      internalID: 8592925812190360392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RaposaSheetCorrigida_16
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 351
+        width: 282
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb7cea16d297c8000800000000000000
+      internalID: 39539732558825407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RaposaSheetCorrigida_17
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 187
+        width: 11
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bbcedc97a4efddf0800000000000000
+      internalID: -153152453764789325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RaposaSheetCorrigida_18
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 0
+        width: 266
+        height: 339
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca6bca67cf7967fc0800000000000000
+      internalID: -3497440950028028244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RaposaSheetCorrigida_19
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 154
+        width: 189
+        height: 189
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b38ad536a6e553c90800000000000000
+      internalID: -7190737419000502213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RaposaSheetCorrigida_20
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 152
+        width: 221
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0cfe95ca3d01c150800000000000000
+      internalID: 5891004333652114445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RaposaSheetCorrigida_21
+      rect:
+        serializedVersion: 2
+        x: 833
+        y: 154
+        width: 266
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14ad838de4e5cb910800000000000000
+      internalID: 1854460839297866305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RaposaSheetCorrigida_22
+      rect:
+        serializedVersion: 2
+        x: 1119
+        y: 152
+        width: 264
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66924c7ba06aff8c0800000000000000
+      internalID: -3963266582099777178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RaposaSheetCorrigida_23
+      rect:
+        serializedVersion: 2
+        x: 1401
+        y: 155
+        width: 269
+        height: 185
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1280ee714125a6920800000000000000
+      internalID: 2984287949340674081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RaposaSheetCorrigida_24
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 14
+        width: 267
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e135fc35221b6c3b0800000000000000
+      internalID: -5492507934538640610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RaposaSheetCorrigida_25
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 14
+        width: 245
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a775e9953c46fc60800000000000000
+      internalID: 7851546793465968546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RaposaSheetCorrigida_26
+      rect:
+        serializedVersion: 2
+        x: 831
+        y: 13
+        width: 260
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08d88a7b04a81ef40800000000000000
+      internalID: 5756033809320021376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RaposaSheetCorrigida_27
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 13
+        width: 276
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 233a84f2852529ce0800000000000000
+      internalID: -1399965995454913742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RaposaSheetCorrigida_28
+      rect:
+        serializedVersion: 2
+        x: 1418
+        y: 12
+        width: 265
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43b2d3f1ac0e3ae50800000000000000
+      internalID: 6819541419481180980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      RaposaSheetCorrigida_0: 8371445240620265648
+      RaposaSheetCorrigida_1: -1852915123308516815
+      RaposaSheetCorrigida_10: -513498335287493307
+      RaposaSheetCorrigida_11: -8667718812437272735
+      RaposaSheetCorrigida_12: -2164810285960998431
+      RaposaSheetCorrigida_13: -7889382736816528429
+      RaposaSheetCorrigida_14: 1210666068128610501
+      RaposaSheetCorrigida_15: 8592925812190360392
+      RaposaSheetCorrigida_16: 39539732558825407
+      RaposaSheetCorrigida_17: -153152453764789325
+      RaposaSheetCorrigida_18: -3497440950028028244
+      RaposaSheetCorrigida_19: -7190737419000502213
+      RaposaSheetCorrigida_2: 1582961009204444040
+      RaposaSheetCorrigida_20: 5891004333652114445
+      RaposaSheetCorrigida_21: 1854460839297866305
+      RaposaSheetCorrigida_22: -3963266582099777178
+      RaposaSheetCorrigida_23: 2984287949340674081
+      RaposaSheetCorrigida_24: -5492507934538640610
+      RaposaSheetCorrigida_25: 7851546793465968546
+      RaposaSheetCorrigida_26: 5756033809320021376
+      RaposaSheetCorrigida_27: -1399965995454913742
+      RaposaSheetCorrigida_28: 6819541419481180980
+      RaposaSheetCorrigida_3: 9068644050490596626
+      RaposaSheetCorrigida_4: 1870742542682033944
+      RaposaSheetCorrigida_5: -4596324101002170714
+      RaposaSheetCorrigida_6: -7166705318814691587
+      RaposaSheetCorrigida_7: 5852638440082867428
+      RaposaSheetCorrigida_8: 4235840573163757341
+      RaposaSheetCorrigida_9: 8907526430668026407
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

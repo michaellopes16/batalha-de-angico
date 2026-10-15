@@ -1,0 +1,687 @@
+fileFormatVersion: 2
+guid: 98afb52c0993ec644bf644104347019c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1371728010817599923
+    second: Movimento_0
+  - first:
+      213: -3978584698960776085
+    second: Movimento_1
+  - first:
+      213: 4083926231263353356
+    second: Movimento_2
+  - first:
+      213: -7889325002830497178
+    second: Movimento_3
+  - first:
+      213: -412534346105886
+    second: Movimento_4
+  - first:
+      213: -8874829290250025560
+    second: Movimento_5
+  - first:
+      213: -5390027027594775197
+    second: Movimento_6
+  - first:
+      213: 1384569778692552989
+    second: Movimento_7
+  - first:
+      213: 1382062070928804509
+    second: Movimento_8
+  - first:
+      213: -9155007299607778007
+    second: Movimento_9
+  - first:
+      213: -4360578731847621763
+    second: Movimento_10
+  - first:
+      213: -6108910913848654668
+    second: Movimento_11
+  - first:
+      213: 5072297938920434479
+    second: Movimento_12
+  - first:
+      213: -6868984852394333745
+    second: Movimento_13
+  - first:
+      213: 7025636233918445460
+    second: Movimento_14
+  - first:
+      213: -7725461002531300692
+    second: Movimento_15
+  - first:
+      213: 3148100616450476574
+    second: Movimento_16
+  - first:
+      213: -1576885326926640095
+    second: Movimento_17
+  - first:
+      213: 1603347117439900135
+    second: Movimento_18
+  - first:
+      213: -8900304375365365150
+    second: Movimento_19
+  - first:
+      213: 7157177027555307722
+    second: Movimento_20
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Movimento_0
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 1143
+        width: 341
+        height: 377
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b97c3dab5b590310800000000000000
+      internalID: 1371728010817599923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Movimento_1
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 1145
+        width: 245
+        height: 367
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6473a5bb4a39c8c0800000000000000
+      internalID: -3978584698960776085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Movimento_2
+      rect:
+        serializedVersion: 2
+        x: 654
+        y: 1399
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0a1a5f05450da830800000000000000
+      internalID: 4083926231263353356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Movimento_3
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 1136
+        width: 337
+        height: 377
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66a3ea895bc738290800000000000000
+      internalID: -7889325002830497178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Movimento_4
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 1381
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ebb7dc5dc88efff0800000000000000
+      internalID: -412534346105886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Movimento_5
+      rect:
+        serializedVersion: 2
+        x: 968
+        y: 1327
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a54a6808c546d480800000000000000
+      internalID: -8874829290250025560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Movimento_6
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 782
+        width: 305
+        height: 357
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 365757ad9f6c235b0800000000000000
+      internalID: -5390027027594775197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Movimento_7
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 773
+        width: 261
+        height: 369
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d19f5b1c0eaf63310800000000000000
+      internalID: 1384569778692552989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Movimento_8
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 958
+        width: 33
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9a804b81221e2310800000000000000
+      internalID: 1382062070928804509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Movimento_9
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 767
+        width: 329
+        height: 378
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92d25c6cd51e2f080800000000000000
+      internalID: -9155007299607778007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Movimento_10
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 359
+        width: 302
+        height: 411
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7369192fbc1c73c0800000000000000
+      internalID: -4360578731847621763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Movimento_11
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 431
+        width: 305
+        height: 344
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b44b87e3e9c83ba0800000000000000
+      internalID: -6108910913848654668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Movimento_12
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 737
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2b6c4ce91c646640800000000000000
+      internalID: 5072297938920434479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Movimento_13
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 412
+        width: 311
+        height: 358
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc92f719ba67ca0a0800000000000000
+      internalID: -6868984852394333745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Movimento_14
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 625
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49772db6ee2108160800000000000000
+      internalID: 7025636233918445460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Movimento_15
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 23
+        width: 301
+        height: 394
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caa1df14626a9c490800000000000000
+      internalID: -7725461002531300692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Movimento_16
+      rect:
+        serializedVersion: 2
+        x: 730
+        y: 359
+        width: 27
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1a08b0d4dc40bb20800000000000000
+      internalID: 3148100616450476574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Movimento_17
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 29
+        width: 285
+        height: 326
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12c030d5627cd1ae0800000000000000
+      internalID: -1576885326926640095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Movimento_18
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 255
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e9d6aa55bb304610800000000000000
+      internalID: 1603347117439900135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Movimento_19
+      rect:
+        serializedVersion: 2
+        x: 730
+        y: 29
+        width: 273
+        height: 310
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2621e719354cb7480800000000000000
+      internalID: -8900304375365365150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Movimento_20
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 39
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac035021696635360800000000000000
+      internalID: 7157177027555307722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Movimento_0: 1371728010817599923
+      Movimento_1: -3978584698960776085
+      Movimento_10: -4360578731847621763
+      Movimento_11: -6108910913848654668
+      Movimento_12: 5072297938920434479
+      Movimento_13: -6868984852394333745
+      Movimento_14: 7025636233918445460
+      Movimento_15: -7725461002531300692
+      Movimento_16: 3148100616450476574
+      Movimento_17: -1576885326926640095
+      Movimento_18: 1603347117439900135
+      Movimento_19: -8900304375365365150
+      Movimento_2: 4083926231263353356
+      Movimento_20: 7157177027555307722
+      Movimento_3: -7889325002830497178
+      Movimento_4: -412534346105886
+      Movimento_5: -8874829290250025560
+      Movimento_6: -5390027027594775197
+      Movimento_7: 1384569778692552989
+      Movimento_8: 1382062070928804509
+      Movimento_9: -9155007299607778007
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

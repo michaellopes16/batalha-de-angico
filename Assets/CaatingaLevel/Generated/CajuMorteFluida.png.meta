@@ -1,0 +1,713 @@
+fileFormatVersion: 2
+guid: 647179e6fe8825044b55ae315aa6af28
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7290369005092956607
+    second: CajuMorteFluida_0
+  - first:
+      213: 4969855171074570087
+    second: CajuMorteFluida_1
+  - first:
+      213: -6156730152294869716
+    second: CajuMorteFluida_2
+  - first:
+      213: -8812678103902341333
+    second: CajuMorteFluida_3
+  - first:
+      213: -3477941268851710291
+    second: CajuMorteFluida_4
+  - first:
+      213: -9213844355284081410
+    second: CajuMorteFluida_5
+  - first:
+      213: -4517662057841968179
+    second: CajuMorteFluida_6
+  - first:
+      213: 7055191682947872168
+    second: CajuMorteFluida_7
+  - first:
+      213: -1304150647483261336
+    second: CajuMorteFluida_8
+  - first:
+      213: 1584983675877399337
+    second: CajuMorteFluida_9
+  - first:
+      213: 5762260470096987424
+    second: CajuMorteFluida_10
+  - first:
+      213: 104755402679346603
+    second: CajuMorteFluida_11
+  - first:
+      213: 411183128680842437
+    second: CajuMorteFluida_12
+  - first:
+      213: 6674606204621124403
+    second: CajuMorteFluida_13
+  - first:
+      213: -730469405829420882
+    second: CajuMorteFluida_14
+  - first:
+      213: -4847625351404595745
+    second: CajuMorteFluida_15
+  - first:
+      213: -5168806313984738595
+    second: CajuMorteFluida_16
+  - first:
+      213: -7194781877320343263
+    second: CajuMorteFluida_17
+  - first:
+      213: 6223806703599156989
+    second: CajuMorteFluida_18
+  - first:
+      213: -487492274347864951
+    second: CajuMorteFluida_19
+  - first:
+      213: -438534098674662291
+    second: CajuMorteFluida_20
+  - first:
+      213: -1768156370762958733
+    second: CajuMorteFluida_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: CajuMorteFluida_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 534
+        width: 407
+        height: 514
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb9651eebf79c2560800000000000000
+      internalID: 7290369005092956607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CajuMorteFluida_1
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 643
+        width: 357
+        height: 411
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 767b90952f878f440800000000000000
+      internalID: 4969855171074570087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CajuMorteFluida_2
+      rect:
+        serializedVersion: 2
+        x: 666
+        y: 556
+        width: 459
+        height: 510
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c251786db86ee8aa0800000000000000
+      internalID: -6156730152294869716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CajuMorteFluida_3
+      rect:
+        serializedVersion: 2
+        x: 983
+        y: 1038
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b27b901c4f313b580800000000000000
+      internalID: -8812678103902341333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CajuMorteFluida_4
+      rect:
+        serializedVersion: 2
+        x: 1146
+        y: 609
+        width: 269
+        height: 356
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da62c68c7dedbbfc0800000000000000
+      internalID: -3477941268851710291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CajuMorteFluida_5
+      rect:
+        serializedVersion: 2
+        x: 1197
+        y: 963
+        width: 236
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef4ed8b3069d12080800000000000000
+      internalID: -9213844355284081410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CajuMorteFluida_6
+      rect:
+        serializedVersion: 2
+        x: 1362
+        y: 1040
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcbb1134b4a0e41c0800000000000000
+      internalID: -4517662057841968179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CajuMorteFluida_7
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 649
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a5f564a47319e160800000000000000
+      internalID: 7055191682947872168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CajuMorteFluida_8
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 292
+        width: 274
+        height: 308
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86e1a2355e9b6ede0800000000000000
+      internalID: -1304150647483261336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CajuMorteFluida_9
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 244
+        width: 325
+        height: 337
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92b177f614efef510800000000000000
+      internalID: 1584983675877399337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CajuMorteFluida_10
+      rect:
+        serializedVersion: 2
+        x: 730
+        y: 572
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02508672e59a7ff40800000000000000
+      internalID: 5762260470096987424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CajuMorteFluida_11
+      rect:
+        serializedVersion: 2
+        x: 740
+        y: 234
+        width: 333
+        height: 317
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba56105db7a247100800000000000000
+      internalID: 104755402679346603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CajuMorteFluida_12
+      rect:
+        serializedVersion: 2
+        x: 1001
+        y: 550
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c4c7a280e0d4b500800000000000000
+      internalID: 411183128680842437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CajuMorteFluida_13
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 23
+        width: 329
+        height: 234
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3337f02caf6f0ac50800000000000000
+      internalID: 6674606204621124403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CajuMorteFluida_14
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 307
+        width: 17
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea82f3212f9dcd5f0800000000000000
+      internalID: -730469405829420882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CajuMorteFluida_15
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 331
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd5d95d3d66c9bcb0800000000000000
+      internalID: -4847625351404595745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CajuMorteFluida_16
+      rect:
+        serializedVersion: 2
+        x: 1084
+        y: 245
+        width: 336
+        height: 286
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddab42efa06b448b0800000000000000
+      internalID: -5168806313984738595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CajuMorteFluida_17
+      rect:
+        serializedVersion: 2
+        x: 1184
+        y: 295
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12127ed8000072c90800000000000000
+      internalID: -7194781877320343263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CajuMorteFluida_18
+      rect:
+        serializedVersion: 2
+        x: 1275
+        y: 315
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfef8b6c8376f5650800000000000000
+      internalID: 6223806703599156989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CajuMorteFluida_19
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 38
+        width: 342
+        height: 195
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98c8fbcfb541c39f0800000000000000
+      internalID: -487492274347864951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CajuMorteFluida_20
+      rect:
+        serializedVersion: 2
+        x: 1303
+        y: 226
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d64c99a8f830ae9f0800000000000000
+      internalID: -438534098674662291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CajuMorteFluida_21
+      rect:
+        serializedVersion: 2
+        x: 722
+        y: 23
+        width: 700
+        height: 200
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 378745d162f3677e0800000000000000
+      internalID: -1768156370762958733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      CajuMorteFluida_0: 7290369005092956607
+      CajuMorteFluida_1: 4969855171074570087
+      CajuMorteFluida_10: 5762260470096987424
+      CajuMorteFluida_11: 104755402679346603
+      CajuMorteFluida_12: 411183128680842437
+      CajuMorteFluida_13: 6674606204621124403
+      CajuMorteFluida_14: -730469405829420882
+      CajuMorteFluida_15: -4847625351404595745
+      CajuMorteFluida_16: -5168806313984738595
+      CajuMorteFluida_17: -7194781877320343263
+      CajuMorteFluida_18: 6223806703599156989
+      CajuMorteFluida_19: -487492274347864951
+      CajuMorteFluida_2: -6156730152294869716
+      CajuMorteFluida_20: -438534098674662291
+      CajuMorteFluida_21: -1768156370762958733
+      CajuMorteFluida_3: -8812678103902341333
+      CajuMorteFluida_4: -3477941268851710291
+      CajuMorteFluida_5: -9213844355284081410
+      CajuMorteFluida_6: -4517662057841968179
+      CajuMorteFluida_7: 7055191682947872168
+      CajuMorteFluida_8: -1304150647483261336
+      CajuMorteFluida_9: 1584983675877399337
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

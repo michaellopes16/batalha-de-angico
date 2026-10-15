@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 41e1b829934d0624ba28b448ef9c7950
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 8
+  packageName: Character Customization
+  packageVersion: 1.01
+  assetPath: Assets/Plugins/Editor/CreateAssetbundles.cs
+  uploadId: 24420

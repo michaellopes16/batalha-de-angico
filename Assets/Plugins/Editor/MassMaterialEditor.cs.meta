@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: ee39f7416e8f48c4bb883ba308879685
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 8
+  packageName: Character Customization
+  packageVersion: 1.01
+  assetPath: Assets/Plugins/Editor/MassMaterialEditor.cs
+  uploadId: 24420

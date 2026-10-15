@@ -1,0 +1,3 @@
+Carcara: 30 frames; idle/move/attack/hurt/death; consistent PPU=146,4286
+Escorpiao: 30 frames; idle/move/attack/hurt/death; consistent PPU=220
+Cururu: 30 frames; idle/move/attack/hurt/death; consistent PPU=158,8889

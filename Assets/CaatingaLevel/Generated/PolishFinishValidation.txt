@@ -1,0 +1,5 @@
+PASS Coin count has visible text geometry
+PASS Caju name has visible text geometry
+PASS Dust particles render and simulate
+PASS Dust fades without accumulating particles
+PASS Power activation consumes exactly one charge

@@ -1,0 +1,791 @@
+fileFormatVersion: 2
+guid: 72e7c483d4f3b864e9f776e32b1ad92a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8910810565376448996
+    second: Passadas_0
+  - first:
+      213: -2781098447283026342
+    second: Passadas_1
+  - first:
+      213: -269734939985965007
+    second: Passadas_2
+  - first:
+      213: 1361487926143312876
+    second: Passadas_3
+  - first:
+      213: -6720972700048764882
+    second: Passadas_4
+  - first:
+      213: 8710915840223236771
+    second: Passadas_5
+  - first:
+      213: 1043502065883436168
+    second: Passadas_6
+  - first:
+      213: 2416474842021700943
+    second: Passadas_7
+  - first:
+      213: 6338958735687183509
+    second: Passadas_8
+  - first:
+      213: 2076522408684460366
+    second: Passadas_9
+  - first:
+      213: -9163404239051137943
+    second: Passadas_10
+  - first:
+      213: -6369810272279927736
+    second: Passadas_11
+  - first:
+      213: 32353508774667186
+    second: Passadas_12
+  - first:
+      213: 3237335149344579284
+    second: Passadas_13
+  - first:
+      213: -1214722158164096678
+    second: Passadas_14
+  - first:
+      213: -2844077330213270354
+    second: Passadas_15
+  - first:
+      213: 892605439842643650
+    second: Passadas_16
+  - first:
+      213: 4296584475501577052
+    second: Passadas_17
+  - first:
+      213: -1691792849306182095
+    second: Passadas_18
+  - first:
+      213: -3568604236088396415
+    second: Passadas_19
+  - first:
+      213: -4507934018940164677
+    second: Passadas_20
+  - first:
+      213: 18679975710226177
+    second: Passadas_21
+  - first:
+      213: 3295837007418712860
+    second: Passadas_22
+  - first:
+      213: -1191438435737248349
+    second: Passadas_23
+  - first:
+      213: 949637960975717538
+    second: Passadas_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Passadas_0
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 647
+        width: 291
+        height: 632
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e99f0a6ffe89ab70800000000000000
+      internalID: 8910810565376448996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Passadas_1
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 28
+        width: 320
+        height: 1256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a560e4472bd8769d0800000000000000
+      internalID: -2781098447283026342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Passadas_2
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 1147
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13010ae4085b14cf0800000000000000
+      internalID: -269734939985965007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Passadas_3
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 641
+        width: 251
+        height: 643
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce361cb2e0af4e210800000000000000
+      internalID: 1361487926143312876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Passadas_4
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 1120
+        width: 54
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e20de7440fe4ab2a0800000000000000
+      internalID: -6720972700048764882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Passadas_5
+      rect:
+        serializedVersion: 2
+        x: 935
+        y: 962
+        width: 249
+        height: 322
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a254d4edc363e870800000000000000
+      internalID: 8710915840223236771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Passadas_6
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 1096
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8845e57a9934b7e00800000000000000
+      internalID: 1043502065883436168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Passadas_7
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 868
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f452f57d01b098120800000000000000
+      internalID: 2416474842021700943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Passadas_8
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 649
+        width: 273
+        height: 316
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59c6e76826188f750800000000000000
+      internalID: 6338958735687183509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Passadas_9
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 809
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4996c9f02a41dc10800000000000000
+      internalID: 2076522408684460366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Passadas_10
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 813
+        width: 32
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96c5c06f46c05d080800000000000000
+      internalID: -9163404239051137943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Passadas_11
+      rect:
+        serializedVersion: 2
+        x: 903
+        y: 785
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 844ee1a5e43e997a0800000000000000
+      internalID: -6369810272279927736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Passadas_12
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 733
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b360c54851f27000800000000000000
+      internalID: 32353508774667186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Passadas_13
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 0
+        width: 273
+        height: 645
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ded19b8a235dec20800000000000000
+      internalID: 3237335149344579284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Passadas_14
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 549
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5945dd02a0742fe0800000000000000
+      internalID: -1214722158164096678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Passadas_15
+      rect:
+        serializedVersion: 2
+        x: 637
+        y: 29
+        width: 283
+        height: 618
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eac85ea9cbec788d0800000000000000
+      internalID: -2844077330213270354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Passadas_16
+      rect:
+        serializedVersion: 2
+        x: 909
+        y: 341
+        width: 303
+        height: 305
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cee6661beb236c00800000000000000
+      internalID: 892605439842643650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Passadas_17
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 360
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c53cab1f0d880ab30800000000000000
+      internalID: 4296584475501577052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Passadas_18
+      rect:
+        serializedVersion: 2
+        x: 1044
+        y: 352
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13e1f87fd5b8588e0800000000000000
+      internalID: -1691792849306182095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Passadas_19
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 256
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1853ff3ca55c97ec0800000000000000
+      internalID: -3568604236088396415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Passadas_20
+      rect:
+        serializedVersion: 2
+        x: 935
+        y: 53
+        width: 277
+        height: 292
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb52c22d4e99071c0800000000000000
+      internalID: -4507934018940164677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Passadas_21
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 212
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 107fe94c65d524000800000000000000
+      internalID: 18679975710226177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Passadas_22
+      rect:
+        serializedVersion: 2
+        x: 894
+        y: 212
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1367c0db4a2dbd20800000000000000
+      internalID: 3295837007418712860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Passadas_23
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 175
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ad52222e09277fe0800000000000000
+      internalID: -1191438435737248349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Passadas_24
+      rect:
+        serializedVersion: 2
+        x: 890
+        y: 143
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a41f21b1bacd2d00800000000000000
+      internalID: 949637960975717538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Passadas_0: 8910810565376448996
+      Passadas_1: -2781098447283026342
+      Passadas_10: -9163404239051137943
+      Passadas_11: -6369810272279927736
+      Passadas_12: 32353508774667186
+      Passadas_13: 3237335149344579284
+      Passadas_14: -1214722158164096678
+      Passadas_15: -2844077330213270354
+      Passadas_16: 892605439842643650
+      Passadas_17: 4296584475501577052
+      Passadas_18: -1691792849306182095
+      Passadas_19: -3568604236088396415
+      Passadas_2: -269734939985965007
+      Passadas_20: -4507934018940164677
+      Passadas_21: 18679975710226177
+      Passadas_22: 3295837007418712860
+      Passadas_23: -1191438435737248349
+      Passadas_24: 949637960975717538
+      Passadas_3: 1361487926143312876
+      Passadas_4: -6720972700048764882
+      Passadas_5: 8710915840223236771
+      Passadas_6: 1043502065883436168
+      Passadas_7: 2416474842021700943
+      Passadas_8: 6338958735687183509
+      Passadas_9: 2076522408684460366
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

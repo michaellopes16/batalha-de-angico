@@ -1,0 +1,63 @@
+PASS Day contains two new tatu-bola enemies
+PASS Potion ability and HUD are bound
+PASS Snake nest uses smaller egg artwork
+PASS Tatu sees Caju and plays curl preparation
+PASS Tatu armor blocks attacks while curling
+PASS Tatu switches to rolling attack animation
+PASS Rolling attack moves toward Caju
+PASS Tatu has vulnerable recovery after attack
+PASS Tatu damage animation plays in recovery window
+PASS Tatu plays death and disables damage collision
+PASS Defeated tatu is removed after animation
+PASS Day still celebrates before next chapter
+PASS Night leads to new cave chapter
+PASS Night uses authored dark terrain: Terreno lunar 37 @ 2,3
+PASS Night uses authored dark terrain: Terreno lunar 32 @ 1,8
+PASS Night uses authored dark terrain: Terreno lunar 30 @ -0,65
+PASS Night uses authored dark terrain: Terreno lunar 20 @ -0,65
+PASS Night uses authored dark terrain: Terreno lunar 13 @ 2
+PASS Night uses authored dark terrain: Terreno lunar 23 @ 2,2
+PASS Night uses authored dark terrain: Terreno lunar 10 @ -0,65
+PASS Night uses authored dark terrain: Terreno lunar 21 @ 0
+PASS Night uses authored dark terrain: Terreno lunar 3 @ 1,8
+PASS Night uses authored dark terrain: Terreno lunar 17 @ 3,1
+PASS Night uses authored dark terrain: Terreno lunar 7 @ 2,4
+PASS Night uses authored dark terrain: Terreno lunar 11 @ 0
+PASS Night uses authored dark terrain: Terreno lunar 31 @ 0
+PASS Night uses authored dark terrain: Terreno lunar 0 @ 0
+PASS All night ghosts require spiritual power
+PASS Blue potion collision adds one spiritual charge
+PASS Ordinary damage passes through unblessed ghost
+PASS T potion activation consumes one charge and fires special light
+PASS Spiritual projectile physically damages ghost
+PASS Special weapon consumes no slingshot stones
+PASS Spiritual power has distinct cyan aura and timed HUD
+PASS Second spiritual ray kills ghost
+PASS Spiritual effect can end independently of normal power
+PASS Incorrect rune keeps gate closed and resets order
+PASS Wrong second rune resets partial sequence
+PASS Correct rune order disables solid gate and animates opening
+PASS Night terrain keeps ground collision aligned
+PASS Authored night thin platform supports landing
+PASS Night celebrates before cave transition
+PASS Campaign automatically loads cave chapter
+PASS Unused spiritual potions carry into cave
+PASS Cave has its own stars and sonic guardian
+PASS Cave contains four tatu-bola patrols
+PASS Cave contains two announced rock traps
+PASS Cave uses authored parallax layer 03_Proxima
+PASS Cave uses authored parallax layer 02_Intermediaria
+PASS Cave uses authored parallax layer 01_Distante
+PASS Cave floor supports Caju
+PASS Cave thin ledge supports Caju
+PASS Stepping on blue plate materializes timed bridge
+PASS Timed bridge carries Caju above spikes
+PASS Unoccupied bridge retracts after timer
+PASS Cave rune order differs from night
+PASS Cave logic gate opens after its own correct order
+PASS Rock trap displays warning before enabling damage
+PASS Falling rock is visible whenever its hazard collider is active
+PASS Cave guardian executes announced sonic attack
+PASS Cave exit requires defeating its guardian
+PASS Guardian death unlocks cave exit
+PASS Unlocked cave arrival celebrates and ends campaign

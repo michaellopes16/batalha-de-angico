@@ -1,0 +1,830 @@
+fileFormatVersion: 2
+guid: 2c006deda05fe4f4eb6bac5fe9b4b730
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -148868631303575469
+    second: humanos_0
+  - first:
+      213: -3123316696872662005
+    second: humanos_1
+  - first:
+      213: 1634763472296010343
+    second: humanos_2
+  - first:
+      213: 252712298836308570
+    second: humanos_3
+  - first:
+      213: 674934355067339420
+    second: humanos_4
+  - first:
+      213: 3494198840616273033
+    second: humanos_5
+  - first:
+      213: 5941469018887363774
+    second: humanos_6
+  - first:
+      213: -6163280623259586819
+    second: humanos_7
+  - first:
+      213: -2648971605853403461
+    second: humanos_8
+  - first:
+      213: 1786425999025363076
+    second: humanos_9
+  - first:
+      213: -4220672804193960027
+    second: humanos_10
+  - first:
+      213: 7471050663391247252
+    second: humanos_11
+  - first:
+      213: 6760987856870984747
+    second: humanos_12
+  - first:
+      213: 969789998280027107
+    second: humanos_13
+  - first:
+      213: 8048809115515719447
+    second: humanos_14
+  - first:
+      213: 821613333073494808
+    second: humanos_15
+  - first:
+      213: 2917013206427393837
+    second: humanos_16
+  - first:
+      213: 5078987370461463784
+    second: humanos_17
+  - first:
+      213: -3311565690764705909
+    second: humanos_18
+  - first:
+      213: 2016931807195134744
+    second: humanos_19
+  - first:
+      213: 3569058379466234937
+    second: humanos_20
+  - first:
+      213: 6086963782983921582
+    second: humanos_21
+  - first:
+      213: -7913118034099744614
+    second: humanos_22
+  - first:
+      213: 4986389879731152924
+    second: humanos_23
+  - first:
+      213: 5022286793819865144
+    second: humanos_24
+  - first:
+      213: -8815375372809487506
+    second: humanos_25
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: humanos_0
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 1020
+        width: 151
+        height: 203
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 358a3f0c4cc1fedf0800000000000000
+      internalID: -148868631303575469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: humanos_1
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 1010
+        width: 165
+        height: 223
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0ccbd12300c7a4d0800000000000000
+      internalID: -3123316696872662005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: humanos_2
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 1012
+        width: 148
+        height: 211
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 762ecf977b8dfa610800000000000000
+      internalID: 1634763472296010343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: humanos_3
+      rect:
+        serializedVersion: 2
+        x: 557
+        y: 1006
+        width: 166
+        height: 217
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a52b2823f70d18300800000000000000
+      internalID: 252712298836308570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: humanos_4
+      rect:
+        serializedVersion: 2
+        x: 735
+        y: 1020
+        width: 166
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c920f705839dd5900800000000000000
+      internalID: 674934355067339420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: humanos_5
+      rect:
+        serializedVersion: 2
+        x: 914
+        y: 992
+        width: 149
+        height: 226
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 984c38d1553ed7030800000000000000
+      internalID: 3494198840616273033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: humanos_6
+      rect:
+        serializedVersion: 2
+        x: 1093
+        y: 1016
+        width: 136
+        height: 206
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebc15cae796547250800000000000000
+      internalID: 5941469018887363774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: humanos_7
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 801
+        width: 612
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfe60977de0a77aa0800000000000000
+      internalID: -6163280623259586819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: humanos_8
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 905
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb6030dfb56fc3bd0800000000000000
+      internalID: -2648971605853403461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: humanos_9
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 795
+        width: 182
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 488dd613bf8aac810800000000000000
+      internalID: 1786425999025363076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: humanos_10
+      rect:
+        serializedVersion: 2
+        x: 814
+        y: 779
+        width: 428
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5affdd852782d65c0800000000000000
+      internalID: -4220672804193960027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: humanos_11
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 648
+        width: 5
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49bb16abef08ea760800000000000000
+      internalID: 7471050663391247252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: humanos_12
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 568
+        width: 170
+        height: 224
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2c468372aad3dd50800000000000000
+      internalID: 6760987856870984747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: humanos_13
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 561
+        width: 176
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3eb25328dd2657d00800000000000000
+      internalID: 969789998280027107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: humanos_14
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 562
+        width: 188
+        height: 224
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71f8d330f3d13bf60800000000000000
+      internalID: 8048809115515719447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: humanos_15
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 569
+        width: 191
+        height: 217
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 813029c29f4f66b00800000000000000
+      internalID: 821613333073494808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: humanos_16
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 552
+        width: 180
+        height: 231
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2f5a366e005b7820800000000000000
+      internalID: 2917013206427393837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: humanos_17
+      rect:
+        serializedVersion: 2
+        x: 1055
+        y: 564
+        width: 182
+        height: 222
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e40d039a103c7640800000000000000
+      internalID: 5078987370461463784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: humanos_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 357
+        width: 642
+        height: 206
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8f3997bc84fa02d0800000000000000
+      internalID: -3311565690764705909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: humanos_19
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 359
+        width: 602
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81b7d00eac49dfb10800000000000000
+      internalID: 2016931807195134744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: humanos_20
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 520
+        width: 15
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93c57babfa7d78130800000000000000
+      internalID: 3569058379466234937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: humanos_21
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 408
+        height: 354
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eafac6d7f4d397450800000000000000
+      internalID: 6086963782983921582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: humanos_22
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 13
+        width: 406
+        height: 343
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a905fbfc215fe2290800000000000000
+      internalID: -7913118034099744614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: humanos_23
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 12
+        width: 308
+        height: 344
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c186af43d27333540800000000000000
+      internalID: 4986389879731152924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: humanos_24
+      rect:
+        serializedVersion: 2
+        x: 1098
+        y: 160
+        width: 142
+        height: 197
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 830c4c1da3fb2b540800000000000000
+      internalID: 5022286793819865144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: humanos_25
+      rect:
+        serializedVersion: 2
+        x: 1015
+        y: 12
+        width: 227
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6bb6f5edce79a580800000000000000
+      internalID: -8815375372809487506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      humanos_0: -148868631303575469
+      humanos_1: -3123316696872662005
+      humanos_10: -4220672804193960027
+      humanos_11: 7471050663391247252
+      humanos_12: 6760987856870984747
+      humanos_13: 969789998280027107
+      humanos_14: 8048809115515719447
+      humanos_15: 821613333073494808
+      humanos_16: 2917013206427393837
+      humanos_17: 5078987370461463784
+      humanos_18: -3311565690764705909
+      humanos_19: 2016931807195134744
+      humanos_2: 1634763472296010343
+      humanos_20: 3569058379466234937
+      humanos_21: 6086963782983921582
+      humanos_22: -7913118034099744614
+      humanos_23: 4986389879731152924
+      humanos_24: 5022286793819865144
+      humanos_25: -8815375372809487506
+      humanos_3: 252712298836308570
+      humanos_4: 674934355067339420
+      humanos_5: 3494198840616273033
+      humanos_6: 5941469018887363774
+      humanos_7: -6163280623259586819
+      humanos_8: -2648971605853403461
+      humanos_9: 1786425999025363076
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

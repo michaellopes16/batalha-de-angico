@@ -1,0 +1,16 @@
+PASS Player grounded on collision Tilemap
+PASS 28 collectibles configured
+PASS 5 enemies configured
+PASS 3 parallax layers configured
+PASS Jump rises above ground
+PASS Jump lands on solid terrain
+PASS Collectible increments HUD counter
+PASS Checkpoint changes respawn position
+PASS Fall respawns at checkpoint
+PASS Respawn restores health
+PASS Hazard inflicts damage
+PASS Enemy dies when damaged
+PASS Parallax responds to camera travel
+PASS Camera follows player across level
+PASS Arrival completes the level
+PASS Finish disables player movement

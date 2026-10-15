@@ -1,0 +1,24 @@
+{
+  "size": [
+    3072,
+    512
+  ],
+  "repeat": "mirrored period, identical left/right edge pixels",
+  "layers": [
+    {
+      "file": "01_Distante.png",
+      "factor": 0.08,
+      "sortingOrder": -30
+    },
+    {
+      "file": "02_Intermediaria.png",
+      "factor": 0.25,
+      "sortingOrder": -20
+    },
+    {
+      "file": "03_Proxima.png",
+      "factor": 0.5,
+      "sortingOrder": -10
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+PASS Visible block matches collision: Parede • salto direito
+PASS Visible block matches collision: Plataforma móvel • travessia
+PASS Visible block matches collision: Plataforma de recompensa
+PASS Visible block matches collision: Plataforma móvel • elevador
+PASS Visible block matches collision: Parede • salto esquerdo
+PASS No invisible barrier along lower wall-course route
+PASS Snake nest has three animated guardians
+PASS Expanded route contains 40 stars
+PASS Finish moved to expanded village
+PASS Physics traversal passes beneath both walls
+PASS Aligned left wall still supports wall sliding
+PASS Aligned left wall supports wall jump
+PASS Player lands at top reward ledge
+PASS Background covers elevated camera: 03_Proxima
+PASS Background covers elevated camera: 01_Distante
+PASS Background covers elevated camera: 02_Intermediaria
+PASS Caju remains inside high camera framing
+PASS Activation consumes a charge and starts power
+PASS Activation creates initial shockwave
+PASS U while powered damages multiple enemies with shockwave
+PASS Repeat shockwave does not consume another charge
+PASS Shockwave and active aura are visible
+PASS Powered melee deals two damage instead of one
+PASS Caju enters dedicated death animation
+PASS Life remains until death animation ends
+PASS Death disables player collision and further hits
+PASS Caju falls into a prone death pose
+PASS Death completes before respawn and consumes exactly one life
+PASS Respawn restores collider and upright pose
+PASS Expanded village has solid reachable ground
+PASS Expanded arrival trigger completes the level

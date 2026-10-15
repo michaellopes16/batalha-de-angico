@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/SertaoPixel/Scenes/Angico_Abertura.unity
+    guid: 00000000000000000000000000000000
+  - enabled: 1
+    path: Assets/SertaoPixel/Scenes/Angico_Mundo1_PixelRPG.unity
+    guid: bf6b755d62ff6734eb3e78aa279bbe35
+  - enabled: 1
+    path: Assets/CaatingaLevel/Scenes/Caatinga_Abertura.unity
+    guid: fc52147f7099f82458ba7e9d0eca47ac
+  - enabled: 1
+    path: Assets/CaatingaLevel/Scenes/Caatinga_BatalhaDeAngico.unity
+    guid: 54ebe580b8444f1418f8e5ffa519fe1a
+  - enabled: 1
+    path: Assets/CaatingaLevel/Scenes/Caatinga_CaminhoDaRaposa.unity
+    guid: aa4cc6bdbbb288143b360dbaa3880c12
+  - enabled: 1
+    path: Assets/CaatingaLevel/Scenes/Caatinga_CavernaDoEco.unity
+    guid: 4e95da3a4bf63334cb9c3ead83fc5964
+  - enabled: 1
+    path: Assets/CaatingaLevel/Scenes/Caatinga_ChuvaNoSertao.unity
+    guid: d471e0ab71d8c3c4a9c3933c9c71b095
+  - enabled: 1
+    path: Assets/CaatingaLevel/Scenes/Caatinga_Epilogo.unity
+    guid: 14333db19e4f9e642a34d68b79377fd0
+  - enabled: 1
+    path: Assets/CaatingaLevel/Scenes/Caatinga_EscolhaPersonagem.unity
+    guid: 0de95419590e856458269e1de5afa9b4
+  - enabled: 1
+    path: Assets/CaatingaLevel/Scenes/Caatinga_FortalezaDoMandacaru.unity
+    guid: 1081bd02df582194aa2c3b862a1f5e54
+  - enabled: 1
+    path: Assets/CaatingaLevel/Scenes/Caatinga_Mapa.unity
+    guid: b33663ebd9d4ab04c9c94f2fab071acc
+  - enabled: 1
+    path: Assets/CaatingaLevel/Scenes/Caatinga_NoiteDosEncantos.unity
+    guid: 17eca60451666d54a9c5977c4af038ec
+  - enabled: 1
+    path: Assets/CaatingaLevel/Scenes/Caatinga_SertaoRenascido.unity
+    guid: 2367da5f5242d074a8308ea2de5ee92f
+  - enabled: 1
+    path: Assets/CaatingaLevel/Scenes/Caatinga_TrilhaDoAnjico.unity
+    guid: 59953213b1f9ec14d88da812243f3fbb
+  m_configObjects: {}
+  m_UseUCBPForAssetBundles: 0

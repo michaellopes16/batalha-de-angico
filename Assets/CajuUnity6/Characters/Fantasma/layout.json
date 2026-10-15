@@ -1,0 +1,498 @@
+{
+  "actor": "Fantasma",
+  "scale": 1.375921375921376,
+  "rows": [
+    0,
+    229,
+    454,
+    681,
+    911,
+    1145
+  ],
+  "cells": [
+    512,
+    512
+  ],
+  "frames": [
+    {
+      "action": "parado",
+      "frame": 0,
+      "source_box": [
+        41,
+        20,
+        183,
+        226
+      ],
+      "bounds": [
+        158,
+        197,
+        353,
+        480
+      ]
+    },
+    {
+      "action": "parado",
+      "frame": 1,
+      "source_box": [
+        268,
+        23,
+        411,
+        225
+      ],
+      "bounds": [
+        157,
+        202,
+        354,
+        480
+      ]
+    },
+    {
+      "action": "parado",
+      "frame": 2,
+      "source_box": [
+        497,
+        19,
+        636,
+        226
+      ],
+      "bounds": [
+        160,
+        195,
+        351,
+        480
+      ]
+    },
+    {
+      "action": "parado",
+      "frame": 3,
+      "source_box": [
+        729,
+        22,
+        876,
+        225
+      ],
+      "bounds": [
+        155,
+        201,
+        357,
+        480
+      ]
+    },
+    {
+      "action": "parado",
+      "frame": 4,
+      "source_box": [
+        966,
+        21,
+        1105,
+        225
+      ],
+      "bounds": [
+        160,
+        199,
+        351,
+        480
+      ]
+    },
+    {
+      "action": "parado",
+      "frame": 5,
+      "source_box": [
+        1197,
+        23,
+        1335,
+        226
+      ],
+      "bounds": [
+        161,
+        201,
+        351,
+        480
+      ]
+    },
+    {
+      "action": "movimento",
+      "frame": 0,
+      "source_box": [
+        25,
+        245,
+        229,
+        427
+      ],
+      "bounds": [
+        115,
+        230,
+        396,
+        480
+      ]
+    },
+    {
+      "action": "movimento",
+      "frame": 1,
+      "source_box": [
+        229,
+        248,
+        456,
+        422
+      ],
+      "bounds": [
+        100,
+        241,
+        412,
+        480
+      ]
+    },
+    {
+      "action": "movimento",
+      "frame": 2,
+      "source_box": [
+        464,
+        245,
+        673,
+        420
+      ],
+      "bounds": [
+        112,
+        239,
+        400,
+        480
+      ]
+    },
+    {
+      "action": "movimento",
+      "frame": 3,
+      "source_box": [
+        675,
+        246,
+        903,
+        421
+      ],
+      "bounds": [
+        99,
+        239,
+        413,
+        480
+      ]
+    },
+    {
+      "action": "movimento",
+      "frame": 4,
+      "source_box": [
+        907,
+        254,
+        1141,
+        429
+      ],
+      "bounds": [
+        95,
+        239,
+        417,
+        480
+      ]
+    },
+    {
+      "action": "movimento",
+      "frame": 5,
+      "source_box": [
+        1173,
+        245,
+        1360,
+        429
+      ],
+      "bounds": [
+        127,
+        227,
+        384,
+        480
+      ]
+    },
+    {
+      "action": "atacando",
+      "frame": 0,
+      "source_box": [
+        45,
+        465,
+        192,
+        660
+      ],
+      "bounds": [
+        155,
+        212,
+        357,
+        480
+      ]
+    },
+    {
+      "action": "atacando",
+      "frame": 1,
+      "source_box": [
+        238,
+        465,
+        439,
+        659
+      ],
+      "bounds": [
+        117,
+        213,
+        394,
+        480
+      ]
+    },
+    {
+      "action": "atacando",
+      "frame": 2,
+      "source_box": [
+        448,
+        467,
+        683,
+        649
+      ],
+      "bounds": [
+        94,
+        230,
+        417,
+        480
+      ]
+    },
+    {
+      "action": "atacando",
+      "frame": 3,
+      "source_box": [
+        683,
+        454,
+        944,
+        660
+      ],
+      "bounds": [
+        76,
+        197,
+        435,
+        480
+      ]
+    },
+    {
+      "action": "atacando",
+      "frame": 4,
+      "source_box": [
+        944,
+        468,
+        1159,
+        645
+      ],
+      "bounds": [
+        108,
+        236,
+        404,
+        480
+      ]
+    },
+    {
+      "action": "atacando",
+      "frame": 5,
+      "source_box": [
+        1159,
+        456,
+        1339,
+        681
+      ],
+      "bounds": [
+        132,
+        170,
+        380,
+        480
+      ]
+    },
+    {
+      "action": "dano",
+      "frame": 0,
+      "source_box": [
+        45,
+        687,
+        188,
+        885
+      ],
+      "bounds": [
+        157,
+        208,
+        354,
+        480
+      ]
+    },
+    {
+      "action": "dano",
+      "frame": 1,
+      "source_box": [
+        261,
+        695,
+        450,
+        887
+      ],
+      "bounds": [
+        126,
+        216,
+        386,
+        480
+      ]
+    },
+    {
+      "action": "dano",
+      "frame": 2,
+      "source_box": [
+        476,
+        685,
+        687,
+        882
+      ],
+      "bounds": [
+        111,
+        209,
+        401,
+        480
+      ]
+    },
+    {
+      "action": "dano",
+      "frame": 3,
+      "source_box": [
+        707,
+        687,
+        940,
+        893
+      ],
+      "bounds": [
+        95,
+        197,
+        416,
+        480
+      ]
+    },
+    {
+      "action": "dano",
+      "frame": 4,
+      "source_box": [
+        956,
+        689,
+        1114,
+        889
+      ],
+      "bounds": [
+        147,
+        205,
+        364,
+        480
+      ]
+    },
+    {
+      "action": "dano",
+      "frame": 5,
+      "source_box": [
+        1196,
+        681,
+        1333,
+        887
+      ],
+      "bounds": [
+        161,
+        197,
+        350,
+        480
+      ]
+    },
+    {
+      "action": "morte",
+      "frame": 0,
+      "source_box": [
+        32,
+        913,
+        190,
+        1123
+      ],
+      "bounds": [
+        147,
+        191,
+        364,
+        480
+      ]
+    },
+    {
+      "action": "morte",
+      "frame": 1,
+      "source_box": [
+        264,
+        911,
+        417,
+        1122
+      ],
+      "bounds": [
+        150,
+        190,
+        361,
+        480
+      ]
+    },
+    {
+      "action": "morte",
+      "frame": 2,
+      "source_box": [
+        478,
+        913,
+        659,
+        1120
+      ],
+      "bounds": [
+        131,
+        195,
+        380,
+        480
+      ]
+    },
+    {
+      "action": "morte",
+      "frame": 3,
+      "source_box": [
+        713,
+        916,
+        886,
+        1116
+      ],
+      "bounds": [
+        137,
+        205,
+        375,
+        480
+      ]
+    },
+    {
+      "action": "morte",
+      "frame": 4,
+      "source_box": [
+        940,
+        916,
+        1118,
+        1119
+      ],
+      "bounds": [
+        133,
+        201,
+        378,
+        480
+      ]
+    },
+    {
+      "action": "morte",
+      "frame": 5,
+      "source_box": [
+        1165,
+        936,
+        1339,
+        1110
+      ],
+      "bounds": [
+        136,
+        241,
+        375,
+        480
+      ]
+    }
+  ]
+}

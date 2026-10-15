@@ -1,0 +1,43 @@
+PASS Day starts with 12 / 12 stones
+PASS HUD displays ammunition
+PASS Ten day stone bags placed
+PASS One released shot consumes exactly one stone
+PASS Last stone can be fired
+PASS Empty bag prevents projectile and reports reload hint
+PASS Stone pickup replenishes six stones
+PASS Collected stone bag is consumed once
+PASS Refill clamps to capacity
+PASS Full ammunition does not waste another bag
+PASS Checkpoint restores health and all ammunition
+PASS Actual finish trigger plays Caju celebration
+PASS Celebration happens before scene transition
+PASS Celebration automatically loads night chapter
+PASS Coins lives powers and stones carry into night
+PASS Night starts healthy with active controls
+PASS Night has its own 24-star objective
+PASS Night contains three ghosts
+PASS Night contains four flying bats
+PASS Ghosts and bats use aerial pursuit
+PASS Three night parallax layers
+PASS Night artwork bound: 01_Distante
+PASS Night artwork bound: 02_Intermediaria
+PASS Night artwork bound: 03_Proxima
+PASS Night start has solid reachable ground
+PASS First night reward platform supports landing
+PASS Optional night tower reward platform supports landing
+PASS Night sky covers high camera: 01_Distante
+PASS Night sky covers high camera: 02_Intermediaria
+PASS Night sky covers high camera: 03_Proxima
+PASS Lower night route passes beneath both walls without invisible barrier
+PASS Bat plays attack animation near Caju
+PASS Bat plays damage animation
+PASS Bat plays death animation and stops collision
+PASS Bat is removed after death animation
+PASS Ghost plays attack animation near Caju
+PASS Ghost plays damage animation
+PASS Ghost plays death animation and stops collision
+PASS Ghost is removed after death animation
+PASS Night arrival also plays celebration
+PASS Second chapter ends campaign without looping or reloading
+PASS Bat pursuit approaches player and changes flight height
+PASS Ghost pursuit approaches player and changes flight height

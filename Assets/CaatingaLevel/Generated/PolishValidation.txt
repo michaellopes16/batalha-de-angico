@@ -1,0 +1,61 @@
+PASS HUD has screen health and three life hearts
+PASS 24 independent coin pickups
+PASS Three collectible power-ups
+PASS Cobra • patrulha proximity attack animation
+PASS Attack telegraph precedes damage • 0
+PASS Attack applies damage at impact • 0
+PASS Hurt animation • 0
+PASS Death animation • 0
+PASS Dead enemy cannot hit • 0
+PASS Corpse removed after complete death clip • 0
+PASS HUD has screen health and three life hearts
+PASS 24 independent coin pickups
+PASS Three collectible power-ups
+PASS Cobra • patrulha proximity attack animation
+PASS Attack telegraph precedes damage • 1
+PASS Attack applies damage at impact • 1
+PASS Hurt animation • 1
+PASS Death animation • 1
+PASS Dead enemy cannot hit • 1
+PASS Corpse removed after complete death clip • 1
+PASS HUD has screen health and three life hearts
+PASS 24 independent coin pickups
+PASS Three collectible power-ups
+PASS Volante • patrulha proximity attack animation
+PASS Attack telegraph precedes damage • 2
+PASS Attack applies damage at impact • 2
+PASS Hurt animation • 2
+PASS Death animation • 2
+PASS Dead enemy cannot hit • 2
+PASS Corpse removed after complete death clip • 2
+PASS HUD has screen health and three life hearts
+PASS 24 independent coin pickups
+PASS Three collectible power-ups
+PASS Jagunco • patrulha proximity attack animation
+PASS Attack telegraph precedes damage • 3
+PASS Attack applies damage at impact • 3
+PASS Hurt animation • 3
+PASS Death animation • 3
+PASS Dead enemy cannot hit • 3
+PASS Corpse removed after complete death clip • 3
+PASS HUD has screen health and three life hearts
+PASS 24 independent coin pickups
+PASS Three collectible power-ups
+PASS Jagunco • patrulha proximity attack animation
+PASS Attack telegraph precedes damage • 4
+PASS Attack applies damage at impact • 4
+PASS Hurt animation • 4
+PASS Death animation • 4
+PASS Dead enemy cannot hit • 4
+PASS Corpse removed after complete death clip • 4
+PASS Dash emits foot dust burst
+PASS Player lands on moving platform
+PASS Moving platform changes position
+PASS Moving platform carries rider
+PASS Course wall triggers wall slide
+PASS Course wall jump pushes away and up
+PASS Coin collision updates count
+PASS Power pickup replenishes charges
+PASS Respawn consumes one heart and restores blood
+PASS HUD coin counter follows gameplay
+PASS Lost life dims a heart
