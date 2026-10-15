@@ -20,7 +20,10 @@ public static class AngicoWebRelease
     {
         if (busy || !File.Exists(Request) || EditorApplication.isCompiling || EditorApplication.isUpdating || EditorApplication.isPlayingOrWillChangePlaymode) return;
         string action = File.ReadAllText(Request).Trim(); File.Delete(Request);
-        if (action == "package") { Package(); return; } Build();
+        if (action == "package") { Package(); return; }
+        if (action == "restore-settings") { PlayerSettings.companyName = "DefaultCompany"; PlayerSettings.productName = "BatalhaDeAnjico"; AssetDatabase.SaveAssets(); return; }
+        if (action == "restore-build") { PlayerSettings.companyName = "DefaultCompany"; PlayerSettings.productName = "BatalhaDeAnjico"; }
+        Build();
     }
     [MenuItem("Tools/Angico/Publicação/Gerar versão WebGL")]
     public static void Build()
@@ -39,8 +42,6 @@ public static class AngicoWebRelease
             PlayerSettings.WebGL.nameFilesAsHashes = true;
             PlayerSettings.WebGL.initialMemorySize = 256;
             PlayerSettings.WebGL.maximumMemorySize = 2048;
-            PlayerSettings.companyName = "Angico";
-            PlayerSettings.productName = "Batalha de Angico";
             PlayerSettings.runInBackground = false;
             string output = Path.Combine(Project, "Web"); Directory.CreateDirectory(output);
             File.WriteAllText(Report, "BUILDING\n" + DateTime.UtcNow.ToString("o") + "\n" + string.Join("\n", scenes));
@@ -56,6 +57,8 @@ public static class AngicoWebRelease
     {
         string web = Path.Combine(Project, "Web"), build = Path.Combine(web, "Build"), index = Path.Combine(web, "index.html");
         string html = File.ReadAllText(index);
+        html = html.Replace("<title>Unity Web Player | " + PlayerSettings.productName + "</title>", "<title>Batalha de Angico</title>");
+        File.WriteAllText(index, html);
         var data = Directory.GetFiles(build, "*.data.unityweb").FirstOrDefault(p => html.Contains(Path.GetFileName(p)));
         if (data == null) return;
         const int chunkSize = 16 * 1024 * 1024;
