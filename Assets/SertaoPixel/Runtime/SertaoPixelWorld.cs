@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.Globalization;
 using System.Linq;
@@ -13,7 +13,7 @@ namespace Angico.PixelWorld {
 public sealed class SertaoPixelWorld : MonoBehaviour {
  public Sprite[] heroes, props, terrain;
  public Sprite[] attacks,pathEdges,shoreEdges;public Sprite grass;
- public Sprite[] challengeArt,mountedPoses,portraits;public Sprite[] cajaSide,regionalGround;public Sprite[][] regionalPaths;
+ public Sprite[] challengeArt,mountedPoses,portraits;public Sprite[] cajaSide,regionalGround;public Texture2D cajaGaitSheet;Sprite[] cajaGait;public Sprite[][] regionalPaths;
  public TextAsset[] contours,rectDefinitions;public Texture2D[] sheets;
  public Material spriteMaterial;
  public Camera view;
@@ -48,7 +48,7 @@ public sealed class SertaoPixelWorld : MonoBehaviour {
  public Sprite CurrentPlayerSprite=>playerSprite.sprite;
  public bool IntroActive{get;private set;}int introStep;float introReady;
  int character, region=-1, walkFrame, puzzleStep;
- float walkDistance, attackUntil, nextShot, dashUntil, dashReady, hurtUntil, spiritUntil, revealAt, messageUntil;
+ float walkCycle, walkDistance, attackUntil, nextShot, dashUntil, dashReady, hurtUntil, spiritUntil, revealAt, messageUntil;
  Vector2 dashDirection;
  bool paused, mapOpen, muted, tips=true;
  bool puzzleSolved;bool running;int mountedId=-1;public readonly bool[] Challenges=new bool[6];readonly int[] challengeSteps=new int[6],challengeMasks=new int[6];float stormDeadline;public bool ChallengeDone(int r)=>Challenges[r];public SpriteRenderer MountSource=>donkey;
@@ -64,7 +64,7 @@ public sealed class SertaoPixelWorld : MonoBehaviour {
  public bool SpiritActive=>Time.time<spiritUntil;
  public bool IsPaused=>paused;
 
- void Start(){playerTexture=new MaterialPropertyBlock();heroes=CreateSprites(sheets[0],8,8,rectDefinitions[0],contours[0]);props=CreateSprites(sheets[1],8,4,rectDefinitions[1],contours[1]);attacks=CreateSprites(sheets[2],8,4,rectDefinitions[2],contours[2],true);terrain=CreateSprites(sheets[3],4,4,null,null);pathEdges=CreateSprites(sheets[4],3,3,null,null);shoreEdges=CreateSprites(sheets[5],3,3,null,null);grass=CreateSprites(sheets[6],1,1,null,null)[0];cajaSide=CreateSprites(sheets[7],8,2,rectDefinitions[3],contours[3],false,heroes[32].bounds.size.y);var regional=CreateSprites(sheets[8],6,9,null,null);regionalGround=CreateSprites(sheets[9],2,3,null,null);regionalPaths=new Sprite[6][];for(int r=0;r<6;r++){regionalPaths[r]=new Sprite[9];for(int i=0;i<9;i++)regionalPaths[r][i]=regional[(r/2*3+i/3)*6+r%2*3+i%3];}mountedPoses=CreateSprites(sheets[10],8,6,rectDefinitions[4],contours[4],false,heroes[0].bounds.size.y*1.32f);portraits=CreateSprites(sheets[11],2,1,rectDefinitions[5],null);challengeArt=CreateSprites(sheets[12],4,2,rectDefinitions[6],contours[6]);BuildWorld();BuildUI();BuildAudio();character=CampaignHub.Hero;bool resume=CampaignHub.PendingLaunch&&CampaignHub.ResumePending;CampaignHub.PendingLaunch=false;StartAdventure(resume);}
+ void Start(){playerTexture=new MaterialPropertyBlock();heroes=CreateSprites(sheets[0],8,8,rectDefinitions[0],contours[0]);props=CreateSprites(sheets[1],8,4,rectDefinitions[1],contours[1]);attacks=CreateSprites(sheets[2],8,4,rectDefinitions[2],contours[2],true);terrain=CreateSprites(sheets[3],4,4,null,null);pathEdges=CreateSprites(sheets[4],3,3,null,null);shoreEdges=CreateSprites(sheets[5],3,3,null,null);grass=CreateSprites(sheets[6],1,1,null,null)[0];cajaSide=CreateSprites(sheets[7],8,2,rectDefinitions[3],contours[3],false,heroes[32].bounds.size.y);var regional=CreateSprites(sheets[8],6,9,null,null);regionalGround=CreateSprites(sheets[9],2,3,null,null);regionalPaths=new Sprite[6][];for(int r=0;r<6;r++){regionalPaths[r]=new Sprite[9];for(int i=0;i<9;i++)regionalPaths[r][i]=regional[(r/2*3+i/3)*6+r%2*3+i%3];}mountedPoses=CreateSprites(sheets[10],8,6,rectDefinitions[4],contours[4],false,heroes[0].bounds.size.y*1.32f);portraits=CreateSprites(sheets[11],2,1,rectDefinitions[5],null);challengeArt=CreateSprites(sheets[12],4,2,rectDefinitions[6],contours[6]);if(cajaGaitSheet)cajaGait=CajaLocomotion.Create(cajaGaitSheet,heroes[32].bounds.size.y);BuildWorld();BuildUI();BuildAudio();character=CampaignHub.Hero;bool resume=CampaignHub.PendingLaunch&&CampaignHub.ResumePending;CampaignHub.PendingLaunch=false;StartAdventure(resume);}
  Sprite[] CreateSprites(Texture2D texture,int cols,int rows,TextAsset definitions,TextAsset mask,bool attack=false,float height=0){
   var rectangles=definitions?definitions.text.Split(new[]{'\r','\n'},StringSplitOptions.RemoveEmptyEntries).Select(l=>l.Split(',').Select(n=>float.Parse(n,CultureInfo.InvariantCulture)).ToArray()).ToArray():null;
   var groups=mask?mask.text.Split(new[]{'\r','\n'},StringSplitOptions.RemoveEmptyEntries).Select(l=>l.Split(',').Select(n=>float.Parse(n,CultureInfo.InvariantCulture)).ToArray()).GroupBy(v=>(int)v[0]).ToDictionary(g=>g.Key,g=>g.ToArray()):null;
@@ -187,8 +187,9 @@ public sealed class SertaoPixelWorld : MonoBehaviour {
   var before=(Vector2)player.position;var next=before;
   if(CanMove(next+new Vector2(delta.x,0)))next.x+=delta.x;
   if(CanMove(next+new Vector2(0,delta.y)))next.y+=delta.y;
-  player.position=next;walkDistance+=Vector2.Distance(before,next);walkFrame=(int)(walkDistance*6)%8;
-  AnimatePlayer(move.sqrMagnitude>.01f);
+  player.position=next;float travelled=Vector2.Distance(before,next);walkDistance+=travelled;
+  walkCycle=Mathf.Repeat(walkCycle+travelled/(Mounted?2.5f:sprint?2.4f:1.8f),1f);walkFrame=character==1&&!Mounted?Mathf.FloorToInt(walkCycle*8)%8:(int)(walkDistance*6)%8;
+  AnimatePlayer(travelled>.0001f);
   Interactable? nearby=null;float near=1.7f;foreach(var it in interactions){if(!it.visual.gameObject.activeSelf)continue;float d=Vector2.Distance(next,it.pos);if(d<near){near=d;nearby=it;}}
   prompt.text=nearby.HasValue?(g!=null?"X":"E")+" • "+nearby.Value.label:"";
   if(k!=null&&k.eKey.wasPressedThisFrame||g!=null&&g.buttonWest.wasPressedThisFrame){if(nearby.HasValue)Interact(nearby.Value);}
@@ -199,7 +200,7 @@ public sealed class SertaoPixelWorld : MonoBehaviour {
   RefreshHUD();
  }
  Vector2 ReadMove(){var k=Keyboard.current;Vector2 v=Vector2.zero;if(k!=null){v.x=(k.dKey.isPressed||k.rightArrowKey.isPressed?1:0)-(k.aKey.isPressed||k.leftArrowKey.isPressed?1:0);v.y=(k.wKey.isPressed||k.upArrowKey.isPressed?1:0)-(k.sKey.isPressed||k.downArrowKey.isPressed?1:0);}var g=Gamepad.current;if(g!=null){var s=g.leftStick.ReadValue();if(s.sqrMagnitude>.04f)v=s;else if(g.dpad.ReadValue().sqrMagnitude>.04f)v=g.dpad.ReadValue();}return v;}
- void AnimatePlayer(bool walking){bool shooting=Time.time<attackUntil;var look=shooting?shotFacing:facing;int dir=Mathf.Abs(look.y)>Mathf.Abs(look.x)?(look.y>0?1:0):2;int frame=walking?walkFrame:0;int row=character*4+dir;Sprite pose=heroes[row*8+frame];if(character==1&&dir==2&&walking)pose=cajaSide[(running?8:0)+frame];if(shooting){frame=Mathf.Clamp((int)((Time.time-(attackUntil-.4f))*20),0,7);AttackDirection=dir;if(dir<2)pose=attacks[(character*2+dir)*8+frame];else pose=heroes[(character*4+3)*8+frame];}if(Mounted)pose=mountedPoses[(character*3+dir)*8+(walking?walkFrame:0)];playerSprite.sprite=pose;playerSprite.flipX=look.x<-.2f&&dir==2;playerSprite.sortingOrder=2000-Mathf.RoundToInt(player.position.y*10)+1;playerSprite.color=Time.time<hurtUntil&&Mathf.Sin(Time.time*30)>0?new Color(1,.4f,.35f):SpiritActive?new Color(.65f,.9f,1):Color.white;
+ void AnimatePlayer(bool walking){bool shooting=Time.time<attackUntil;var look=shooting?shotFacing:facing;int dir=Mathf.Abs(look.y)>Mathf.Abs(look.x)?(look.y>0?1:0):2;int frame=walking?walkFrame:0;int row=character*4+dir;Sprite pose=heroes[row*8+frame];if(character==1&&walking){if(cajaGait!=null&&cajaGait.Length==48)pose=cajaGait[((running?3:0)+dir)*8+frame];else if(dir==2)pose=cajaSide[(running?8:0)+frame];}if(shooting){frame=Mathf.Clamp((int)((Time.time-(attackUntil-.4f))*20),0,7);AttackDirection=dir;if(dir<2)pose=attacks[(character*2+dir)*8+frame];else pose=heroes[(character*4+3)*8+frame];}if(Mounted)pose=mountedPoses[(character*3+dir)*8+(walking?walkFrame:0)];playerSprite.sprite=pose;playerSprite.flipX=look.x<-.2f&&dir==2;playerSprite.sortingOrder=2000-Mathf.RoundToInt(player.position.y*10)+1;playerSprite.color=Time.time<hurtUntil&&Mathf.Sin(Time.time*30)>0?new Color(1,.4f,.35f):SpiritActive?new Color(.65f,.9f,1):Color.white;
   playerSprite.GetPropertyBlock(playerTexture);playerTexture.SetTexture("_MainTex",pose.texture);playerSprite.SetPropertyBlock(playerTexture);
 
  }

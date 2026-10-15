@@ -13,12 +13,14 @@ MonoBehaviour:
   m_Name: CaatingaAvatars
   m_EditorClassIdentifier: 
   femaleController: {fileID: 22100000, guid: fdaac01b0c1358d4fa419678e20c18d8, type: 2}
-  femaleMountedController: {fileID: 22100000, guid: fd19db7a796c272408ee11e694efb7d1, type: 2}
+  femaleMountedController: {fileID: 22100000, guid: fd19db7a796c272408ee11e694efb7d1,
+    type: 2}
   malePortrait: {fileID: 21300000, guid: 08a3ed1c896df09499c1428f3e6cb9d4, type: 3}
   femalePortrait: {fileID: 21300000, guid: b4fb9cec5b57d12429522fc7962c9de6, type: 3}
   maleStanding: {fileID: 21300000, guid: c409c371f3040f34895f9e3792a13786, type: 2}
   femaleStanding: {fileID: 21300000, guid: 43a89a90f0cbba74691d8a8833ef116c, type: 2}
-  femaleCinemaStanding: {fileID: 21300000, guid: 14ab7ccae00221540bfea69c5d0493fc, type: 2}
+  femaleCinemaStanding: {fileID: 21300000, guid: 14ab7ccae00221540bfea69c5d0493fc,
+    type: 2}
   femaleStory:
   - state: parado
     frames:
@@ -38,14 +40,14 @@ MonoBehaviour:
     loop: 1
   - state: andando
     frames:
-    - {fileID: 21300000, guid: 61a8743d96982334f946ba60abd05f26, type: 2}
-    - {fileID: 21300000, guid: d5304554b74b2e44fb1e8c77b8a40243, type: 2}
-    - {fileID: 21300000, guid: 05d35cd63334cff46857f1e158950c36, type: 2}
-    - {fileID: 21300000, guid: efa51811ff35a384c9523a7b30df0ef1, type: 2}
-    - {fileID: 21300000, guid: 95e9ca24d01322f43bb60ecc13dfe8ec, type: 2}
-    - {fileID: 21300000, guid: fc1c245d929767d47b7cb3074d1eeda0, type: 2}
-    - {fileID: 21300000, guid: cc7aac9d339499f4a87d3bf4f96048f5, type: 2}
-    - {fileID: 21300000, guid: 1aea8714054d29a4d9b3af18d5c2c12e, type: 2}
+    - {fileID: 21300000, guid: 3e71e820bf8727b4dbc927b31a02cefa, type: 2}
+    - {fileID: 21300000, guid: 9c874b00c678408469ffc92704a68082, type: 2}
+    - {fileID: 21300000, guid: 24c7b152b136f0749bbeb64494ac0c40, type: 2}
+    - {fileID: 21300000, guid: 5724be9d3a9ca9646afe607a6e9f68f8, type: 2}
+    - {fileID: 21300000, guid: c5d89c97824547140beeac6ff31be31a, type: 2}
+    - {fileID: 21300000, guid: cdb71fd5568df0a4d9a00aba4eba4227, type: 2}
+    - {fileID: 21300000, guid: b4400add395d44541a03adb9c82d1e4c, type: 2}
+    - {fileID: 21300000, guid: d3938e520ceb55a448534ec06974e063, type: 2}
     fps: 10
     times:
     - 0
@@ -143,4 +145,5 @@ MonoBehaviour:
     - 1.04
     duration: 1.1233333
     loop: 0
-  femaleRewardHatMaterial: {fileID: 2100000, guid: fef949f7a60ca584b8ec1c6318c81c98, type: 2}
+  femaleRewardHatMaterial: {fileID: 2100000, guid: fef949f7a60ca584b8ec1c6318c81c98,
+    type: 2}
