@@ -117,9 +117,11 @@ namespace Angico.PixelWorld
         }
 
         // Separate complete-body cycles allow each pose to show the recovery foot.
-        public static Sprite[] CreateCycle(Texture2D sheet, float worldHeight, bool running)
+        public static Sprite[] CreateCycle(Texture2D sheet, float worldHeight, bool running) { return Cycle(sheet,worldHeight,running,4,2,0); }
+        public static Sprite[] CreateChibiCycle(Texture2D sheet,float worldHeight,bool running) { return Cycle(sheet,worldHeight,running,8,4,running?16:0); }
+        static Sprite[] Cycle(Texture2D sheet,float worldHeight,bool running,int columns,int rows,int offset)
         {
-            var rectangles=Bounds(sheet,4,2);var pixels=sheet.GetPixels32();
+            var rectangles=Bounds(sheet,columns,rows).Skip(offset).Take(8).ToArray();var pixels=sheet.GetPixels32();
             float ppu=rectangles.Select(r=>r.height).OrderBy(h=>h).ElementAt(4)/worldHeight;
             return rectangles.Select((rect,i)=>{
                 // Flight frames keep both feet above the support plane.

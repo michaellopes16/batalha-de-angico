@@ -33,8 +33,8 @@ public static class AngicoWebRelease
         try {
             if (!BuildPipeline.IsBuildTargetSupported(BuildTargetGroup.WebGL, BuildTarget.WebGL)) throw new Exception("WebGL Build Support não está disponível neste Editor.");
             if (!EditorSceneManager.SaveCurrentModifiedScenesIfUserWantsTo()) return;
-            var scenes = new[] { Opening, Pixel }.Concat(AssetDatabase.FindAssets("t:Scene", new[] { "Assets/CaatingaLevel/Scenes" })
-                .Select(AssetDatabase.GUIDToAssetPath).Where(p => Path.GetFileName(p).StartsWith("Caatinga_")).OrderBy(p => p)).Distinct().ToArray();
+            AngicoSceneList.Repair();
+            var scenes = AngicoSceneList.RequiredScenes;
             foreach (var scene in scenes) if (!File.Exists(scene)) throw new Exception("Cena ausente: " + scene);
             PlayerSettings.WebGL.compressionFormat = WebGLCompressionFormat.Gzip;
             PlayerSettings.WebGL.decompressionFallback = true;

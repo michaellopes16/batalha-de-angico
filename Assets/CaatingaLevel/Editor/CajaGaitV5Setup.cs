@@ -92,6 +92,7 @@ public static class CajaGaitV5Setup
         }
         EditorUtility.SetDirty(catalog);
         Import(PixelArt, true);
+        Import("Assets/SertaoPixel/Art/CajaChibiLateralV9.png",true);
         Import("Assets/SertaoPixel/Art/CajaCaminhadaV8.png",true);
         Import("Assets/SertaoPixel/Art/CajaCorridaV8.png",true);
         Import("Assets/SertaoPixel/Art/CajaLateralV7.png", true);
@@ -99,8 +100,9 @@ public static class CajaGaitV5Setup
         EditorSceneManager.SaveOpenScenes();
         var scene = EditorSceneManager.OpenScene(PixelWorldSetup.Scene);
         var world = UnityEngine.Object.FindFirstObjectByType<SertaoPixelWorld>();
-        world.cajaWalkV8=AssetDatabase.LoadAssetAtPath<Texture2D>("Assets/SertaoPixel/Art/CajaCaminhadaV8.png");
-        world.cajaRunV8=AssetDatabase.LoadAssetAtPath<Texture2D>("Assets/SertaoPixel/Art/CajaCorridaV8.png");
+        world.cajaChibiGaitSheet=AssetDatabase.LoadAssetAtPath<Texture2D>("Assets/SertaoPixel/Art/CajaChibiLateralV9.png");
+        world.cajaWalkV8=null;
+        world.cajaRunV8=null;
         world.cajaSideGaitSheet=AssetDatabase.LoadAssetAtPath<Texture2D>("Assets/SertaoPixel/Art/CajaLateralV7.png");
         world.cajaGaitSheet = AssetDatabase.LoadAssetAtPath<Texture2D>(PixelArt);
         EditorSceneManager.MarkSceneDirty(scene); EditorSceneManager.SaveScene(scene);

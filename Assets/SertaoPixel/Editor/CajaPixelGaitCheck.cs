@@ -47,6 +47,7 @@ using Angico.PixelWorld;
             if(EditorApplication.timeSinceStartup>deadline)throw new Exception("Timed out waiting for active game frames");
             if (Time.unscaledTime < at) return;
             if(pendingBegin){pendingBegin=false;Begin();return;}
+            if(stage==6){Finish();return;}
             if (stage == -1)
             {
                 world = UnityEngine.Object.FindFirstObjectByType<SertaoPixelWorld>();
@@ -68,17 +69,21 @@ using Angico.PixelWorld;
             }
             Check(seen.Count == 8, (stage < 3 ? "Keyboard walk " : "Gamepad run ") + (stage % 3) + ": " + seen.Count + " distinct full body frames");
             Check(Vector3.Distance(from, world.Player.position) > 1, "Actual travel follows input direction " + stage);
-            if(stage==2||stage==5)Check(world.CurrentPlayerSprite.texture==(stage==2?world.cajaWalkV8:world.cajaRunV8),"Lateral movement renders the revised V8 cycle");
+            if(stage==2||stage==5)Check(world.CurrentPlayerSprite.texture==world.cajaChibiGaitSheet,"Lateral movement renders the unified chibi V9 cycle");
             if(stage==2||stage==5)ScreenCapture.CaptureScreenshot(Path.Combine(Path.GetDirectoryName(Report),"Caja-Pixel-GaitV5-"+(stage==2?"Walk":"Run")+".png"));
             if (++stage < 6) { pendingBegin=true;at=Time.unscaledTime+.12;return; }
+            at=Time.unscaledTime+.12;return;
+        }
+        catch (Exception e) { lines.Add("FAIL " + e); File.WriteAllLines(Report, lines); SessionState.SetBool("CajaPixelGaitCheck", false); active = false; EditorApplication.isPlaying = false; }
+    }
+    static void Finish()
+    {
             InputSystem.QueueStateEvent(pad, new GamepadState()); InputSystem.QueueStateEvent(keyboard, new KeyboardState());
             Check(errors == 0, "Runtime errors: " + errors);
             InputSystem.RemoveDevice(pad); InputSystem.RemoveDevice(keyboard);
             Application.runInBackground=oldRunBackground;InputSystem.settings.backgroundBehavior = oldBackground; InputSystem.settings.editorInputBehaviorInPlayMode = oldEditor;
             SessionState.SetBool("CajaPixelGaitCheck", false); active = false;
             File.WriteAllLines(Report, lines); EditorApplication.isPlaying = false;
-        }
-        catch (Exception e) { lines.Add("FAIL " + e); File.WriteAllLines(Report, lines); SessionState.SetBool("CajaPixelGaitCheck", false); active = false; EditorApplication.isPlaying = false; }
     }
     static void Begin()
     {

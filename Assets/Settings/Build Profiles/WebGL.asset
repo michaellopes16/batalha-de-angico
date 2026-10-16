@@ -17,7 +17,35 @@ MonoBehaviour:
   m_PlatformId: 84a3bb9e7420477f885e98145999eb20
   m_PlatformBuildProfile:
     rid: 8659299838152933376
-  m_Scenes: []
+  m_Scenes:
+  - m_enabled: 1
+    m_path: Assets/SertaoPixel/Scenes/Angico_Abertura.unity
+  - m_enabled: 1
+    m_path: Assets/SertaoPixel/Scenes/Angico_Mundo1_PixelRPG.unity
+  - m_enabled: 1
+    m_path: Assets/CaatingaLevel/Scenes/Caatinga_Abertura.unity
+  - m_enabled: 1
+    m_path: Assets/CaatingaLevel/Scenes/Caatinga_BatalhaDeAngico.unity
+  - m_enabled: 1
+    m_path: Assets/CaatingaLevel/Scenes/Caatinga_CaminhoDaRaposa.unity
+  - m_enabled: 1
+    m_path: Assets/CaatingaLevel/Scenes/Caatinga_CavernaDoEco.unity
+  - m_enabled: 1
+    m_path: Assets/CaatingaLevel/Scenes/Caatinga_ChuvaNoSertao.unity
+  - m_enabled: 1
+    m_path: Assets/CaatingaLevel/Scenes/Caatinga_Epilogo.unity
+  - m_enabled: 1
+    m_path: Assets/CaatingaLevel/Scenes/Caatinga_EscolhaPersonagem.unity
+  - m_enabled: 1
+    m_path: Assets/CaatingaLevel/Scenes/Caatinga_FortalezaDoMandacaru.unity
+  - m_enabled: 1
+    m_path: Assets/CaatingaLevel/Scenes/Caatinga_Mapa.unity
+  - m_enabled: 1
+    m_path: Assets/CaatingaLevel/Scenes/Caatinga_NoiteDosEncantos.unity
+  - m_enabled: 1
+    m_path: Assets/CaatingaLevel/Scenes/Caatinga_SertaoRenascido.unity
+  - m_enabled: 1
+    m_path: Assets/CaatingaLevel/Scenes/Caatinga_TrilhaDoAnjico.unity
   m_ScriptingDefines: []
   m_PlayerSettingsYaml:
     m_Settings: []
