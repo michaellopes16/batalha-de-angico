@@ -9,14 +9,14 @@ Sprite:
   m_Name: Caja_CinemaPassadaV5_andando2
   m_Rect:
     serializedVersion: 2
-    x: 660
-    y: 936
-    width: 205
-    height: 342
-  m_Offset: {x: 16.25238, y: -171}
+    x: 964
+    y: 457
+    width: 250
+    height: 427
+  m_Offset: {x: 16.874146, y: -213.5}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
-  m_PixelsToUnits: 162.43303
-  m_Pivot: {x: 0.5792799, y: 0}
+  m_PixelsToUnits: 202.32886
+  m_Pivot: {x: 0.5674966, y: 0}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName: 
@@ -27,7 +27,7 @@ Sprite:
   m_SpriteAtlas: {fileID: 0}
   m_RD:
     serializedVersion: 3
-    texture: {fileID: 2800000, guid: 9ea5433119a03bb47976036124122437, type: 3}
+    texture: {fileID: 2800000, guid: 100fced7e8b96984b98d2bf73ecaef8e, type: 3}
     alphaTexture: {fileID: 0}
     secondaryTextures: []
     m_SubMeshes:
@@ -103,22 +103,22 @@ Sprite:
         format: 0
         dimension: 0
       m_DataSize: 80
-      _typelessdata: 66283bbf3cc0064000000000e0ed073f3cc006400000000066283bbf0000000000000000e0ed073f00000000000000000000000000000000000000000000000000000000000000000000000000000000
+      _typelessdata: 378233bf3711074000000000ddce083f3711074000000000378233bf0000000000000000ddce083f00000000000000000000000000000000000000000000000000000000000000000000000000000000
     m_Bindpose: []
     textureRect:
       serializedVersion: 2
-      x: 660
-      y: 936
-      width: 205
-      height: 342
+      x: 964
+      y: 457
+      width: 250
+      height: 427
     textureRectOffset: {x: 0, y: 0}
     atlasRectOffset: {x: -1, y: -1}
     settingsRaw: 0
-    uvTransform: {x: 162.43303, y: 778.7524, z: 162.43303, w: 936}
+    uvTransform: {x: 202.32886, y: 1105.8741, z: 202.32886, w: 457}
     downscaleMultiplier: 1
   m_AtlasRD:
     serializedVersion: 3
-    texture: {fileID: 2800000, guid: 9ea5433119a03bb47976036124122437, type: 3}
+    texture: {fileID: 2800000, guid: 100fced7e8b96984b98d2bf73ecaef8e, type: 3}
     alphaTexture: {fileID: 0}
     secondaryTextures: []
     m_SubMeshes:
@@ -194,18 +194,18 @@ Sprite:
         format: 0
         dimension: 0
       m_DataSize: 80
-      _typelessdata: 66283bbf3cc0064000000000e0ed073f3cc006400000000066283bbf0000000000000000e0ed073f00000000000000000000000000000000000000000000000000000000000000000000000000000000
+      _typelessdata: 378233bf3711074000000000ddce083f3711074000000000378233bf0000000000000000ddce083f00000000000000000000000000000000000000000000000000000000000000000000000000000000
     m_Bindpose: []
     textureRect:
       serializedVersion: 2
-      x: 660
-      y: 936
-      width: 205
-      height: 342
+      x: 964
+      y: 457
+      width: 250
+      height: 427
     textureRectOffset: {x: 0, y: 0}
     atlasRectOffset: {x: -1, y: -1}
     settingsRaw: 0
-    uvTransform: {x: 162.43303, y: 778.7524, z: 162.43303, w: 936}
+    uvTransform: {x: 202.32886, y: 1105.8741, z: 202.32886, w: 457}
     downscaleMultiplier: 1
   m_PhysicsShape: []
   m_Bones: []

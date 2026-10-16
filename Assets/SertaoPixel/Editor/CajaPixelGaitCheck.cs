@@ -13,6 +13,7 @@ using Angico.PixelWorld;
     const string Marker = "Assets/SertaoPixel/Editor/CajaGaitCheckRequested.txt";
     const string Report = "C:/Users/1413955/Documents/Codex/2026-10-10/unity-plugin-unity-openai-curated-remote/outputs/Caja-Pixel-GaitV5-Check.txt";
     static SertaoPixelWorld world; static Keyboard keyboard; static Gamepad pad;
+    static bool pendingBegin;
     static int stage, errors; static double at, deadline; static bool oldRunBackground; static bool active;
     static Vector3 from; static readonly HashSet<Sprite> seen = new HashSet<Sprite>();
     static readonly List<string> lines = new List<string>();
@@ -34,7 +35,7 @@ using Angico.PixelWorld;
     static void Changed(PlayModeStateChange state)
     {
         if (state != PlayModeStateChange.EnteredPlayMode || !SessionState.GetBool("CajaPixelGaitCheck", false)) return;
-        active = true; stage = -1; errors = 0; lines.Clear(); at = Time.unscaledTime + 1; deadline=EditorApplication.timeSinceStartup+150;
+        active = true; pendingBegin=false; stage = -1; errors = 0; lines.Clear(); at = Time.unscaledTime + 1; deadline=EditorApplication.timeSinceStartup+150;
     }
     static void Run()
     {
@@ -45,6 +46,7 @@ using Angico.PixelWorld;
             EditorApplication.QueuePlayerLoopUpdate();
             if(EditorApplication.timeSinceStartup>deadline)throw new Exception("Timed out waiting for active game frames");
             if (Time.unscaledTime < at) return;
+            if(pendingBegin){pendingBegin=false;Begin();return;}
             if (stage == -1)
             {
                 world = UnityEngine.Object.FindFirstObjectByType<SertaoPixelWorld>();
@@ -55,14 +57,20 @@ using Angico.PixelWorld;
                 InputSystem.settings.backgroundBehavior = InputSettings.BackgroundBehavior.IgnoreFocus;
                 InputSystem.settings.editorInputBehaviorInPlayMode = InputSettings.EditorInputBehaviorInPlayMode.AllDeviceInputAlwaysGoesToGameView;
                 keyboard = InputSystem.AddDevice<Keyboard>(); pad = InputSystem.AddDevice<Gamepad>();
+                Check(world.cajaSideGaitSheet != null,"Dedicated lateral sheet assigned");
                 Check(world.cajaGaitSheet != null, "New directional sheet assigned in persistent scene");
                 Check(world.cajaGaitSheet.filterMode == FilterMode.Point && world.cajaGaitSheet.mipmapCount == 1, "Pixel art Point filtering, mipmaps off");
+                var cycle=(Sprite[])typeof(SertaoPixelWorld).GetField("cajaGait",System.Reflection.BindingFlags.Instance|System.Reflection.BindingFlags.NonPublic).GetValue(world);
+                float height=cycle[40].bounds.size.y;
+                Check(cycle[43].bounds.min.y>height*.04f&&cycle[47].bounds.min.y>height*.04f,"Running flight frames preserve air under both feet");
+                Check(Mathf.Abs(cycle[41].bounds.min.y)<.001f,"Running support frame stays on ground");
                 stage = 0; Begin(); return;
             }
             Check(seen.Count == 8, (stage < 3 ? "Keyboard walk " : "Gamepad run ") + (stage % 3) + ": " + seen.Count + " distinct full body frames");
             Check(Vector3.Distance(from, world.Player.position) > 1, "Actual travel follows input direction " + stage);
+            if(stage==2||stage==5)Check(world.CurrentPlayerSprite.texture==(stage==2?world.cajaWalkV8:world.cajaRunV8),"Lateral movement renders the revised V8 cycle");
             if(stage==2||stage==5)ScreenCapture.CaptureScreenshot(Path.Combine(Path.GetDirectoryName(Report),"Caja-Pixel-GaitV5-"+(stage==2?"Walk":"Run")+".png"));
-            if (++stage < 6) { Begin(); return; }
+            if (++stage < 6) { pendingBegin=true;at=Time.unscaledTime+.12;return; }
             InputSystem.QueueStateEvent(pad, new GamepadState()); InputSystem.QueueStateEvent(keyboard, new KeyboardState());
             Check(errors == 0, "Runtime errors: " + errors);
             InputSystem.RemoveDevice(pad); InputSystem.RemoveDevice(keyboard);

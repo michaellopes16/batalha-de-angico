@@ -484,6 +484,9 @@ MonoBehaviour:
   cajaSide: []
   regionalGround: []
   cajaGaitSheet: {fileID: 2800000, guid: 816cd6396afb3ca469963a5434e358ec, type: 3}
+  cajaSideGaitSheet: {fileID: 2800000, guid: 6b74d2c3085716e44bf761a9a2e45c21, type: 3}
+  cajaWalkV8: {fileID: 2800000, guid: 351196ce02bd1264f8efe27bc0973a8e, type: 3}
+  cajaRunV8: {fileID: 2800000, guid: 3864472ddfcbe524887ea416b94ad32e, type: 3}
   contours:
   - {fileID: 4900000, guid: cce753386ab96d14195ea66236579d5c, type: 3}
   - {fileID: 4900000, guid: 5173fd4cb44e29c4eabd811cce625d17, type: 3}

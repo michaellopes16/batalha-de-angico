@@ -40,14 +40,14 @@ MonoBehaviour:
     loop: 1
   - state: andando
     frames:
-    - {fileID: 21300000, guid: 3e71e820bf8727b4dbc927b31a02cefa, type: 2}
-    - {fileID: 21300000, guid: 9c874b00c678408469ffc92704a68082, type: 2}
-    - {fileID: 21300000, guid: 24c7b152b136f0749bbeb64494ac0c40, type: 2}
-    - {fileID: 21300000, guid: 5724be9d3a9ca9646afe607a6e9f68f8, type: 2}
-    - {fileID: 21300000, guid: c5d89c97824547140beeac6ff31be31a, type: 2}
-    - {fileID: 21300000, guid: cdb71fd5568df0a4d9a00aba4eba4227, type: 2}
-    - {fileID: 21300000, guid: b4400add395d44541a03adb9c82d1e4c, type: 2}
-    - {fileID: 21300000, guid: d3938e520ceb55a448534ec06974e063, type: 2}
+    - {fileID: 21300000, guid: 458bfdc8e6d80e340b0b5fc532d8f37a, type: 2}
+    - {fileID: 21300000, guid: e5086265b8141214c891781ec8391546, type: 2}
+    - {fileID: 21300000, guid: 03afdad1e42fba14aa93aefc8ae12437, type: 2}
+    - {fileID: 21300000, guid: c3e2872182ed49d46b55bc6e4d32e284, type: 2}
+    - {fileID: 21300000, guid: 48a55e81ce26f2848b2ddb77193c03e0, type: 2}
+    - {fileID: 21300000, guid: 4bec00b28f0250648bef4dda313252d3, type: 2}
+    - {fileID: 21300000, guid: 69f744c61655cf640863d2b0b2f92891, type: 2}
+    - {fileID: 21300000, guid: a9485316d3dd3264b97ac6c0b2a4b678, type: 2}
     fps: 10
     times:
     - 0

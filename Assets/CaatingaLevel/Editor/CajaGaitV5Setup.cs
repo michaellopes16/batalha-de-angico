@@ -11,7 +11,7 @@ using Angico.PixelWorld;
 
 public static class CajaGaitV5Setup
 {
-    const string Root = "Assets/CaatingaLevel/Characters/Caja/PassadasV5/";
+    const string Root = "Assets/CaatingaLevel/Characters/Caja/PassadasV6/";
     const string Marker = "Assets/CaatingaLevel/Editor/CajaGaitV5Requested.txt";
     const string PixelArt = "Assets/SertaoPixel/Art/CajaLocomocaoV5.png";
     const string Output = "C:/Users/1413955/Documents/Codex/2026-10-10/unity-plugin-unity-openai-curated-remote/outputs/Caja-GaitV5.txt";
@@ -45,12 +45,18 @@ public static class CajaGaitV5Setup
         importer.SaveAndReimport();
         return AssetDatabase.LoadAssetAtPath<Texture2D>(path);
     }
+    static float HeadWidth(Texture2D tex,Rect[] rectangles)
+    {
+        var pixels=tex.GetPixels32();return rectangles.Select(rect=>{int left=(int)rect.xMax,right=(int)rect.xMin;for(int y=(int)(rect.yMin+rect.height*.74f);y<rect.yMax;y++)for(int x=(int)rect.xMin;x<rect.xMax;x++)if(pixels[y*tex.width+x].a>110){left=Math.Min(left,x);right=Math.Max(right,x);}return (float)(right-left+1);}).OrderBy(w=>w).ElementAt(4);
+    }
     static void Install()
     {
         if (!(GraphicsSettings.currentRenderPipeline is UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset)) throw new Exception("Expected project URP pipeline.");
         var catalog = AssetDatabase.LoadAssetAtPath<CaatingaAvatarCatalog>("Assets/CaatingaLevel/Resources/CaatingaAvatars.asset");
-        var tex = Import(Root + "Locomocao.png", false);
-        var rects = CajaLocomotion.Bounds(tex, 4, 4);
+        var walkTexture = Import(Root + "CaminhadaV6.png", false);
+        var runTexture = Import(Root + "CorridaV6.png", false);
+        var walkRects=CajaLocomotion.Bounds(walkTexture,4,2);var runRects=CajaLocomotion.Bounds(runTexture,4,2);
+        var rects=walkRects.Concat(runRects).ToArray();
         float standingHeight = CaatingaCombatPolish.VisibleHeight(catalog.femaleStanding);
         float ppu = rects.Take(8).Select(r => r.height).OrderBy(h => h).ElementAt(4) / standingHeight;
         var poses = new Sprite[16];
@@ -58,8 +64,9 @@ public static class CajaGaitV5Setup
         {
             string path = Root + "Pose_" + i.ToString("D2") + ".asset";
             var existing=AssetDatabase.LoadAssetAtPath<Sprite>(path);
-            poses[i] = Sprite.Create(tex, rects[i], new Vector2((CajaLocomotion.HipX(tex, rects[i]) - rects[i].x) / rects[i].width, 0), ppu, 0, SpriteMeshType.FullRect);
-            poses[i].name = "Caja_PassadaV5_" + i;
+            var tex=i<8?walkTexture:runTexture;float framePpu=i<8?ppu:Mathf.Max(ppu*HeadWidth(runTexture,runRects)/HeadWidth(walkTexture,walkRects),runRects.Select(r=>r.height).OrderBy(h=>h).ElementAt(4)/(standingHeight*1.04f));
+            poses[i] = Sprite.Create(tex, rects[i], new Vector2((CajaLocomotion.HipX(tex, rects[i]) - rects[i].x) / rects[i].width, 0), framePpu, 0, SpriteMeshType.FullRect);
+            poses[i].name = "Caja_PassadaV6_" + i;
             if(existing){var temporary=poses[i];EditorUtility.CopySerialized(temporary,existing);UnityEngine.Object.DestroyImmediate(temporary);poses[i]=existing;EditorUtility.SetDirty(existing);if(existing.rect!=rects[i])throw new Exception("Sprite rect copy failed");}else AssetDatabase.CreateAsset(poses[i], path);
         }
         foreach (string state in new[] { "andando", "correndo" })
@@ -85,10 +92,16 @@ public static class CajaGaitV5Setup
         }
         EditorUtility.SetDirty(catalog);
         Import(PixelArt, true);
+        Import("Assets/SertaoPixel/Art/CajaCaminhadaV8.png",true);
+        Import("Assets/SertaoPixel/Art/CajaCorridaV8.png",true);
+        Import("Assets/SertaoPixel/Art/CajaLateralV7.png", true);
         var previous = EditorSceneManager.GetSceneManagerSetup();
         EditorSceneManager.SaveOpenScenes();
         var scene = EditorSceneManager.OpenScene(PixelWorldSetup.Scene);
         var world = UnityEngine.Object.FindFirstObjectByType<SertaoPixelWorld>();
+        world.cajaWalkV8=AssetDatabase.LoadAssetAtPath<Texture2D>("Assets/SertaoPixel/Art/CajaCaminhadaV8.png");
+        world.cajaRunV8=AssetDatabase.LoadAssetAtPath<Texture2D>("Assets/SertaoPixel/Art/CajaCorridaV8.png");
+        world.cajaSideGaitSheet=AssetDatabase.LoadAssetAtPath<Texture2D>("Assets/SertaoPixel/Art/CajaLateralV7.png");
         world.cajaGaitSheet = AssetDatabase.LoadAssetAtPath<Texture2D>(PixelArt);
         EditorSceneManager.MarkSceneDirty(scene); EditorSceneManager.SaveScene(scene);
         EditorSceneManager.RestoreSceneManagerSetup(previous);

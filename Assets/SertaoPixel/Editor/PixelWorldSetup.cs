@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.IO;
 using System.Linq;
 using System.Collections.Generic;
@@ -57,6 +57,10 @@ using Angico.PixelWorld;
   heroes[30]=heroes[29];heroes[62]=heroes[61];
   var scene=EditorSceneManager.NewScene(NewSceneSetup.EmptyScene,NewSceneMode.Single);
   var world=new GameObject("Mundo 1 • Caminhos da Caatinga").AddComponent<SertaoPixelWorld>();world.heroes=heroes;world.props=props;world.terrain=terrain;world.attacks=attacks;world.pathEdges=paths;world.shoreEdges=shores;world.grass=grass[0];world.sheets=new[]{"Herois","Caatinga","AtaqueDirecional","Terrenos","TrilhasV2","MargensV2","VegetacaoV2","CajaLateral","RegioesTransicoes","RegioesPisos","MontariaV4","RostosV4","DesafiosV4"}.Select(n=>AssetDatabase.LoadAssetAtPath<Texture2D>(Root+"Art/"+n+".png")).ToArray();world.rectDefinitions=new[]{"Herois","Caatinga","AtaqueDirecional","CajaLateral","MontariaV4","RostosV4","DesafiosV4"}.Select(n=>AssetDatabase.LoadAssetAtPath<TextAsset>(Root+"Art/"+n+"RectsV2.csv")).ToArray();world.contours=new[]{"Herois","Caatinga","AtaqueDirecional","CajaLateral","MontariaV4","RostosV4","DesafiosV4"}.Select(n=>AssetDatabase.LoadAssetAtPath<TextAsset>(Root+"Art/"+n+"MaskV2.csv")).ToArray();
+  world.cajaWalkV8=AssetDatabase.LoadAssetAtPath<Texture2D>(Root+"Art/CajaCaminhadaV8.png");
+  world.cajaRunV8=AssetDatabase.LoadAssetAtPath<Texture2D>(Root+"Art/CajaCorridaV8.png");
+  world.cajaSideGaitSheet=AssetDatabase.LoadAssetAtPath<Texture2D>(Root+"Art/CajaLateralV7.png");
+  world.cajaGaitSheet=AssetDatabase.LoadAssetAtPath<Texture2D>(Root+"Art/CajaLocomocaoV5.png");
   var mat=AssetDatabase.LoadAssetAtPath<Material>(Root+"Generated/PixelSprite.mat");if(!mat){mat=new Material(Shader.Find("Universal Render Pipeline/2D/Sprite-Unlit-Default"));AssetDatabase.CreateAsset(mat,Root+"Generated/PixelSprite.mat");}world.spriteMaterial=mat;
   world.font=AssetDatabase.LoadAssetAtPath<TMP_FontAsset>("Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset");
   var camera=new GameObject("Câmera • Pixel Perfect",typeof(Camera),typeof(AudioListener)).GetComponent<Camera>();camera.tag="MainCamera";camera.orthographic=true;camera.orthographicSize=5.625f;camera.backgroundColor=new Color(.055f,.065f,.10f);camera.clearFlags=CameraClearFlags.SolidColor;camera.transform.position=new Vector3(10,12,-10);camera.allowHDR=camera.allowMSAA=camera.allowDynamicResolution=false;
