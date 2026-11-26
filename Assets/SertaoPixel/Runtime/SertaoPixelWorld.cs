@@ -79,7 +79,7 @@ public sealed partial class SertaoPixelWorld : MonoBehaviour {
  public static Vector2 MarkerPosition(int r){return new Vector2((r%3)*CellSize+34.5f,(r/3)*CellSize+34.5f);}
  SpriteRenderer SpriteObject(string name,Vector2 p,Sprite sprite,float size=1.5f,int order=0){
   var go=new GameObject(name);go.transform.SetParent(transform);go.transform.position=new Vector3(p.x,p.y,0);
-  var sr=go.AddComponent<SpriteRenderer>();sr.sprite=sprite;sr.sharedMaterial=spriteMaterial;
+  var sr=go.AddComponent<SpriteRenderer>();sr.sprite=sprite;sr.sharedMaterial=spriteMaterial;go.AddComponent<PixelSpriteTextureBinding>();
   float h=sprite?sprite.bounds.size.y:1;go.transform.localScale=Vector3.one*(size/Mathf.Max(.01f,h));sr.sortingOrder=order==0?2000-Mathf.RoundToInt(p.y*10):order;return sr;
  }
  public SpriteRenderer Prop(string name,int art,Vector2 p,float h=1.5f,int order=0){return SpriteObject(name,p,art>=32?challengeArt[art-32]:props[Mathf.Clamp(art,0,props.Length-1)],h,order);}
@@ -216,7 +216,7 @@ public sealed partial class SertaoPixelWorld : MonoBehaviour {
  public void Message(string text){if(toast)toast.text=text;messageUntil=Time.time+4;}
  public void EnemyKilled(PixelFoe f){JourneyCues.Play(JourneyCues.Cue.EnemyDefeated,f.transform.position);killed.Add(f.id);Coins+=f.region==5?8:4;Ammo=Mathf.Min(60,Ammo+5);SpawnLoot(f.transform.position,22);Sound(rewardSound);Message(f.id+" vencido! +moedas e pedras. Procure o marco da região.");}
  void Interact(Interactable it){
-  if(it.type==0){if(it.id==0)Message("Seu Zé: as luzes quebram os lacres das reservas. Siga os rastros de água fora da trilha e traga três potes à fogueira. Os guardas não vão entregar os esconderijos sem luta!");else if(it.id==1)Message("O sertão floresce com ÁGUA, depois TERRA, depois SOL. O pote está junto à nascente, a terra no canteiro e o sol na colina.");else Message("No escuro, siga os cristais. Repita 2 → 1 → 3 nos cristais. A raposa avança em linha reta: esquive para o lado.");}
+  if(it.type==0){if(it.id==0)TalkToSeuZe();else if(it.id==1)Message("O sertão floresce com ÁGUA, depois TERRA, depois SOL. O pote está junto à nascente, a terra no canteiro e o sol na colina.");else Message("No escuro, siga os cristais. Repita 2 → 1 → 3 nos cristais. A raposa avança em linha reta: esquive para o lado.");}
   if(it.type==1){if(DeliverRegion(it.id))Sound(portalSound);checkpoint=it.pos+Vector2.down*1.2f;HP=6;Ammo=Mathf.Max(30,Ammo);Potions=Mathf.Max(2,Potions);Save();Message("Descansou e salvou • vida, pedras e poções recuperadas.");Sound(rewardSound);}
   if(it.type==2){if(Coins>=3){Coins-=3;Ammo=60;Sound(rewardSound);Message("Baladeira abastecida: 60 pedras.");}else Message("São necessárias 3 moedas. Também há sacos de pedras no mapa.");}
   if(it.type==3){if(Coins>=5){Coins-=5;Potions=Mathf.Min(5,Potions+2);Sound(rewardSound);}else Message("Duas poções custam 5 moedas. A fogueira repõe cargas gratuitamente.");}
@@ -255,6 +255,14 @@ public sealed partial class SertaoPixelWorld : MonoBehaviour {
  }
  public void BeginIntro(){IntroActive=true;paused=true;introStep=0;ShowIntroLine();}
  public void AdvanceIntro(bool immediate=false){if(!IntroActive||(!immediate&&Time.unscaledTime<introReady))return;introStep++;if(introStep>=5){IntroActive=false;paused=false;modal.SetActive(false);Message("Observe as quatro luzes perto de Seu Zé. Abra os lacres, explore os três esconderijos e devolva a água à fogueira.");return;}ShowIntroLine();}
+ void TalkToSeuZe(){
+  paused=true;
+  OpenModal("SEU ZÉ","As luzes quebram os lacres das reservas. Observe o que cada alavanca muda, siga os rastros fora da trilha e traga três potes à fogueira. Se os guardas estiverem por perto, abra caminho antes de recolher a água.",new[]{"Entendi, vou explorar"},new Action[]{()=>{paused=false;modal.SetActive(false);}});
+  var face=Resources.Load<Sprite>("AngicoUI/SeuZe");
+  var portrait=Panel("Retrato de Seu Zé",modal.transform,new Vector2(35,-117),new Vector2(125,150),new Vector2(0,1)).GetComponent<Image>();
+  portrait.sprite=face;portrait.type=Image.Type.Simple;portrait.preserveAspect=true;portrait.color=Color.white;
+  var rt=modalBody.rectTransform;rt.anchorMin=rt.anchorMax=rt.pivot=new Vector2(0,1);rt.anchoredPosition=new Vector2(190,-110);rt.sizeDelta=new Vector2(650,210);modalBody.alignment=TextAlignmentOptions.Left;
+ }
  void ShowIntroLine(){string hero=character==0?"Tareco":"Mariola";string[] lines={"Seu Zé... a trilha ficou quieta. Até os bichos parecem guardar os caminhos.","Os seis marcos se apagaram. Sem eles, o povo perdeu as passagens entre as regiões.","Vou começar pela pedra dourada a nordeste do povoado. É a cobra que guarda aquele lugar?","É sim. As reservas estão escondidas e lacradas. Observe as luzes perto do povoado: cada alavanca muda duas delas. Quando todas brilharem, procure os potes nas trilhas protegidas e traga a água à fogueira. Cada marco aceso abre outro caminho.","Então vou pela trilha. Se faltarem pedras ou coragem, volto à fogueira... e descubro o resto pelo caminho."};bool elder=introStep==1||introStep==3;OpenModal(elder?"SEU ZÉ":hero.ToUpper(),lines[introStep],new[]{"Continuar • Enter / A","Seguir a trilha"},new Action[]{()=>AdvanceIntro(),()=>{introStep=5;AdvanceIntro(true);}});introReady=Time.unscaledTime+.18f;var source=elder?props[19]:heroes[character*32];var rect=source.rect;rect.y+=rect.height*.43f;rect.height*=.57f;var face=elder?Resources.Load<Sprite>("AngicoUI/SeuZe"):portraits[character];var portrait=Panel("Retrato",modal.transform,new Vector2(35,-117),new Vector2(125,125),new Vector2(0,1));portrait.GetComponent<Image>().sprite=face;portrait.GetComponent<Image>().type=Image.Type.Simple;portrait.GetComponent<Image>().preserveAspect=true;portrait.GetComponent<Image>().color=Color.white;var rt=modalBody.rectTransform;rt.anchorMin=rt.anchorMax=rt.pivot=new Vector2(0,1);rt.anchoredPosition=new Vector2(190,-120);rt.sizeDelta=new Vector2(660,165);modalBody.alignment=TextAlignmentOptions.Left;modalBody.fontSize=25;}
  public void OpenTitle(){CampaignHub.Return();}
  void SetHudVisible(bool visible){foreach(Transform child in canvas.transform)if(!modal||child.gameObject!=modal)child.gameObject.SetActive(visible&&child.gameObject!=bigMap.gameObject);}
@@ -316,3 +324,7 @@ public sealed class PixelFoe:MonoBehaviour {
  public void Hit(int damage,bool magic){if(!Alive)return;if(spectral&&!magic){world.Message("O fantasma atravessa pedras comuns. Use Q / Y para ativar o encanto!");return;}hp-=damage;visual.color=Color.white;world.Sound(world.hitSound);if(hp<=0){deathTime=Time.time;shootAt=-1;world.EnemyKilled(this);}else{if(Human){shootAt=-1;shootEnd=0;attackTime=Time.time+1;hurt=Time.time+.25f;}var next=(Vector2)transform.position+((Vector2)transform.position-(Vector2)world.Player.position).normalized*.28f;if(world.CanMove(next,.23f,false))transform.position=next;}}
 }
 }
+
+
+
+

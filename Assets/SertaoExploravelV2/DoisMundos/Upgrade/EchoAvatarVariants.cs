@@ -10,6 +10,7 @@ namespace SertaoExploravelV2.Ecos {
  public string LocomotionState{get;private set;}="Idle";public bool OwnLocomotion=>femaleIdle&&femaleWalk&&femaleRun;
  static bool selectedFemale;
  Transform humanAnchor;
+ MariolaPosePlayer posePlayer;
  struct ContactVertex {public Vector3 point;public BoneWeight weights;}
  sealed class ContactSkin {public Transform[] bones;public Matrix4x4[] binds;public ContactVertex[] vertices;}
  readonly List<ContactSkin> contacts=new List<ContactSkin>();
@@ -23,20 +24,20 @@ namespace SertaoExploravelV2.Ecos {
  struct Pair{public Transform source,target;public Quaternion sourceRest,targetRest;public Vector3 sourcePos,targetPos;public bool hips;}
  readonly List<Pair> pairs=new List<Pair>();Transform common;float hurtAt=-1,deathAt=-1,phase;bool hurtLast;Vector3 previous;float speed;Transform breathingChest;Vector3 breathingRest;
  static string Canon(string name){name=name.Replace("mixamorig:","").Replace("mixamorig","");switch(name){case "LeftArm":return "LeftUpperArm";case "RightArm":return "RightUpperArm";case "LeftForeArm":return "LeftLowerArm";case "RightForeArm":return "RightLowerArm";case "LeftUpLeg":return "LeftUpperLeg";case "RightUpLeg":return "RightUpperLeg";case "LeftLeg":return "LeftLowerLeg";case "RightLeg":return "RightLowerLeg";case "Spine1":return "Chest";case "Spine2":return "UpperChest";default:return name;}}
- void Awake(){InitializeHumanVisual();common=world.player.characters.humanoid;previous=world.player.transform.position;var source=world.player.characters.animationRoot.GetComponentsInChildren<Transform>(true).GroupBy(t=>Canon(t.name)).ToDictionary(g=>g.Key,g=>g.First());foreach(var target in femaleHuman.GetComponentsInChildren<Transform>(true)){string key=Canon(target.name);if(!source.TryGetValue(key,out var from))continue;pairs.Add(new Pair{source=from,target=target,sourceRest=Quaternion.Inverse(common.rotation)*from.rotation,targetRest=Quaternion.Inverse(common.rotation)*target.rotation,sourcePos=common.InverseTransformPoint(from.position),targetPos=common.InverseTransformPoint(target.position),hips=key=="Hips"});}breathingChest=femaleHuman.GetComponentsInChildren<Transform>(true).FirstOrDefault(t=>t.name.EndsWith("Spine2"));if(breathingChest)breathingRest=breathingChest.localScale;Choose(Angico.PixelWorld.UnifiedJourney.Active ? Angico.PixelWorld.CampaignHub.Hero==1 : selectedFemale);}
+ void Awake(){InitializeHumanVisual();posePlayer=new MariolaPosePlayer(femaleHuman,femaleIdle,femaleWalk,femaleRun,femaleOwnHurt,femaleJump,femaleKnife,femaleSling,femaleDeath);common=world.player.characters.humanoid;previous=world.player.transform.position;var source=world.player.characters.animationRoot.GetComponentsInChildren<Transform>(true).GroupBy(t=>Canon(t.name)).ToDictionary(g=>g.Key,g=>g.First());foreach(var target in femaleHuman.GetComponentsInChildren<Transform>(true)){string key=Canon(target.name);if(!source.TryGetValue(key,out var from))continue;pairs.Add(new Pair{source=from,target=target,sourceRest=Quaternion.Inverse(common.rotation)*from.rotation,targetRest=Quaternion.Inverse(common.rotation)*target.rotation,sourcePos=common.InverseTransformPoint(from.position),targetPos=common.InverseTransformPoint(target.position),hips=key=="Hips"});}breathingChest=femaleHuman.GetComponentsInChildren<Transform>(true).FirstOrDefault(t=>t.name.EndsWith("Spine2"));if(breathingChest)breathingRest=breathingChest.localScale;Choose(Angico.PixelWorld.UnifiedJourney.Active ? Angico.PixelWorld.CampaignHub.Hero==1 : selectedFemale);}
  public void Choose(bool female){FemaleHuman=selectedFemale=female;world.player.externalHumanGrounding=female;femaleHuman.SetActive(female);femaleSphere.SetActive(female);foreach(var renderer in maleHuman)if(renderer)renderer.enabled=!female;foreach(var renderer in maleSphere)if(renderer)renderer.enabled=!female;world.player.ResetVisualGrounding();}
  public void ChooseHuman(bool female)=>Choose(female);public void ChooseSphere(bool female)=>Choose(female);
  public int RetargetedBones=>pairs.Count;
  void Update(){var now=world.player.transform.position;speed=Vector3.ProjectOnPlane(now-previous,Vector3.up).magnitude/Mathf.Max(.0001f,Time.deltaTime);previous=now;phase+=Time.deltaTime;
-  bool hurt=world.player.IsHurt;if(hurt&&!hurtLast)hurtAt=Time.time;hurtLast=hurt;if(world.player.IsDown&&deathAt<0)deathAt=Time.time;
+  if(!world.player.IsDown)deathAt=-1;bool hurt=world.player.IsHurt;if(hurt&&!hurtLast)hurtAt=Time.time;hurtLast=hurt;if(world.player.IsDown&&deathAt<0)deathAt=Time.time;
  }
- void LateUpdate(){if(!FemaleHuman)return;VisualGrounded=TryVisualSupport(out supportFloor);if(world.Fantasy){AlignSphere();return;}humanAnchor.localPosition=humanAnchorRest;AnimationClip clip=null;float sample=0;var cc=world.player.GetComponent<CharacterController>();
+ void LateUpdate(){if(!FemaleHuman)return;if(posePlayer==null)posePlayer=new MariolaPosePlayer(femaleHuman,femaleIdle,femaleWalk,femaleRun,femaleOwnHurt,femaleJump,femaleKnife,femaleSling,femaleDeath);VisualGrounded=TryVisualSupport(out supportFloor);if(world.Fantasy){AlignSphere();return;}humanAnchor.localPosition=humanAnchorRest;AnimationClip clip=null;float sample=0;var cc=world.player.GetComponent<CharacterController>();
   if(world.player.IsDown&&femaleDeath){clip=femaleDeath;sample=Mathf.Min(clip.length-.01f,(Time.time-deathAt)*1.8f);}
   else if(world.IsAttacking){clip=world.AttackIsRanged?femaleSling:femaleKnife;if(clip)sample=world.AttackProgress*clip.length;}
   else if(world.player.IsHurt&&femaleOwnHurt){clip=femaleOwnHurt;sample=Mathf.Min(clip.length-.01f,(Time.time-hurtAt)/.56f*clip.length);}
   else if(!VisualGrounded&&!cc.isGrounded&&femaleJump){clip=femaleJump;sample=Mathf.Lerp(.1f,clip.length-.1f,Mathf.InverseLerp(6,-7,world.player.AirSpeed));}
   else if(OwnLocomotion){bool run=Keyboard.current?.leftShiftKey.isPressed==true||Gamepad.current?.rightShoulder.isPressed==true;clip=speed>.15f?(run?femaleRun:femaleWalk):femaleIdle;sample=Mathf.Repeat(phase,clip.length);}
-  if(clip){var legs=AttackLocomotion.Capture(femaleHuman);if(world.IsAttacking&&world.AttackIsRanged&&OwnLocomotion){var moving=speed>.15f;var gait=moving?(Keyboard.current?.leftShiftKey.isPressed==true||Gamepad.current?.rightShoulder.isPressed==true?femaleRun:femaleWalk):femaleIdle;gait.SampleAnimation(femaleHuman,Mathf.Repeat(phase,gait.length));legs=AttackLocomotion.Capture(femaleHuman);}LocomotionState=clip.name;clip.SampleAnimation(femaleHuman,Mathf.Clamp(sample,0,clip.length-.001f));if(world.IsAttacking&&world.AttackIsRanged)legs.Restore();if(clip==femaleIdle&&breathingChest)breathingChest.localScale=Vector3.Scale(breathingRest,new Vector3(1+.007f*Mathf.Sin(phase*2.6f),1,1+.012f*Mathf.Sin(phase*2.6f)));}
+  if(clip){var legs=AttackLocomotion.Capture(femaleHuman);if(world.IsAttacking&&world.AttackIsRanged&&OwnLocomotion){var moving=speed>.15f;var gait=moving?(Keyboard.current?.leftShiftKey.isPressed==true||Gamepad.current?.rightShoulder.isPressed==true?femaleRun:femaleWalk):femaleIdle;posePlayer.Sample(gait,Mathf.Repeat(phase,gait.length));legs=AttackLocomotion.Capture(femaleHuman);}LocomotionState=clip.name;posePlayer.Sample(clip,Mathf.Clamp(sample,0,clip.length-.001f));if(world.IsAttacking&&world.AttackIsRanged)legs.Restore();if(clip==femaleIdle&&breathingChest)breathingChest.localScale=Vector3.Scale(breathingRest,new Vector3(1+.007f*Mathf.Sin(phase*2.6f),1,1+.012f*Mathf.Sin(phase*2.6f)));}
   else foreach(var p in pairs){var pose=Quaternion.Inverse(common.rotation)*p.source.rotation;var delta=pose*Quaternion.Inverse(p.sourceRest);p.target.rotation=common.rotation*delta*p.targetRest;if(p.hips)p.target.position=common.TransformPoint(p.targetPos+common.InverseTransformPoint(p.source.position)-p.sourcePos);}
   AlignSupportedVisual();
   if(femaleHand){if(world.knife&&world.knife.gameObject.activeSelf){world.knife.position=femaleHand.position;world.knife.rotation=femaleHand.rotation*Quaternion.Euler(0,90,-25);}if(world.slingshot&&world.slingshot.gameObject.activeSelf){world.slingshot.position=femaleHand.position;world.slingshot.rotation=femaleHand.rotation;}}
@@ -105,7 +106,9 @@ namespace SertaoExploravelV2.Ecos {
   if(float.IsInfinity(sole)){foreach(var bone in femaleHuman.GetComponentsInChildren<Transform>())if(bone.name.EndsWith("Foot")||bone.name.EndsWith("ToeBase"))sole=Mathf.Min(sole,bone.position.y-.045f);}
   return sole;
  }
- void OnDestroy(){if(posedMesh)Destroy(posedMesh);}
+ void OnDestroy(){posePlayer?.Dispose();if(posedMesh)Destroy(posedMesh);}
 
 }
 }
+
+
