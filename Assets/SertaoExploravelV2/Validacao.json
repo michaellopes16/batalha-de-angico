@@ -1,0 +1,85 @@
+{
+  "validation": [
+    {
+      "scene": "TrilhasDoSertao",
+      "fbx_roundtrip": "PASS",
+      "triangles": 66538,
+      "npcs": 15,
+      "species": {
+        "Morador": 5,
+        "Cabra": 3,
+        "Jumento": 2,
+        "Tatu": 2,
+        "Raposa": 1,
+        "Carcara": 2
+      },
+      "ground_checks": 16,
+      "terrain_span_m": [
+        260.0,
+        200.0
+      ],
+      "cave_floor_connected": null
+    },
+    {
+      "scene": "CavernaDoEco",
+      "fbx_roundtrip": "PASS",
+      "triangles": 11190,
+      "npcs": 11,
+      "species": {
+        "Morador": 2,
+        "Morcego": 6,
+        "Tatu": 3
+      },
+      "ground_checks": 12,
+      "terrain_span_m": [
+        200.0,
+        132.0
+      ],
+      "cave_floor_connected": true
+    },
+    {
+      "scene": "NoiteDosEncantos",
+      "fbx_roundtrip": "PASS",
+      "triangles": 77310,
+      "npcs": 18,
+      "species": {
+        "Morador": 5,
+        "Cabra": 3,
+        "Jumento": 2,
+        "Tatu": 2,
+        "Raposa": 1,
+        "Carcara": 2,
+        "Morcego": 3
+      },
+      "ground_checks": 19,
+      "terrain_span_m": [
+        280.0,
+        220.0
+      ],
+      "cave_floor_connected": null
+    },
+    {
+      "scene": "ChuvaNoSertao",
+      "fbx_roundtrip": "PASS",
+      "triangles": 70512,
+      "npcs": 18,
+      "species": {
+        "Morador": 5,
+        "Cabra": 3,
+        "Jumento": 2,
+        "Tatu": 2,
+        "Raposa": 1,
+        "Carcara": 2,
+        "Cururu": 3
+      },
+      "ground_checks": 19,
+      "terrain_span_m": [
+        280.0,
+        220.0
+      ],
+      "cave_floor_connected": null
+    }
+  ],
+  "unity_csharp_static_compile": "PASS: compiled against Unity 6000.0.3f1 and the project URP/Input System DLLs",
+  "unity_play_mode": "NOT RUN: editor licensing unavailable in this environment"
+}

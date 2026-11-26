@@ -33,7 +33,7 @@ public static class CaatingaUpgrade
         if(!level)
         {
             if(SceneManager.GetActiveScene().isDirty) EditorSceneManager.SaveScene(SceneManager.GetActiveScene());
-            EditorSceneManager.OpenScene("Assets/CaatingaLevel/Scenes/Caatinga_TrilhaDoAnjico.unity");
+            EditorSceneManager.OpenScene("Assets/Angico/Scenes/Plataforma/Caatinga_TrilhaDoAnjico.unity");
             level=UnityEngine.Object.FindFirstObjectByType<CaatingaLevel>();
         }
         Undo.RecordObject(level.player,"Pulo duplo da Caatinga");

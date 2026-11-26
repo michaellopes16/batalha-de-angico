@@ -1,0 +1,2 @@
+PASS: FBX importado; 337 meshes; 19852 triangulos; 16 materiais URP; 210 colisores; solo validado em 5 pontos.
+Cena salva sem gerador em runtime.

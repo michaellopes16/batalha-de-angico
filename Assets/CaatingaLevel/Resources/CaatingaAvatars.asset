@@ -147,3 +147,7 @@ MonoBehaviour:
     loop: 0
   femaleRewardHatMaterial: {fileID: 2100000, guid: fef949f7a60ca584b8ec1c6318c81c98,
     type: 2}
+  femaleRunFlightFrames:
+  - {fileID: 21300000, guid: 3343aee4d434ea2419e378c9e1f0dd48, type: 2}
+  - {fileID: 21300000, guid: 80dc9c3b412858f4c9b39293d1da9066, type: 2}
+  femaleRunFlightLift: 0.04

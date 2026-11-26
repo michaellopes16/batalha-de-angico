@@ -134,6 +134,15 @@ namespace Angico.PixelWorld
             }).ToArray();
         }
 
+        public static Sprite CreateIdleSide(Texture2D sheet,float worldHeight)
+        {
+            var rect=Bounds(sheet,1,1)[0];
+            var pivot=new Vector2((HipX(sheet,rect)-rect.x)/rect.width,0);
+            var sprite=Sprite.Create(sheet,rect,pivot,rect.height/worldHeight,0,SpriteMeshType.FullRect);
+            sprite.name="Caja_Chibi_Idle_Side";
+            return sprite;
+        }
+
         static void ClipToBody(Sprite sprite, Color32[] pixels, int textureWidth)
         {
             var rect=sprite.rect;int w=(int)rect.width,h=(int)rect.height;

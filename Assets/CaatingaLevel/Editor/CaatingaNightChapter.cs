@@ -13,8 +13,8 @@ using Anjico.Caatinga;
 
 public static class CaatingaNightChapter
 {
- public const string Day="Assets/CaatingaLevel/Scenes/Caatinga_TrilhaDoAnjico.unity";
- public const string Night="Assets/CaatingaLevel/Scenes/Caatinga_NoiteDosEncantos.unity";
+ public const string Day="Assets/Angico/Scenes/Plataforma/Caatinga_TrilhaDoAnjico.unity";
+ public const string Night="Assets/Angico/Scenes/Plataforma/Caatinga_NoiteDosEncantos.unity";
  const string Root="Assets/CaatingaLevel/Generated/",Marker="Assets/CaatingaLevel/Editor/NightRequested.txt";
  static CaatingaLevel level;static Transform world,decor;static Material material;static Sprite bag;const float Cell=4.48f;
  [InitializeOnLoadMethod]static void Load(){if(File.Exists(Marker))EditorApplication.delayCall+=Apply;}

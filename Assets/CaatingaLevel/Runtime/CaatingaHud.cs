@@ -24,8 +24,9 @@ namespace Anjico.Caatinga
    powerFill.fillAmount=active?level.player.SuperpowerTimeRemaining/level.player.superpowerDuration:1-Mathf.Clamp01(level.player.SuperpowerCooldownRemaining/Mathf.Max(.1f,level.player.superpowerCooldown));powerFill.color=active?new Color(1,.66f,.13f):new Color(.25f,.7f,.56f);
    powerLabel.text=active?"U: ONDA  •  "+Mathf.CeilToInt(level.player.SuperpowerTimeRemaining)+"s":level.player.SuperpowerCooldownRemaining>0?"RECARGA  "+Mathf.CeilToInt(level.player.SuperpowerCooldownRemaining)+"s":level.powerUps>0?"U  •  PODER PRONTO":"SEM CARGAS";
    if(CaatingaControls.Connected){if(spiritLabel)spiritLabel.text=CaatingaControls.Hint(spiritLabel.text);powerLabel.text=CaatingaControls.Hint(powerLabel.text);}
-   if(noticePanel.activeSelf&&Time.time>noticeUntil&&!level.Finished)noticePanel.SetActive(false);
+   if(Angico.PixelWorld.JourneyInterface.IndicatorsVisible)noticePanel.SetActive(false);if(noticePanel.activeSelf&&Time.time>noticeUntil&&!level.Finished)noticePanel.SetActive(false);
   }
  }
 }
+
 

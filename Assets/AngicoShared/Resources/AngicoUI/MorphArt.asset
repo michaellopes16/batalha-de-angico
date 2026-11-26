@@ -1,0 +1,54 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 32
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9c3687d6f06e9a948a11bcae77e166b9, type: 3}
+  m_Name: MorphArt
+  m_EditorClassIdentifier: 
+  rendererIndex: 1
+  pixelMale:
+  - {fileID: 21300000, guid: 071e4bc27201011439a32734cbaa2601, type: 2}
+  - {fileID: 21300000, guid: ca224dde1693d1243aee16c8a6d08f0a, type: 2}
+  - {fileID: 21300000, guid: 3d59c86e9cf606047922be95293518df, type: 2}
+  - {fileID: 21300000, guid: a39ed5b5aae2c244eba9103dc794a393, type: 2}
+  - {fileID: 21300000, guid: 010121c486ddfb643998d88093725773, type: 2}
+  - {fileID: 21300000, guid: f97d226f58d2cf043b1f6b64b94258e8, type: 2}
+  - {fileID: 21300000, guid: ef827cb580635e24b9c23b37adef2fdf, type: 2}
+  - {fileID: 21300000, guid: 60e389245f617fe448ed50a851e3e768, type: 2}
+  pixelFemale:
+  - {fileID: 21300000, guid: 725c63739564ad3469462a046884e1f5, type: 2}
+  - {fileID: 21300000, guid: 53e31f49bfbe39147ba1377a6db57b1d, type: 2}
+  - {fileID: 21300000, guid: 63fd19076a65d00448560f4f2cecdc10, type: 2}
+  - {fileID: 21300000, guid: 16be1bfbef66b734294e6c9c93c0db89, type: 2}
+  - {fileID: 21300000, guid: 9a32f6afa6f65e344ad7629b3cc697cc, type: 2}
+  - {fileID: 21300000, guid: 17e976ec96598324b9fc20e87f828dd7, type: 2}
+  - {fileID: 21300000, guid: 0826000b48f2634429120b0c7d798317, type: 2}
+  - {fileID: 21300000, guid: 0afc2af3cb3621f4cb0d088c666df898, type: 2}
+  drawnMale:
+  - {fileID: 21300000, guid: 179dc508b3915c9d9727487b94ac6d79, type: 3}
+  - {fileID: 21300000, guid: 2ee94ee3996351fa9a6792d9af05a7e9, type: 3}
+  - {fileID: 21300000, guid: a9e35d876cdf5e4ca9fe007786bafad2, type: 3}
+  - {fileID: 21300000, guid: 1027ec6ad9a75e11996e09930fdb9ba6, type: 3}
+  - {fileID: 21300000, guid: 090ef672edf850eea395664eca587ff0, type: 3}
+  - {fileID: 21300000, guid: 34b363b4b90353459d96aef87c77aaf8, type: 3}
+  - {fileID: 21300000, guid: 34b363b4b90353459d96aef87c77aaf8, type: 3}
+  drawnFemale:
+  - {fileID: 21300000, guid: be6ddf9c57f41fd44a827e9764957501, type: 2}
+  - {fileID: 21300000, guid: addf0b4958f96d349aa4d00422178c70, type: 2}
+  - {fileID: 21300000, guid: 0a40e1e60a5c83e49a91b920c6a8c1e0, type: 2}
+  - {fileID: 21300000, guid: a9a30ad5d1e7b2f48bd12865ec654d4e, type: 2}
+  models:
+  - {fileID: 988923512242920931, guid: 97921211429962749ab2d23157dd8ff2, type: 3}
+  - {fileID: 3172114439007938908, guid: 8e4abb7df1f22384398744745b107b2d, type: 3}
+  idle:
+  - {fileID: 7400000, guid: 6ab13cef17b8484458cff10d0659944e, type: 2}
+  - {fileID: 7400000, guid: ba009dd5acbc8db46906b110965db7dd, type: 2}
+  portraits: []
+  celebration: {fileID: 8300000, guid: f78db6a60c1a6b941b9c7eacf7aa4c5c, type: 3}

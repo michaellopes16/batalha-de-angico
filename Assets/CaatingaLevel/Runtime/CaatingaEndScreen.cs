@@ -19,7 +19,7 @@ namespace Anjico.Caatinga {
   public void Show(Mode mode){resumePlayer=level.player.enabled;if(mode==Mode.Pause)level.player.enabled=false;selected=0;Current=mode;leaving=false;level.hud.noticePanel.SetActive(false);level.hud.healthFill.GetComponentInParent<Canvas>(true).gameObject.SetActive(false);panel.SetActive(true);fade.alpha=0;Time.timeScale=0;string scene=SceneManager.GetActiveScene().name;int chapter=CaatingaCampaign.Index(scene);
    eyebrow.text=mode==Mode.GameOver?"A TRILHA AINDA ESPERA POR VOCÊ":"CAPÍTULO "+(chapter+1)+" CONCLUÍDO";
    title.text=mode==Mode.NextLevel?"PRÓXIMO NÍVEL":mode==Mode.Victory?"VITÓRIA!":"GAME OVER";
-   description.text=mode==Mode.NextLevel?"Caju venceu mais um trecho do sertão.\nPrepare a baladeira e siga viagem!":mode==Mode.Victory?"Da seca ao sertão renascido depois da chuva,\nCaju superou os perigos e concluiu sua aventura!":"As vidas acabaram, mas a coragem continua.\nTente novamente e encontre um novo caminho.";
+   description.text=mode==Mode.NextLevel?"Tareco venceu mais um trecho do sertão.\nPrepare a baladeira e siga viagem!":mode==Mode.Victory?"Da seca ao sertão renascido depois da chuva,\nCaju superou os perigos e concluiu sua aventura!":"As vidas acabaram, mas a coragem continua.\nTente novamente e encontre um novo caminho.";
    description.text=CaatingaAvatar.Text(description.text);
    stats.text="MOEDAS  "+level.coins.ToString("000")+"       ESTRELAS  "+level.collected+" / "+level.totalRelics+"       VIDAS  "+Mathf.Max(0,level.lives);
    nextTitle.text=mode==Mode.NextLevel?"A SEGUIR  •  "+CaatingaCampaign.Title(level.nextScene):mode==Mode.Victory?"AVENTURA COMPLETA • ANGICO LIBERTADO":"MAIS UMA CHANCE  •  "+CaatingaCampaign.Title(scene);

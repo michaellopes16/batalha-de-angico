@@ -11,7 +11,7 @@ using UnityEditor.SceneManagement;
 using TMPro;
 using Anjico.Caatinga;
 public static class CaatingaSeasonChapter {
- public const string Rain="Assets/CaatingaLevel/Scenes/Caatinga_ChuvaNoSertao.unity",Green="Assets/CaatingaLevel/Scenes/Caatinga_SertaoRenascido.unity";
+ public const string Rain="Assets/Angico/Scenes/Plataforma/Caatinga_ChuvaNoSertao.unity",Green="Assets/Angico/Scenes/Plataforma/Caatinga_SertaoRenascido.unity";
  const string Root="Assets/CaatingaLevel/Generated/",Marker="Assets/CaatingaLevel/Editor/SeasonsRequested.txt";static CaatingaLevel level;static Transform world;static Material material;static Sprite[] kit;static readonly Type A=typeof(CaatingaAdventureChapter);static List<string> audit=new List<string>();
  static object Call(string method,params object[] args)=>A.GetMethod(method,BindingFlags.Static|BindingFlags.NonPublic).Invoke(null,args);static void Field(string name,object value)=>A.GetField(name,BindingFlags.Static|BindingFlags.NonPublic).SetValue(null,value);
  [InitializeOnLoadMethod]static void Init(){EditorApplication.update-=Arm;EditorApplication.update+=Arm;}

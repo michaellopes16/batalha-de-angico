@@ -19,33 +19,41 @@ MonoBehaviour:
     rid: 8659299838152933376
   m_Scenes:
   - m_enabled: 1
-    m_path: Assets/SertaoPixel/Scenes/Angico_Abertura.unity
+    m_path: Assets/Angico/Scenes/Comum/Angico_Abertura.unity
   - m_enabled: 1
-    m_path: Assets/SertaoPixel/Scenes/Angico_Mundo1_PixelRPG.unity
+    m_path: Assets/Angico/Scenes/Pixel/Angico_Mundo1_PixelRPG.unity
   - m_enabled: 1
-    m_path: Assets/CaatingaLevel/Scenes/Caatinga_Abertura.unity
+    m_path: Assets/Angico/Scenes/Plataforma/Caatinga_Abertura.unity
   - m_enabled: 1
-    m_path: Assets/CaatingaLevel/Scenes/Caatinga_BatalhaDeAngico.unity
+    m_path: Assets/Angico/Scenes/Plataforma/Caatinga_BatalhaDeAngico.unity
   - m_enabled: 1
-    m_path: Assets/CaatingaLevel/Scenes/Caatinga_CaminhoDaRaposa.unity
+    m_path: Assets/Angico/Scenes/Plataforma/Caatinga_CaminhoDaRaposa.unity
   - m_enabled: 1
-    m_path: Assets/CaatingaLevel/Scenes/Caatinga_CavernaDoEco.unity
+    m_path: Assets/Angico/Scenes/Plataforma/Caatinga_CavernaDoEco.unity
   - m_enabled: 1
-    m_path: Assets/CaatingaLevel/Scenes/Caatinga_ChuvaNoSertao.unity
+    m_path: Assets/Angico/Scenes/Plataforma/Caatinga_ChuvaNoSertao.unity
   - m_enabled: 1
-    m_path: Assets/CaatingaLevel/Scenes/Caatinga_Epilogo.unity
+    m_path: Assets/Angico/Scenes/Plataforma/Caatinga_Epilogo.unity
   - m_enabled: 1
-    m_path: Assets/CaatingaLevel/Scenes/Caatinga_EscolhaPersonagem.unity
+    m_path: Assets/Angico/Scenes/Plataforma/Caatinga_EscolhaPersonagem.unity
   - m_enabled: 1
-    m_path: Assets/CaatingaLevel/Scenes/Caatinga_FortalezaDoMandacaru.unity
+    m_path: Assets/Angico/Scenes/Plataforma/Caatinga_FortalezaDoMandacaru.unity
   - m_enabled: 1
-    m_path: Assets/CaatingaLevel/Scenes/Caatinga_Mapa.unity
+    m_path: Assets/Angico/Scenes/Plataforma/Caatinga_Mapa.unity
   - m_enabled: 1
-    m_path: Assets/CaatingaLevel/Scenes/Caatinga_NoiteDosEncantos.unity
+    m_path: Assets/Angico/Scenes/Plataforma/Caatinga_NoiteDosEncantos.unity
   - m_enabled: 1
-    m_path: Assets/CaatingaLevel/Scenes/Caatinga_SertaoRenascido.unity
+    m_path: Assets/Angico/Scenes/Plataforma/Caatinga_SertaoRenascido.unity
   - m_enabled: 1
-    m_path: Assets/CaatingaLevel/Scenes/Caatinga_TrilhaDoAnjico.unity
+    m_path: Assets/Angico/Scenes/Plataforma/Caatinga_TrilhaDoAnjico.unity
+  - m_enabled: 1
+    m_path: Assets/Angico/Scenes/3D/TrilhasDoSertao.unity
+  - m_enabled: 1
+    m_path: Assets/Angico/Scenes/3D/CavernaDoEco.unity
+  - m_enabled: 1
+    m_path: Assets/Angico/Scenes/3D/ChuvaNoSertao.unity
+  - m_enabled: 1
+    m_path: Assets/Angico/Scenes/3D/NoiteDosEncantos.unity
   m_ScriptingDefines: []
   m_PlayerSettingsYaml:
     m_Settings: []

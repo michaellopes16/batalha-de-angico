@@ -29,7 +29,7 @@ public static class CaatingaLevelBuilder
         if (EditorApplication.isPlaying) throw new InvalidOperationException("Saia do Play antes de gerar a fase.");
         if (SceneManager.GetActiveScene().isDirty) EditorSceneManager.SaveScene(SceneManager.GetActiveScene());
         Directory.CreateDirectory(Root + "/Generated");
-        Directory.CreateDirectory(Root + "/Scenes");
+        Directory.CreateDirectory("Assets/Angico/Scenes/Plataforma");
         AssetDatabase.Refresh();
         audit.Clear();
         audit.Add("Pipeline: " + (UnityEngine.Rendering.GraphicsSettings.currentRenderPipeline ? UnityEngine.Rendering.GraphicsSettings.currentRenderPipeline.GetType().Name : "Built-in"));
@@ -157,7 +157,7 @@ public static class CaatingaLevelBuilder
         Enemy("Jagunco",122,119,125,1.3f,3);
         Hud();
         if(File.Exists("Assets/CaatingaLevel/Audio/TrilhaDoAnjico_BaiaoOriginal.wav")) CaatingaUpgrade.BindAudio(level);
-        string scenePath = Root + "/Scenes/Caatinga_TrilhaDoAnjico.unity";
+        string scenePath = "Assets/Angico/Scenes/Plataforma/Caatinga_TrilhaDoAnjico.unity";
         EditorSceneManager.SaveScene(scene,scenePath);
         var builds = EditorBuildSettings.scenes.ToList();
         if (!builds.Any(s=>s.path==scenePath)) { builds.Insert(0,new EditorBuildSettingsScene(scenePath,true)); EditorBuildSettings.scenes=builds.ToArray(); }

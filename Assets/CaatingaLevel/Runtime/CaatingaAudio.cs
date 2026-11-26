@@ -59,6 +59,6 @@ namespace Anjico.Caatinga
         public void Hit() { Play(damage,.6f); }
         public void Rest() { Play(checkpoint,.75f); }
         public void Win() { complete=true;Play(victory,.85f); }
-        public void EnemyDied() { Play(enemyDeath,.65f); }
+        public void EnemyDied() { Angico.PixelWorld.JourneyCues.Play(Angico.PixelWorld.JourneyCues.Cue.EnemyDefeated,transform.position); }
     }
 }

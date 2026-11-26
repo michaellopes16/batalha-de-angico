@@ -10,7 +10,7 @@ using UnityEditor.SceneManagement;
 using TMPro;
 using Anjico.Caatinga;
 public static class CaatingaControllerFinale {
- public const string Finale="Assets/CaatingaLevel/Scenes/Caatinga_FortalezaDoMandacaru.unity";const string Root="Assets/CaatingaLevel/Generated/",Marker="Assets/CaatingaLevel/Editor/ControllerFinaleRequested.txt";static CaatingaLevel level;static Transform world;static readonly Type A=typeof(CaatingaAdventureChapter);
+ public const string Finale="Assets/Angico/Scenes/Plataforma/Caatinga_FortalezaDoMandacaru.unity";const string Root="Assets/CaatingaLevel/Generated/",Marker="Assets/CaatingaLevel/Editor/ControllerFinaleRequested.txt";static CaatingaLevel level;static Transform world;static readonly Type A=typeof(CaatingaAdventureChapter);
  static object Call(string method,params object[] args)=>A.GetMethod(method,BindingFlags.Static|BindingFlags.NonPublic).Invoke(null,args);
  static void Field(string name,object value)=>A.GetField(name,BindingFlags.Static|BindingFlags.NonPublic).SetValue(null,value);
  [InitializeOnLoadMethod]static void Init(){if(File.Exists(Marker))EditorApplication.delayCall+=Apply;}

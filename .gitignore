@@ -42,3 +42,9 @@ Thumbs.db
 /Web/Build/*_BackUpThisFolder_ButDontShipItWithYourGame/
 /Web/Build/*.symbols.json*
 
+
+# Arquivos locais de segurança da manutenção
+/Archive/
+
+# Capturas e relatÃ³rios locais de verificaÃ§Ã£o
+/Documentation/Verification/

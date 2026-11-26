@@ -1,0 +1,1 @@
+PASS apoio visual dos dois jogadores, troca, aviso, investida com dano e zero erros.

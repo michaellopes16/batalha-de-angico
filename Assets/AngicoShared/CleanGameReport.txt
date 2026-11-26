@@ -1,0 +1,2 @@
+PASS 185 arquivos temporários removidos
+ARCHIVE Archive/Angico_Temporarios_20261125_210917.zip

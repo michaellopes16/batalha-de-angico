@@ -1,0 +1,4 @@
+PASS TrilhasDoSertao: 260x200m; 15 NPCs; 419 colisores; solo no inicio validado. Play Mode ainda nao validado por este comando.
+PASS CavernaDoEco: 220x160m; 11 NPCs; 197 colisores; solo no inicio validado. Play Mode ainda nao validado por este comando.
+PASS NoiteDosEncantos: 280x220m; 18 NPCs; 464 colisores; solo no inicio validado. Play Mode ainda nao validado por este comando.
+PASS ChuvaNoSertao: 280x220m; 18 NPCs; 374 colisores; solo no inicio validado. Play Mode ainda nao validado por este comando.

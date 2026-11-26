@@ -1,0 +1,260 @@
+{
+  "id": "ChuvaNoSertao",
+  "width": 280,
+  "depth": 220,
+  "triangles": 70512,
+  "meshes": 445,
+  "npcs": [
+    {
+      "name": "NPC_Morador_01",
+      "kind": "Morador",
+      "x": 33,
+      "y": -0.158217386720565,
+      "z": 19,
+      "flying": false,
+      "patrol": 0,
+      "dialog": "A estrada oeste leva ao sitio e ao mirante. Ha outro caminho pelo arco de pedra."
+    },
+    {
+      "name": "NPC_Morador_02",
+      "kind": "Morador",
+      "x": 13,
+      "y": -0.13622165033177877,
+      "z": 19,
+      "flying": false,
+      "patrol": 0,
+      "dialog": "O povoado fica no encontro das trilhas. No poco voce pode escolher o proximo caminho."
+    },
+    {
+      "name": "NPC_Morador_03",
+      "kind": "Morador",
+      "x": 30,
+      "y": -0.21894603866475443,
+      "z": -25,
+      "flying": false,
+      "patrol": 0,
+      "dialog": "As ruinas ficam a leste. A torre guarda a memoria da Noite dos Encantos."
+    },
+    {
+      "name": "NPC_Morador_04",
+      "kind": "Morador",
+      "x": 104,
+      "y": 0.9916056508078217,
+      "z": -31,
+      "flying": false,
+      "patrol": 0,
+      "dialog": "Este umbuzeiro da sombra ao sitio. Siga a trilha para subir ao lajedo."
+    },
+    {
+      "name": "NPC_Morador_05",
+      "kind": "Morador",
+      "x": -91,
+      "y": 0.24479583150547216,
+      "z": 55,
+      "flying": false,
+      "patrol": 0,
+      "dialog": "O curral tem cabras e um jumento. As pontes levam de volta ao povoado."
+    },
+    {
+      "name": "NPC_Cabra_06",
+      "kind": "Cabra",
+      "x": -86,
+      "y": 0.4002739654393134,
+      "z": 65,
+      "flying": false,
+      "patrol": 3.5,
+      "dialog": ""
+    },
+    {
+      "name": "NPC_Cabra_07",
+      "kind": "Cabra",
+      "x": -94,
+      "y": 0.17444061871462432,
+      "z": 66,
+      "flying": false,
+      "patrol": 3.5,
+      "dialog": ""
+    },
+    {
+      "name": "NPC_Cabra_08",
+      "kind": "Cabra",
+      "x": -100,
+      "y": 0.05269860155256164,
+      "z": 63,
+      "flying": false,
+      "patrol": 3.5,
+      "dialog": ""
+    },
+    {
+      "name": "NPC_Jumento_09",
+      "kind": "Jumento",
+      "x": -89,
+      "y": 0.16879567019754876,
+      "z": 70,
+      "flying": false,
+      "patrol": 3.5,
+      "dialog": ""
+    },
+    {
+      "name": "NPC_Jumento_10",
+      "kind": "Jumento",
+      "x": 60,
+      "y": 0.17200981227503062,
+      "z": 16,
+      "flying": false,
+      "patrol": 3.5,
+      "dialog": ""
+    },
+    {
+      "name": "NPC_Tatu_11",
+      "kind": "Tatu",
+      "x": 74,
+      "y": -0.5319338494880274,
+      "z": 48,
+      "flying": false,
+      "patrol": 3.5,
+      "dialog": ""
+    },
+    {
+      "name": "NPC_Tatu_12",
+      "kind": "Tatu",
+      "x": -12,
+      "y": -0.2860641641892267,
+      "z": 54,
+      "flying": false,
+      "patrol": 3.5,
+      "dialog": ""
+    },
+    {
+      "name": "NPC_Raposa_13",
+      "kind": "Raposa",
+      "x": -108,
+      "y": 0.670810266793755,
+      "z": -48,
+      "flying": false,
+      "patrol": 3.5,
+      "dialog": ""
+    },
+    {
+      "name": "NPC_Carcara_14",
+      "kind": "Carcara",
+      "x": -34,
+      "y": 3.597608563402275,
+      "z": 51,
+      "flying": true,
+      "patrol": 5,
+      "dialog": ""
+    },
+    {
+      "name": "NPC_Carcara_15",
+      "kind": "Carcara",
+      "x": 70,
+      "y": 4.90690994817656,
+      "z": -14,
+      "flying": true,
+      "patrol": 5,
+      "dialog": ""
+    },
+    {
+      "name": "NPC_Cururu_16",
+      "kind": "Cururu",
+      "x": -47,
+      "y": -0.3161933787226673,
+      "z": 20,
+      "flying": false,
+      "patrol": 3.5,
+      "dialog": ""
+    },
+    {
+      "name": "NPC_Cururu_17",
+      "kind": "Cururu",
+      "x": -83,
+      "y": 1.400044827978889,
+      "z": -45,
+      "flying": false,
+      "patrol": 3.5,
+      "dialog": ""
+    },
+    {
+      "name": "NPC_Cururu_18",
+      "kind": "Cururu",
+      "x": -49,
+      "y": -0.04331118217618758,
+      "z": -57,
+      "flying": false,
+      "patrol": 3.5,
+      "dialog": ""
+    }
+  ],
+  "lights": [],
+  "landmarks": [
+    {
+      "name": "Capela do povoado",
+      "x": 30,
+      "y": -0.1356981985897557,
+      "z": -28
+    },
+    {
+      "name": "Praca e poco",
+      "x": 24,
+      "y": -0.052619567287852914,
+      "z": 22
+    },
+    {
+      "name": "Sitio do umbuzeiro",
+      "x": 104,
+      "y": 0.9916056508078217,
+      "z": -31
+    },
+    {
+      "name": "Casa do vaqueiro",
+      "x": -91,
+      "y": 0.2167781964881134,
+      "z": 54
+    },
+    {
+      "name": "Curral e jumentos",
+      "x": -91,
+      "y": 0.29903862131645403,
+      "z": 64
+    },
+    {
+      "name": "Roca de palma",
+      "x": 57,
+      "y": 0.4815981233760833,
+      "z": -16
+    },
+    {
+      "name": "Mirante dos lajedos",
+      "x": 82,
+      "y": 2.9682221923768823,
+      "z": -53
+    },
+    {
+      "name": "Ruinas dos encantos",
+      "x": -87,
+      "y": -0.1574788094977563,
+      "z": -22
+    },
+    {
+      "name": "Arco de pedra",
+      "x": -91,
+      "y": -0.03907643883087703,
+      "z": -5
+    },
+    {
+      "name": "Ponte do temporal",
+      "x": -53.00285836183022,
+      "y": -2.7564621262174716,
+      "z": 42
+    }
+  ],
+  "rain": true,
+  "spawn": {
+    "x": 25,
+    "y": 2,
+    "z": 35
+  },
+  "graph": {},
+  "unityCoordinatesCorrected": true
+}

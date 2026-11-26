@@ -9,14 +9,14 @@ Sprite:
   m_Name: Caja_PassadaV6_10
   m_Rect:
     serializedVersion: 2
-    x: 951
-    y: 466
-    width: 301
-    height: 409
-  m_Offset: {x: 21.047852, y: -204.5}
+    x: 945
+    y: 443
+    width: 330
+    height: 428
+  m_Offset: {x: 18.60913, y: -214}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
-  m_PixelsToUnits: 364.81467
-  m_Pivot: {x: 0.56992644, y: 0}
+  m_PixelsToUnits: 354.8007
+  m_Pivot: {x: 0.5563913, y: 0}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName: 
@@ -103,18 +103,18 @@ Sprite:
         format: 0
         dimension: 0
       m_DataSize: 80
-      _typelessdata: 5dc2f0bec5808f3f000000000faeb53ec5808f3f000000005dc2f0be00000000000000000faeb53e00000000000000000000000000000000000000000000000000000000000000000000000000000000
+      _typelessdata: d77a04bf67689a3f000000005940d33e67689a3f00000000d77a04bf00000000000000005940d33e00000000000000000000000000000000000000000000000000000000000000000000000000000000
     m_Bindpose: []
     textureRect:
       serializedVersion: 2
-      x: 951
-      y: 466
-      width: 301
-      height: 409
+      x: 945
+      y: 443
+      width: 330
+      height: 428
     textureRectOffset: {x: 0, y: 0}
     atlasRectOffset: {x: -1, y: -1}
     settingsRaw: 0
-    uvTransform: {x: 364.81467, y: 1122.5479, z: 364.81467, w: 466}
+    uvTransform: {x: 354.8007, y: 1128.6091, z: 354.8007, w: 443}
     downscaleMultiplier: 1
   m_AtlasRD:
     serializedVersion: 3
@@ -194,18 +194,18 @@ Sprite:
         format: 0
         dimension: 0
       m_DataSize: 80
-      _typelessdata: 5dc2f0bec5808f3f000000000faeb53ec5808f3f000000005dc2f0be00000000000000000faeb53e00000000000000000000000000000000000000000000000000000000000000000000000000000000
+      _typelessdata: d77a04bf67689a3f000000005940d33e67689a3f00000000d77a04bf00000000000000005940d33e00000000000000000000000000000000000000000000000000000000000000000000000000000000
     m_Bindpose: []
     textureRect:
       serializedVersion: 2
-      x: 951
-      y: 466
-      width: 301
-      height: 409
+      x: 945
+      y: 443
+      width: 330
+      height: 428
     textureRectOffset: {x: 0, y: 0}
     atlasRectOffset: {x: -1, y: -1}
     settingsRaw: 0
-    uvTransform: {x: 364.81467, y: 1122.5479, z: 364.81467, w: 466}
+    uvTransform: {x: 354.8007, y: 1128.6091, z: 354.8007, w: 443}
     downscaleMultiplier: 1
   m_PhysicsShape: []
   m_Bones: []

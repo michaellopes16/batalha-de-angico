@@ -1,6 +1,6 @@
 using System;using System.IO;using System.Linq;using UnityEngine;using UnityEditor;using UnityEditor.Animations;using UnityEditor.SceneManagement;using Anjico.Caatinga;using Object=UnityEngine.Object;
 public static class CompanionVisualFix {
-const string M="Assets/CaatingaLevel/Editor/CompanionVisualFixRequested.txt",R="Assets/CaatingaLevel/Generated/",S="Assets/CaatingaLevel/Scenes/",O="C:/Users/1413955/Documents/Codex/2026-10-10/unity-plugin-unity-openai-curated-remote/outputs/";
+const string M="Assets/CaatingaLevel/Editor/CompanionVisualFixRequested.txt",R="Assets/CaatingaLevel/Generated/",S="Assets/Angico/Scenes/Plataforma/",O="C:/Users/1413955/Documents/Codex/2026-10-10/unity-plugin-unity-openai-curated-remote/outputs/";
 [InitializeOnLoadMethod]static void Init(){EditorApplication.update+=Run;}
 static void Run(){if(!File.Exists(M)||EditorApplication.isPlaying||EditorApplication.isCompiling||EditorApplication.isUpdating)return;File.Delete(M);try{
 var imp=(TextureImporter)AssetImporter.GetAtPath(R+"JumentoCorrendoSozinho.png");imp.textureType=TextureImporterType.Sprite;imp.isReadable=true;imp.alphaIsTransparency=true;imp.maxTextureSize=2048;imp.textureCompression=TextureImporterCompression.Uncompressed;imp.SaveAndReimport();var tex=AssetDatabase.LoadAssetAtPath<Texture2D>(R+"JumentoCorrendoSozinho.png");

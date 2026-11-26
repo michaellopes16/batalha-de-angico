@@ -12,7 +12,7 @@ using TMPro;
 using Anjico.Caatinga;
 public static class CaatingaAdventureChapter
 {
- public const string Cave="Assets/CaatingaLevel/Scenes/Caatinga_CavernaDoEco.unity";
+ public const string Cave="Assets/Angico/Scenes/Plataforma/Caatinga_CavernaDoEco.unity";
  const string Root="Assets/CaatingaLevel/Generated/",Marker="Assets/CaatingaLevel/Editor/AdventureRequested.txt";const float Cell=4.48f;
  static CaatingaLevel level;static Transform world,decor;static Material material;static Sprite block,potion;static GameObject tatuPrefab;static List<string> audit=new List<string>();
  [InitializeOnLoadMethod]static void Load(){if(File.Exists(Marker))EditorApplication.delayCall+=Apply;}

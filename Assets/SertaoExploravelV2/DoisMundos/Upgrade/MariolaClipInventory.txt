@@ -1,0 +1,17 @@
+_01a1b7ce_4270_7434_a020_0135776d1835 | 2,966667
+_01a1b7ec_d8ab_741a_b1fc_641b35916162 | 2,966667
+_01a1b7f2_e8cf_7419_9caa_d4a7e99c994e | 2,966667
+_01a1b806_89ac_76d0_a0af_00a8f27f1c44 | 2,966667
+Climb_Right_with_Both_Limbs | 1,166667
+Climb_Right_with_Both_Limbs_inplace | 1,166667
+dying_backwards | 2,2
+Fall_Dead_from_Abdominal_Injury | 3,5
+Hit_Reaction | 1,633333
+Hit_Reaction_to_Waist | 1,633333
+Indoor_Swing | 8
+Running | 0,6333334
+Skip_Forward | 2,833333
+Spear_Walk | 1,1
+Standard_Forward_Charge_inplace | 0,6333334
+Triple_Combo_Attack | 4,333333
+Walking | 1,033333

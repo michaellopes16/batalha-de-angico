@@ -1,4 +1,4 @@
-using UnityEngine;
+﻿using UnityEngine;
 using TMPro;
 using UnityEngine.InputSystem;
 namespace Anjico.Caatinga {
@@ -22,7 +22,7 @@ namespace Anjico.Caatinga {
 #if ENABLE_INPUT_SYSTEM
    pause|=Keyboard.current!=null&&Keyboard.current.escapeKey.wasPressedThisFrame;
 #endif
-   if(pause&&!level.DialogueOpen&&level.endScreen){if(level.endScreen.IsOpen&&level.endScreen.Current==CaatingaEndScreen.Mode.Pause)level.endScreen.Resume();else if(!level.Finished&&!level.endScreen.IsOpen)level.endScreen.Show(CaatingaEndScreen.Mode.Pause);}
+   if(pause&&!Object.FindFirstObjectByType<Angico.PixelWorld.JourneyInterface>()&&!level.DialogueOpen&&level.endScreen){if(level.endScreen.IsOpen&&level.endScreen.Current==CaatingaEndScreen.Mode.Pause)level.endScreen.Resume();else if(!level.Finished&&!level.endScreen.IsOpen)level.endScreen.Show(CaatingaEndScreen.Mode.Pause);}
   }
  }
 }

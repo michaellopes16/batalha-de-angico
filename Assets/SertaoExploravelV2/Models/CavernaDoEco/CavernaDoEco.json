@@ -1,0 +1,507 @@
+{
+  "id": "CavernaDoEco",
+  "width": 220,
+  "depth": 160,
+  "triangles": 11190,
+  "meshes": 300,
+  "npcs": [
+    {
+      "name": "NPC_Morador_01",
+      "kind": "Morador",
+      "x": 80,
+      "y": -0.10138721273571968,
+      "z": 42,
+      "flying": false,
+      "patrol": 0,
+      "dialog": "Siga os lampioes. A ponte cruza a fenda e a galeria oeste guarda cristais."
+    },
+    {
+      "name": "NPC_Morador_02",
+      "kind": "Morador",
+      "x": -61,
+      "y": 0.14693807625462274,
+      "z": -28,
+      "flying": false,
+      "patrol": 0,
+      "dialog": "Os tres simbolos lembram os altares da Caverna do Eco. A galeria continua ao sul."
+    },
+    {
+      "name": "NPC_Morcego_03",
+      "kind": "Morcego",
+      "x": 41,
+      "y": 4.033703531413196,
+      "z": 25,
+      "flying": true,
+      "patrol": 5,
+      "dialog": ""
+    },
+    {
+      "name": "NPC_Morcego_04",
+      "kind": "Morcego",
+      "x": 25,
+      "y": 4.009679237915419,
+      "z": -18,
+      "flying": true,
+      "patrol": 5,
+      "dialog": ""
+    },
+    {
+      "name": "NPC_Morcego_05",
+      "kind": "Morcego",
+      "x": -24,
+      "y": 3.8088466138836714,
+      "z": -38,
+      "flying": true,
+      "patrol": 5,
+      "dialog": ""
+    },
+    {
+      "name": "NPC_Morcego_06",
+      "kind": "Morcego",
+      "x": -65,
+      "y": 4.160451345013945,
+      "z": -28,
+      "flying": true,
+      "patrol": 5,
+      "dialog": ""
+    },
+    {
+      "name": "NPC_Morcego_07",
+      "kind": "Morcego",
+      "x": -82,
+      "y": 4.005084283594166,
+      "z": 18,
+      "flying": true,
+      "patrol": 5,
+      "dialog": ""
+    },
+    {
+      "name": "NPC_Morcego_08",
+      "kind": "Morcego",
+      "x": 71,
+      "y": 3.8251521981659127,
+      "z": -30,
+      "flying": true,
+      "patrol": 5,
+      "dialog": ""
+    },
+    {
+      "name": "NPC_Tatu_09",
+      "kind": "Tatu",
+      "x": -36,
+      "y": 0.1008866960890838,
+      "z": 64,
+      "flying": false,
+      "patrol": 3.5,
+      "dialog": ""
+    },
+    {
+      "name": "NPC_Tatu_10",
+      "kind": "Tatu",
+      "x": -42,
+      "y": 0.03771081978611079,
+      "z": 66,
+      "flying": false,
+      "patrol": 3.5,
+      "dialog": ""
+    },
+    {
+      "name": "NPC_Tatu_11",
+      "kind": "Tatu",
+      "x": 13,
+      "y": 0.06038075931601427,
+      "z": 48,
+      "flying": false,
+      "patrol": 3.5,
+      "dialog": ""
+    }
+  ],
+  "lights": [
+    {
+      "x": 77,
+      "y": 2.4041736909691114,
+      "z": 45,
+      "blue": false,
+      "range": 11,
+      "intensity": 3
+    },
+    {
+      "x": 38,
+      "y": 2.5798542516205525,
+      "z": 29,
+      "blue": false,
+      "range": 11,
+      "intensity": 3
+    },
+    {
+      "x": 21,
+      "y": 2.545209779266125,
+      "z": -20,
+      "blue": false,
+      "range": 11,
+      "intensity": 3
+    },
+    {
+      "x": -25,
+      "y": 2.3032097657387207,
+      "z": -35,
+      "blue": true,
+      "range": 11,
+      "intensity": 3
+    },
+    {
+      "x": -70,
+      "y": 2.6844702942453655,
+      "z": -31,
+      "blue": true,
+      "range": 11,
+      "intensity": 3
+    },
+    {
+      "x": -87,
+      "y": 2.4915907600816904,
+      "z": 15,
+      "blue": true,
+      "range": 11,
+      "intensity": 3
+    },
+    {
+      "x": -30,
+      "y": 2.3820191673042728,
+      "z": 44,
+      "blue": true,
+      "range": 11,
+      "intensity": 3
+    },
+    {
+      "x": 11,
+      "y": 2.564586991556017,
+      "z": 47,
+      "blue": false,
+      "range": 11,
+      "intensity": 3
+    },
+    {
+      "x": 68,
+      "y": 2.312447692752909,
+      "z": -31,
+      "blue": false,
+      "range": 11,
+      "intensity": 3
+    },
+    {
+      "x": -45,
+      "y": 2.4984738605007926,
+      "z": 65,
+      "blue": true,
+      "range": 11,
+      "intensity": 3
+    },
+    {
+      "x": 82,
+      "y": 6.5,
+      "z": 45,
+      "blue": true,
+      "range": 23,
+      "intensity": 2.1
+    },
+    {
+      "x": 43,
+      "y": 6.5,
+      "z": 29,
+      "blue": true,
+      "range": 23,
+      "intensity": 2.1
+    },
+    {
+      "x": 26,
+      "y": 6.5,
+      "z": -20,
+      "blue": true,
+      "range": 23,
+      "intensity": 2.1
+    },
+    {
+      "x": -20,
+      "y": 6.5,
+      "z": -35,
+      "blue": true,
+      "range": 23,
+      "intensity": 2.1
+    },
+    {
+      "x": -65,
+      "y": 6.5,
+      "z": -31,
+      "blue": true,
+      "range": 23,
+      "intensity": 2.1
+    },
+    {
+      "x": -82,
+      "y": 6.5,
+      "z": 15,
+      "blue": true,
+      "range": 23,
+      "intensity": 2.1
+    },
+    {
+      "x": -25,
+      "y": 6.5,
+      "z": 44,
+      "blue": true,
+      "range": 23,
+      "intensity": 2.1
+    },
+    {
+      "x": 16,
+      "y": 6.5,
+      "z": 47,
+      "blue": true,
+      "range": 23,
+      "intensity": 2.1
+    },
+    {
+      "x": 73,
+      "y": 6.5,
+      "z": -31,
+      "blue": true,
+      "range": 23,
+      "intensity": 2.1
+    },
+    {
+      "x": -40,
+      "y": 6.5,
+      "z": 65,
+      "blue": true,
+      "range": 23,
+      "intensity": 2.1
+    }
+  ],
+  "landmarks": [
+    {
+      "name": "Entrada do Eco",
+      "x": 82,
+      "y": -0.06357469532967318,
+      "z": 45
+    },
+    {
+      "name": "Sala das Estalactites",
+      "x": 43,
+      "y": 0.022621176294143557,
+      "z": 29
+    },
+    {
+      "name": "Bifurcacao",
+      "x": 26,
+      "y": 0.04403672481356648,
+      "z": -20
+    },
+    {
+      "name": "Lago subterraneo",
+      "x": -17,
+      "y": -0.18477548568689192,
+      "z": -36
+    },
+    {
+      "name": "Ponte do Eco",
+      "x": -44,
+      "y": -4.011891923527697,
+      "z": -32
+    },
+    {
+      "name": "Santuario dos cristais",
+      "x": -65,
+      "y": 0.18529481688287097,
+      "z": -31
+    },
+    {
+      "name": "Sala do Guardiao",
+      "x": -82,
+      "y": -0.022639397730070728,
+      "z": 15
+    },
+    {
+      "name": "Altar dos simbolos",
+      "x": -25,
+      "y": -0.13448820860664168,
+      "z": 44
+    },
+    {
+      "name": "Galeria opcional",
+      "x": 73,
+      "y": -0.17311727858700232,
+      "z": -31
+    },
+    {
+      "name": "Refugio dos tatus",
+      "x": -40,
+      "y": 0.060809278637023075,
+      "z": 65
+    }
+  ],
+  "rain": false,
+  "spawn": {
+    "x": 82,
+    "y": 2,
+    "z": 45
+  },
+  "graph": {
+    "rooms": [
+      [
+        -82,
+        -45,
+        17
+      ],
+      [
+        -43,
+        -29,
+        19
+      ],
+      [
+        -26,
+        20,
+        20
+      ],
+      [
+        20,
+        35,
+        21
+      ],
+      [
+        65,
+        31,
+        19
+      ],
+      [
+        82,
+        -15,
+        19
+      ],
+      [
+        25,
+        -44,
+        20
+      ],
+      [
+        -16,
+        -47,
+        15
+      ],
+      [
+        -73,
+        31,
+        17
+      ],
+      [
+        40,
+        -65,
+        12
+      ]
+    ],
+    "tunnels": [
+      [
+        [
+          -82,
+          -45
+        ],
+        [
+          -43,
+          -29
+        ]
+      ],
+      [
+        [
+          -43,
+          -29
+        ],
+        [
+          -26,
+          20
+        ]
+      ],
+      [
+        [
+          -26,
+          20
+        ],
+        [
+          20,
+          35
+        ]
+      ],
+      [
+        [
+          20,
+          35
+        ],
+        [
+          65,
+          31
+        ]
+      ],
+      [
+        [
+          65,
+          31
+        ],
+        [
+          82,
+          -15
+        ]
+      ],
+      [
+        [
+          82,
+          -15
+        ],
+        [
+          25,
+          -44
+        ]
+      ],
+      [
+        [
+          25,
+          -44
+        ],
+        [
+          -16,
+          -47
+        ]
+      ],
+      [
+        [
+          -16,
+          -47
+        ],
+        [
+          -43,
+          -29
+        ]
+      ],
+      [
+        [
+          -26,
+          20
+        ],
+        [
+          -73,
+          31
+        ]
+      ],
+      [
+        [
+          25,
+          -44
+        ],
+        [
+          40,
+          -65
+        ]
+      ]
+    ],
+    "cells": 708
+  },
+  "unityCoordinatesCorrected": true
+}

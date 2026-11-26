@@ -1,0 +1,1 @@
+﻿using UnityEngine; namespace SertaoExploravelV2.Ecos {public sealed class EchoTerrainPart:MonoBehaviour{}}

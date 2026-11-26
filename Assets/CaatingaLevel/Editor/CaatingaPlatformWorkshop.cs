@@ -87,7 +87,7 @@ public sealed class CaatingaPlatformWorkshop : EditorWindow
         Undo.CollapseUndoOperations(group);
     }
 
-    [InitializeOnLoadMethod] static void Init() { EditorApplication.update -= Poll; EditorApplication.update += Poll; Selection.selectionChanged -= SelectRoot; Selection.selectionChanged += SelectRoot; }
+    [InitializeOnLoadMethod] static void Init() { EditorApplication.update -= Poll; EditorApplication.update += Poll; Selection.selectionChanged -= SelectRoot; }
     static void SelectRoot()
     {
         if (EditorApplication.isPlaying || Selection.gameObjects.Length != 1) return;
@@ -129,7 +129,7 @@ public sealed class CaatingaPlatformWorkshop : EditorWindow
             } finally { PrefabUtility.UnloadPrefabContents(root); }
         }
         foreach (string scene in CaatingaCampaign.Scenes.Concat(new[] { CaatingaProgress.Fox, CaatingaProgress.Angico }).Distinct()) {
-            string path = "Assets/CaatingaLevel/Scenes/" + scene + ".unity";
+            string path = "Assets/Angico/Scenes/Plataforma/" + scene + ".unity";
             File.Copy(path, Path.Combine(backup, scene + ".unity"), true);
             EditorSceneManager.OpenScene(path);
             foreach (var sr in Object.FindObjectsByType<SpriteRenderer>(FindObjectsInactive.Include, FindObjectsSortMode.None).Where(s => s.name == "Meio • sprite central" && s.drawMode == SpriteDrawMode.Tiled).ToArray()) SplitMiddle(sr.transform.parent.gameObject);
@@ -214,8 +214,9 @@ public sealed class CaatingaEditablePlatformInspector : Editor
     public override VisualElement CreateInspectorGUI()
     {
         var root = new VisualElement();
-        root.Add(new HelpBox("Mova este objeto para mover imagem e colisão juntas. Altere Largura para alongar a plataforma. Os trechos visuais são automáticos. Edite fora do Play e salve a cena.", HelpBoxMessageType.Info));
-        InspectorElement.FillDefaultInspector(root, serializedObject, this); return root;
+        root.Add(new HelpBox("Mova este objeto para mover imagem e colisão juntas. Altere Largura para alongar a plataforma. Ajuste os campos e clique em Aplicar medidas e sprites. Alterações manuais nos filhos são preservadas ao iniciar. Edite fora do Play e salve a cena.", HelpBoxMessageType.Info));
+        InspectorElement.FillDefaultInspector(root, serializedObject, this);
+        root.Add(new Button(() => { if (EditorApplication.isPlaying) return; serializedObject.ApplyModifiedProperties(); var platform = (CaatingaEditablePlatform)target; Undo.RegisterFullObjectHierarchyUndo(platform.gameObject, "Aplicar plataforma"); platform.Rebuild(); EditorSceneManager.MarkSceneDirty(platform.gameObject.scene); }) { text = "Aplicar medidas e sprites" }); return root;
     }
 }
 

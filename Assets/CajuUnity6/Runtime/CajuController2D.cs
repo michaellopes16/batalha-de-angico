@@ -262,7 +262,7 @@ public class CajuController2D : MonoBehaviour
 
     void Update()
     {
-        if(dead) return;
+        if(dead||Angico.PixelWorld.JourneyInterface.Blocked) return;
         ReadKeyboard();
     }
 
@@ -639,6 +639,8 @@ public class CajuController2D : MonoBehaviour
         rangedRequested |= keyboard.kKey.wasPressedThisFrame;
         powerRequested |= keyboard.uKey.wasPressedThisFrame;
         }
+        var mouse=Mouse.current;
+        if(Angico.PixelWorld.JourneyMouse.Allowed&&mouse!=null){rangedRequested|=mouse.leftButton.wasPressedThisFrame;attackRequested|=mouse.rightButton.wasPressedThisFrame;}
         var pad=Anjico.Caatinga.CaatingaControls.Pad;
         if(pad!=null){float axis=pad.leftStick.ReadValue().x;float digital=pad.dpad.ReadValue().x;if(Mathf.Abs(digital)>.1f)axis=digital;if(Mathf.Abs(axis)>.18f)horizontal=axis;runHeld|=pad.leftShoulder.isPressed;crouchHeld|=pad.leftStick.ReadValue().y<-.6f||pad.dpad.down.isPressed;if(pad.buttonSouth.wasPressedThisFrame)Pular();jumpReleased|=pad.buttonSouth.wasReleasedThisFrame;dashRequested|=pad.rightShoulder.wasPressedThisFrame;attackRequested|=pad.buttonWest.wasPressedThisFrame;rangedRequested|=pad.rightTrigger.wasPressedThisFrame;powerRequested|=pad.buttonNorth.wasPressedThisFrame;slideRequested|=crouchHeld&&pad.buttonEast.wasPressedThisFrame;}
 #else
@@ -655,6 +657,7 @@ public class CajuController2D : MonoBehaviour
         celebrateRequested |= Input.GetKeyDown(KeyCode.V);
         hurtRequested |= Input.GetKeyDown(KeyCode.H);
         rangedRequested |= Input.GetKeyDown(KeyCode.K);
+        if(Angico.PixelWorld.JourneyMouse.Allowed){rangedRequested|=Input.GetMouseButtonDown(0);attackRequested|=Input.GetMouseButtonDown(1);}
         powerRequested |= Input.GetKeyDown(KeyCode.U);
 #endif
     }

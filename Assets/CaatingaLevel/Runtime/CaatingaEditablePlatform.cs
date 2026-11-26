@@ -12,10 +12,7 @@ namespace Anjico.Caatinga
         public Sprite esquerda, centro, direita;
         public Material material;
         public int ordem = 7;
-        bool pending;
-        void OnEnable() { pending = true; }
-        void OnValidate() { pending = true; }
-        void Update() { if (pending) { pending = false; Rebuild(); } }
+        // Geometry is authored and saved in the scene; never rebuild on enable or Play.
 
         public void Rebuild()
         {

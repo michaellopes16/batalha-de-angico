@@ -12,7 +12,7 @@ using TMPro;
 using Anjico.Caatinga;
 using Object=UnityEngine.Object;
 public static class CaatingaFinalProduction {
- const string R="Assets/CaatingaLevel/Generated/",S="Assets/CaatingaLevel/Scenes/",M="Assets/CaatingaLevel/Editor/FinalProductionRequested.txt";
+ const string R="Assets/CaatingaLevel/Generated/",S="Assets/Angico/Scenes/Plataforma/",M="Assets/CaatingaLevel/Editor/FinalProductionRequested.txt";
  static CaatingaLevel level;static Material material;static Transform world;static List<string> audit=new List<string>();
  [InitializeOnLoadMethod]static void Init(){EditorApplication.update-=Arm;EditorApplication.update+=Arm;}
  static void Arm(){if(!File.Exists(M)||EditorApplication.isCompiling||EditorApplication.isUpdating||EditorApplication.isPlaying)return;File.Delete(M);try{EditorSceneManager.SaveOpenScenes();Polish();FoxAssets();Donkey();Pair();Arena(false);Arena(true);Menu(true);Menu(false);var scenes=new[]{S+CaatingaProgress.Opening+".unity",S+CaatingaProgress.Map+".unity"}.Concat(CaatingaCampaign.Scenes.Select(n=>S+n+".unity")).Concat(new[]{S+CaatingaProgress.Fox+".unity",S+CaatingaProgress.Angico+".unity"}).ToArray();EditorBuildSettings.scenes=scenes.Select(p=>new EditorBuildSettingsScene(p,true)).ToArray();AssetDatabase.SaveAssets();File.WriteAllLines("C:/Users/1413955/Documents/Codex/2026-10-10/unity-plugin-unity-openai-curated-remote/outputs/Producao-Final-Auditoria.txt",audit);EditorSceneManager.OpenScene(S+CaatingaProgress.Opening+".unity");Debug.Log("FINAL_PRODUCTION_READY");}catch(Exception e){Debug.LogException(e);}}

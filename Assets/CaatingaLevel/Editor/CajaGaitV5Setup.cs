@@ -20,7 +20,7 @@ public static class CajaGaitV5Setup
     {
         if (!File.Exists(Marker) || EditorApplication.isCompiling || EditorApplication.isUpdating || EditorApplication.isPlayingOrWillChangePlaymode) return;
         string action=File.ReadAllText(Marker).Trim();File.Delete(Marker);
-        try { if(action=="finalize")FinalizeMasks();else Install(); } catch (Exception e) { File.WriteAllText(Output, "FAIL " + e); Debug.LogException(e); }
+        try { if(action=="finalize")FinalizeMasks();else Install(action=="platform"); } catch (Exception e) { File.WriteAllText(Output, "FAIL " + e); Debug.LogException(e); }
     }
     static void FinalizeMasks()
     {
@@ -49,7 +49,7 @@ public static class CajaGaitV5Setup
     {
         var pixels=tex.GetPixels32();return rectangles.Select(rect=>{int left=(int)rect.xMax,right=(int)rect.xMin;for(int y=(int)(rect.yMin+rect.height*.74f);y<rect.yMax;y++)for(int x=(int)rect.xMin;x<rect.xMax;x++)if(pixels[y*tex.width+x].a>110){left=Math.Min(left,x);right=Math.Max(right,x);}return (float)(right-left+1);}).OrderBy(w=>w).ElementAt(4);
     }
-    static void Install()
+    static void Install(bool platformOnly = false)
     {
         if (!(GraphicsSettings.currentRenderPipeline is UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset)) throw new Exception("Expected project URP pipeline.");
         var catalog = AssetDatabase.LoadAssetAtPath<CaatingaAvatarCatalog>("Assets/CaatingaLevel/Resources/CaatingaAvatars.asset");
@@ -69,6 +69,8 @@ public static class CajaGaitV5Setup
             poses[i].name = "Caja_PassadaV6_" + i;
             if(existing){var temporary=poses[i];EditorUtility.CopySerialized(temporary,existing);UnityEngine.Object.DestroyImmediate(temporary);poses[i]=existing;EditorUtility.SetDirty(existing);if(existing.rect!=rects[i])throw new Exception("Sprite rect copy failed");}else AssetDatabase.CreateAsset(poses[i], path);
         }
+        catalog.femaleRunFlightFrames = new[] { poses[11], poses[15] };
+        catalog.femaleRunFlightLift = .04f;
         foreach (string state in new[] { "andando", "correndo" })
         {
             var clip = catalog.femaleController.animationClips.First(c => c.name == state || c.name.EndsWith("_" + state));
@@ -91,7 +93,9 @@ public static class CajaGaitV5Setup
             }
         }
         EditorUtility.SetDirty(catalog);
+        if (!platformOnly) {
         Import(PixelArt, true);
+        Import("Assets/SertaoPixel/Art/CajaChibiParadaLateral.png",true);
         Import("Assets/SertaoPixel/Art/CajaChibiLateralV9.png",true);
         Import("Assets/SertaoPixel/Art/CajaCaminhadaV8.png",true);
         Import("Assets/SertaoPixel/Art/CajaCorridaV8.png",true);
@@ -100,6 +104,7 @@ public static class CajaGaitV5Setup
         EditorSceneManager.SaveOpenScenes();
         var scene = EditorSceneManager.OpenScene(PixelWorldSetup.Scene);
         var world = UnityEngine.Object.FindFirstObjectByType<SertaoPixelWorld>();
+        world.cajaIdleSideSheet=AssetDatabase.LoadAssetAtPath<Texture2D>("Assets/SertaoPixel/Art/CajaChibiParadaLateral.png");
         world.cajaChibiGaitSheet=AssetDatabase.LoadAssetAtPath<Texture2D>("Assets/SertaoPixel/Art/CajaChibiLateralV9.png");
         world.cajaWalkV8=null;
         world.cajaRunV8=null;
@@ -107,6 +112,7 @@ public static class CajaGaitV5Setup
         world.cajaGaitSheet = AssetDatabase.LoadAssetAtPath<Texture2D>(PixelArt);
         EditorSceneManager.MarkSceneDirty(scene); EditorSceneManager.SaveScene(scene);
         EditorSceneManager.RestoreSceneManagerSetup(previous);
+        }
         AssetDatabase.SaveAssets();
         File.WriteAllText(Output, "PASS URP detected\nPASS 16 platform poses, walk/run 8 frames, uniform timing\nPASS full body sprites, ground pivots, common scale\nPASS epilogue updated\nPASS 48 directional pixel walk/run poses linked\nPASS Point filtering, no mipmaps, no compression\n");
         FinalizeMasks();Debug.Log("CAJA_GAIT_V5_READY");

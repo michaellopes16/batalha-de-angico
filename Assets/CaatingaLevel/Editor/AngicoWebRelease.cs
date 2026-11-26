@@ -10,8 +10,8 @@ using UnityEngine;
 public static class AngicoWebRelease
 {
     const string Request = "Assets/CaatingaLevel/Editor/WebReleaseRequested.txt";
-    const string Opening = "Assets/SertaoPixel/Scenes/Angico_Abertura.unity";
-    const string Pixel = "Assets/SertaoPixel/Scenes/Angico_Mundo1_PixelRPG.unity";
+    const string Opening = "Assets/Angico/Scenes/Comum/Angico_Abertura.unity";
+    const string Pixel = "Assets/Angico/Scenes/Pixel/Angico_Mundo1_PixelRPG.unity";
     static string Project => Directory.GetParent(Application.dataPath).FullName;
     static string Report => Path.Combine(Project, "BuildReports", "WebGL.txt");
     static bool busy;
