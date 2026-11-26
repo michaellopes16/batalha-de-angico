@@ -52,12 +52,12 @@
       }
 
       var buildUrl = "Build";
-      var loaderUrl = buildUrl + "/8c74c893d23d5974022d38fa265289bc.loader.js";
+      var loaderUrl = buildUrl + "/fb6ff965948c9ec376972f874fd4d232.loader.js";
       var config = {
         arguments: [],
-        dataUrl: buildUrl + "/a23062bf465f1ef20209288c9d229ec5.data.unityweb",
-        frameworkUrl: buildUrl + "/4d192b74990bd4851485a3953f15ee43.framework.js.unityweb",
-        codeUrl: buildUrl + "/920f2d947126f468de80e8e811dbd21e.wasm.unityweb",
+        dataUrl: buildUrl + "/23bc312750ed3624f3e64f5716ddf8c0.data.unityweb",
+        frameworkUrl: buildUrl + "/691db5a70ebaa1f17bc8f5ea6e6c9f14.framework.js.unityweb",
+        codeUrl: buildUrl + "/1297b5848b7d61aa86fa00e130bf66d1.wasm.unityweb",
         streamingAssetsUrl: "StreamingAssets",
         companyName: "Angico",
         productName: "Batalha de Angico",
@@ -99,11 +99,11 @@
       script.src = loaderUrl;
       script.onload = async () => {
 // Angico data segments: preserve the original compressed bytes.
-const angicoParts = ["Build/a23062bf465f1ef20209288c9d229ec5.data.unityweb.part00","Build/a23062bf465f1ef20209288c9d229ec5.data.unityweb.part01","Build/a23062bf465f1ef20209288c9d229ec5.data.unityweb.part02","Build/a23062bf465f1ef20209288c9d229ec5.data.unityweb.part03","Build/a23062bf465f1ef20209288c9d229ec5.data.unityweb.part04","Build/a23062bf465f1ef20209288c9d229ec5.data.unityweb.part05","Build/a23062bf465f1ef20209288c9d229ec5.data.unityweb.part06","Build/a23062bf465f1ef20209288c9d229ec5.data.unityweb.part07"];
+const angicoParts = ["Build/23bc312750ed3624f3e64f5716ddf8c0.data.unityweb.part00","Build/23bc312750ed3624f3e64f5716ddf8c0.data.unityweb.part01","Build/23bc312750ed3624f3e64f5716ddf8c0.data.unityweb.part02","Build/23bc312750ed3624f3e64f5716ddf8c0.data.unityweb.part03","Build/23bc312750ed3624f3e64f5716ddf8c0.data.unityweb.part04","Build/23bc312750ed3624f3e64f5716ddf8c0.data.unityweb.part05","Build/23bc312750ed3624f3e64f5716ddf8c0.data.unityweb.part06","Build/23bc312750ed3624f3e64f5716ddf8c0.data.unityweb.part07","Build/23bc312750ed3624f3e64f5716ddf8c0.data.unityweb.part08","Build/23bc312750ed3624f3e64f5716ddf8c0.data.unityweb.part09","Build/23bc312750ed3624f3e64f5716ddf8c0.data.unityweb.part10","Build/23bc312750ed3624f3e64f5716ddf8c0.data.unityweb.part11","Build/23bc312750ed3624f3e64f5716ddf8c0.data.unityweb.part12","Build/23bc312750ed3624f3e64f5716ddf8c0.data.unityweb.part13","Build/23bc312750ed3624f3e64f5716ddf8c0.data.unityweb.part14","Build/23bc312750ed3624f3e64f5716ddf8c0.data.unityweb.part15","Build/23bc312750ed3624f3e64f5716ddf8c0.data.unityweb.part16","Build/23bc312750ed3624f3e64f5716ddf8c0.data.unityweb.part17","Build/23bc312750ed3624f3e64f5716ddf8c0.data.unityweb.part18","Build/23bc312750ed3624f3e64f5716ddf8c0.data.unityweb.part19"];
 const angicoBuffers = [];
 try { for (let i=0;i<angicoParts.length;i++) { const response=await fetch(angicoParts[i]); if(!response.ok) throw new Error('Falha ao carregar o jogo: '+response.status); angicoBuffers.push(await response.arrayBuffer()); document.querySelector('#unity-progress-bar-full').style.width=(35*(i+1)/angicoParts.length)+'%'; } } catch(error) { unityShowBanner(error.message,'error'); return; }
 const angicoDataUrl=URL.createObjectURL(new Blob(angicoBuffers,{type:'application/octet-stream'})); angicoBuffers.length=0;
-config.dataUrl=angicoDataUrl+'#a23062bf465f1ef20209288c9d229ec5.data.unityweb';
+config.dataUrl=angicoDataUrl+'#23bc312750ed3624f3e64f5716ddf8c0.data.unityweb';
 
         createUnityInstance(canvas, config, (progress) => {
           document.querySelector("#unity-progress-bar-full").style.width = (35 + 65 * progress) + "%";
